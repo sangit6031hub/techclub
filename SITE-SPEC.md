@@ -431,4 +431,26 @@ The FAQ, knowledge-base, and Shuffle examples in `pages/mydoc/` are legacy demon
 | Sidebar navigation | `_data/sidebars/home_sidebar.yml` |
 | Top navigation | `_data/topnav.yml` |
 
+## 16. Notebook imports and downloadable exercises
+
+Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding student-facing Markdown lesson under `pages/ai-exercises/`. The Markdown lesson must:
+
+- explain the exercise's learning goal and prerequisites;
+- link to the downloadable `.ipynb` file;
+- identify the source repository and original source path;
+- state whether an API key or paid service is required;
+- warn students not to commit secrets or private data;
+- explain how outputs were handled during import.
+
+When importing a notebook:
+
+1. Preserve the original `.ipynb` structure unless an adaptation is necessary.
+2. Clear stale outputs before publishing if they contain user-specific, provider-specific, or sensitive content.
+3. Add provenance in a Markdown cell and in notebook metadata.
+4. Do not copy credentials, `.env` files, generated datasets containing personal information, or provider infrastructure.
+5. Normalize notebook metadata and validate that the JSON opens with `nbformat`.
+6. Convert the notebook to Markdown with `jupyter nbconvert --to markdown`.
+7. Add TechClub front matter to the converted Markdown page.
+8. Compile or run safe code examples and document external setup requirements.
+
 When this document and a sample page disagree, prefer the implementation in the include/layout/data file, update this specification, and then update the page to the current pattern.

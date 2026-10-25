@@ -18,6 +18,9 @@ entries:
     - title: Jupyter notebooks
       url: /jupyter-notebooks.html
       output: web, pdf
+    - title: Sample AI exercises
+      url: /ai-exercises.html
+      output: web, pdf
   - title: Foundations
     output: web, pdf
     folderitems:
@@ -45,6 +48,27 @@ entries:
     - title: Data and mathematics
       url: /data-mathematics.html
       output: web, pdf
+    - title: Data types and tables
+      url: /data-types-tables.html
+      output: web, pdf
+    - title: NumPy arrays
+      url: /numpy-arrays.html
+      output: web, pdf
+    - title: pandas dataframes
+      url: /pandas-dataframes.html
+      output: web, pdf
+    - title: Data visualization
+      url: /data-visualization.html
+      output: web, pdf
+    - title: Statistics basics
+      url: /statistics-basics.html
+      output: web, pdf
+    - title: Probability and sampling
+      url: /probability-sampling.html
+      output: web, pdf
+    - title: Linear algebra
+      url: /linear-algebra.html
+      output: web, pdf
     - title: Classical machine learning
       url: /machine-learning.html
       output: web, pdf
@@ -53,6 +77,9 @@ entries:
       output: web, pdf
     - title: Generative AI
       url: /generative-ai.html
+      output: web, pdf
+    - title: AI exercise notebooks
+      url: /ai-exercises.html
       output: web, pdf
   - title: Robotics and engineering
     output: web, pdf

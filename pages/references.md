@@ -21,5 +21,6 @@ We will prefer official documentation and primary educational material. Links ar
 - [Arduino documentation](https://docs.arduino.cc/)
 - [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/)
 - [Git documentation](https://git-scm.com/doc)
+- [TechClub AI exercise source repository](https://github.com/sangit6031hub/claude-ai-exercise)
 
 When a lesson is expanded, it will identify the specific reference used, the access date where relevant, and any adaptations made for students.

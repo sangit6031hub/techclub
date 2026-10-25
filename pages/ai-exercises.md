@@ -1,0 +1,37 @@
+---
+title: "Sample AI exercises"
+keywords: ai exercises, notebooks, prompt engineering, chatbot, rag
+permalink: ai-exercises.html
+summary: Downloadable notebook exercises adapted from the TechClub AI engineering practice repository.
+---
+
+# Sample AI exercises
+
+These exercises are adapted from the companion repository [sangit6031hub/claude-ai-exercise](https://github.com/sangit6031hub/claude-ai-exercise). The original source path is recorded in each notebook and lesson page. Outputs were cleared before import.
+
+## Recommended order
+
+1. [Prompt structure exercise](/ai-prompt-structure.html) — Learn how roles, instructions, and message structure affect a model request.
+2. [Chatbot with GitHub Models](/ai-chatbot-github-models.html) — Send a request to a hosted model using an environment variable for authentication.
+3. [RAG document chunking](/ai-rag-chunking.html) — Explore how documents can be split into useful retrieval units without an API key.
+
+## Downloadable notebooks
+
+| Exercise | Notebook | API key |
+|---|---|---|
+| Prompt structure | [01-prompt-structure.ipynb](/techclub/notebooks/ai-exercises/01-prompt-structure.ipynb) | Anthropic-compatible key and model name |
+| Chatbot | [02-chatbot-github-models.ipynb](/techclub/notebooks/ai-exercises/02-chatbot-github-models.ipynb) | GitHub Models token |
+| RAG chunking | [03-rag-chunking.ipynb](/techclub/notebooks/ai-exercises/03-rag-chunking.ipynb) | None |
+
+## Safety and setup
+
+- Never place an API key directly in a notebook.
+- Use environment variables or a local secret manager.
+- Do not upload student names, faces, private conversations, or school records.
+- Treat model output as unverified until a person checks it.
+- Read the Markdown lesson before running the notebook.
+- The hosted-model exercises may incur usage limits or costs depending on the provider account.
+
+## Next steps
+
+After these exercises, continue to [Generative AI and language systems](/generative-ai.html), then build the [citation-based study assistant project](/projects.html).
