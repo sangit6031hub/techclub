@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  pages: write
 
 concurrency:
   group: pages
@@ -30,8 +31,11 @@ jobs:
           bundler-cache: true
 
       - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Build site
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
