@@ -7,7 +7,7 @@ summary: Make AI and robotics projects reliable, testable, safe, and explainable
 
 # AI engineering, safety, and research
 
-**Status:** Curriculum outline; content will follow the core modules.
+**Status:** Cross-cutting track. Apply these practices from the first project, not only at the end.
 
 ## Ordered subtopics
 
@@ -23,3 +23,13 @@ summary: Make AI and robotics projects reliable, testable, safe, and explainable
 10. Presenting results and building a portfolio
 
 Every project will include its purpose, data sources, limitations, evaluation, safety notes, and next steps.
+
+## Minimum release checklist
+
+- Reproducible setup instructions
+- No secrets in code, notebooks, logs, or screenshots
+- Normal, edge, and failure tests
+- Human review for consequential outputs
+- Privacy and consent boundary
+- Known limitations and out-of-scope uses
+- A rollback or safe-stop plan for deployed systems

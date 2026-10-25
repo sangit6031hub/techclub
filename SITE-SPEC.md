@@ -94,13 +94,13 @@ External links opened by the navigation automatically receive `target="_blank"` 
 
 ### Internal links
 
-Use the stable permalink:
+Use the stable permalink. For links that must work when the site is deployed under `baseurl: /techclub`, prefer Jekyll's `relative_url` filter:
 
-```markdown
-[Functions and readable code](/python-functions.html)
+```liquid
+[Functions and readable code]({{ "/python-functions.html" | relative_url }})
 ```
 
-Use the existing `{% include links.html %}` at the end of legacy pages that rely on generated reference links. New TechClub pages should prefer explicit absolute-root links because they are easier to review.
+For Markdown-only references, a root-relative link such as `/python-functions.html` is acceptable in local previews but may omit the production base path. Use the `relative_url` form for new pages when deployment under a subpath matters. Use the existing `{% include links.html %}` at the end of legacy pages that rely on generated reference links.
 
 ### Anchors
 

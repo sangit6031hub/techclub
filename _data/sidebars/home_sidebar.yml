@@ -12,8 +12,20 @@ entries:
     - title: Curriculum overview
       url: /curriculum.html
       output: web, pdf
+    - title: Getting started
+      url: /getting-started.html
+      output: web, pdf
     - title: Projects
       url: /projects.html
+      output: web, pdf
+    - title: Project rubric
+      url: /project-rubric.html
+      output: web, pdf
+    - title: Glossary
+      url: /glossary.html
+      output: web, pdf
+    - title: Troubleshooting
+      url: /troubleshooting.html
       output: web, pdf
     - title: Jupyter notebooks
       url: /jupyter-notebooks.html

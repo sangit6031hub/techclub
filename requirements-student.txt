@@ -1,0 +1,12 @@
+# Optional Python environment for the TechClub data and notebook lessons.
+# Install with: python -m pip install -r requirements-student.txt
+jupyterlab
+numpy
+pandas
+matplotlib
+scikit-learn
+nbformat
+
+# Install only when running the API-based AI exercises:
+# anthropic
+# python-dotenv

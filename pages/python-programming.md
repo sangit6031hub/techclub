@@ -11,8 +11,8 @@ summary: Practice problem solving and computer science with Python.
 
 ## Ordered subtopics
 
-1. [Decomposing problems and writing pseudocode](/python-first-program.html)
-2. [Functions and reusable modules](/python-functions.html)
+1. [Decomposing problems and writing pseudocode]({{ "/python-first-program.html" | relative_url }})
+2. [Functions and reusable modules]({{ "/python-functions.html" | relative_url }})
 3. Text and file processing
 4. APIs, JSON, and network requests
 5. Classes and object-oriented design

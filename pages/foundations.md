@@ -20,14 +20,14 @@ summary: Begin with the tools and concepts needed for every later TechClub topic
 1. What computers, programs, AI, and robots do
 2. Files, folders, and the command line
 3. Python installation and virtual environments
-4. [Your first Python program](/python-first-program.html)
-5. [Variables, values, and expressions](/python-variables.html)
-6. [Conditions and loops](/python-conditions-loops.html)
+4. [Your first Python program]({{ "/python-first-program.html" | relative_url }})
+5. [Variables, values, and expressions]({{ "/python-variables.html" | relative_url }})
+6. [Conditions and loops]({{ "/python-conditions-loops.html" | relative_url }})
 7. Lists, dictionaries, and structured data
-8. [Functions and readable code](/python-functions.html)
+8. [Functions and readable code]({{ "/python-functions.html" | relative_url }})
 9. Errors, debugging, and testing
 10. Git, GitHub, and collaboration
-11. [Jupyter notebook workflow](/jupyter-notebooks.html)
+11. [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }})
 
 ## Beginner checkpoint
 

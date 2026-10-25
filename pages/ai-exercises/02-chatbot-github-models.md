@@ -7,7 +7,7 @@ summary: Build a small chatbot using a hosted model endpoint and an environment 
 
 {% include note.html content="Review the setup and never commit API keys or private data." %}
 
-[Download the runnable notebook](/techclub/notebooks/ai-exercises/02-chatbot-github-models.ipynb)
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/02-chatbot-github-models.ipynb" | relative_url }})
 
 > **TechClub adaptation:** This downloadable exercise was imported for educational use from the source repository listed below. Outputs were cleared; do not add API keys or private data.
 >

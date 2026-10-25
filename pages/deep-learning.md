@@ -7,7 +7,14 @@ summary: Understand neural networks and train small deep-learning models.
 
 # Deep learning
 
-**Status:** Curriculum outline; lesson content is being added.
+**Status:** Advanced outline. Begin after classical machine learning and linear algebra.
+
+## Prerequisites
+
+- A complete classical ML project with evaluation
+- Arrays, vectors, matrix multiplication, and gradients
+- Python functions and basic debugging
+- Ability to explain overfitting and validation
 
 ## Ordered subtopics
 
@@ -23,3 +30,7 @@ summary: Understand neural networks and train small deep-learning models.
 10. Experiment tracking, interpretability, and limitations
 
 **Planned project:** train and evaluate an image classifier with a documented error analysis.
+
+## Completion evidence
+
+Submit a training notebook with a baseline, train/validation curves, a saved model, at least five inspected errors, and a clear statement of where the model should not be used.

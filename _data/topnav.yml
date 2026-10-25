@@ -6,6 +6,8 @@ topnav:
       url: /curriculum.html
     - title: Foundations
       url: /foundations.html
+    - title: Getting started
+      url: /getting-started.html
     - title: AI exercises
       url: /ai-exercises.html
     - title: Projects

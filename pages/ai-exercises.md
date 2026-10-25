@@ -11,17 +11,17 @@ These exercises are adapted from the companion repository [sangit6031hub/claude-
 
 ## Recommended order
 
-1. [Prompt structure exercise](/ai-prompt-structure.html) — Learn how roles, instructions, and message structure affect a model request.
-2. [Chatbot with GitHub Models](/ai-chatbot-github-models.html) — Send a request to a hosted model using an environment variable for authentication.
-3. [RAG document chunking](/ai-rag-chunking.html) — Explore how documents can be split into useful retrieval units without an API key.
+1. [Prompt structure exercise]({{ "/ai-prompt-structure.html" | relative_url }}) — Learn how roles, instructions, and message structure affect a model request.
+2. [Chatbot with GitHub Models]({{ "/ai-chatbot-github-models.html" | relative_url }}) — Send a request to a hosted model using an environment variable for authentication.
+3. [RAG document chunking]({{ "/ai-rag-chunking.html" | relative_url }}) — Explore how documents can be split into useful retrieval units without an API key.
 
 ## Downloadable notebooks
 
 | Exercise | Notebook | API key |
 |---|---|---|
-| Prompt structure | [01-prompt-structure.ipynb](/techclub/notebooks/ai-exercises/01-prompt-structure.ipynb) | Anthropic-compatible key and model name |
-| Chatbot | [02-chatbot-github-models.ipynb](/techclub/notebooks/ai-exercises/02-chatbot-github-models.ipynb) | GitHub Models token |
-| RAG chunking | [03-rag-chunking.ipynb](/techclub/notebooks/ai-exercises/03-rag-chunking.ipynb) | None |
+| Prompt structure | [01-prompt-structure.ipynb]({{ "/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }}) | Anthropic-compatible key and model name |
+| Chatbot | [02-chatbot-github-models.ipynb]({{ "/notebooks/ai-exercises/02-chatbot-github-models.ipynb" | relative_url }}) | GitHub Models token |
+| RAG chunking | [03-rag-chunking.ipynb]({{ "/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }}) | None |
 
 ## Safety and setup
 
@@ -34,4 +34,4 @@ These exercises are adapted from the companion repository [sangit6031hub/claude-
 
 ## Next steps
 
-After these exercises, continue to [Generative AI and language systems](/generative-ai.html), then build the [citation-based study assistant project](/projects.html).
+After these exercises, continue to [Generative AI and language systems]({{ "/generative-ai.html" | relative_url }}), then build the [citation-based study assistant project]({{ "/projects.html" | relative_url }}).

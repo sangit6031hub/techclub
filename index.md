@@ -14,10 +14,10 @@ TechClub helps students move from their first Python program to responsible AI a
 
 ## Start here
 
-1. Read the [learning path overview](/curriculum.html).
-2. Begin with [computing and Python foundations](/foundations.html).
-3. Use the [Jupyter notebook workflow](/jupyter-notebooks.html) for experiments.
-4. Choose a project from [the project studio](/projects.html).
+1. Read the [learning path overview]({{ "/curriculum.html" | relative_url }}).
+2. Begin with [computing and Python foundations]({{ "/foundations.html" | relative_url }}).
+3. Use the [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }}) for experiments.
+4. Choose a project from [the project studio]({{ "/projects.html" | relative_url }}).
 
 ## The path
 

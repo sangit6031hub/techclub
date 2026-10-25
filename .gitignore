@@ -6,3 +6,12 @@ _pdf
 .idea
 vendor/
 .bundle/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

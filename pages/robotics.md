@@ -7,7 +7,13 @@ summary: Connect code to sensors, motors, circuits, and safe physical systems.
 
 # Robotics foundations
 
-**Status:** Curriculum outline; lesson content is being added.
+**Status:** Hardware-aware outline. Simulation is the default when hardware is unavailable.
+
+## Prerequisites
+
+- Python conditions, loops, functions, and debugging
+- Basic measurement units and graphs
+- Adult supervision for powered circuits, batteries, and moving parts
 
 ## Ordered subtopics
 
@@ -23,3 +29,7 @@ summary: Connect code to sensors, motors, circuits, and safe physical systems.
 10. Simulation, logging, and emergency stops
 
 **Planned projects:** traffic light, line follower, obstacle avoider, and sensor station.
+
+## Completion evidence
+
+Demonstrate a sensor-to-action loop, explain the units and uncertainty of the sensor, include an emergency stop or safe shutdown, and show behavior in at least one unexpected condition.

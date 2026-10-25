@@ -7,7 +7,7 @@ summary: A growing collection of project ideas organized by prerequisite level.
 
 # Project studio
 
-**Status:** Project catalog placeholder; detailed briefs are next.
+Use the [project rubric and portfolio checklist]({{ "/project-rubric.html" | relative_url }}) for every project. Start small, define a testable result, and document what did not work.
 
 ## Explorer projects
 
@@ -39,3 +39,12 @@ summary: A growing collection of project ideas organized by prerequisite level.
 - Reproduction of a published experiment
 
 Each project brief will include objectives, prerequisites, milestones, acceptance tests, safety considerations, and extension challenges.
+
+## Recommended project workflow
+
+1. Choose a problem that can be completed in one or two sessions.
+2. Write the input, process, output, and success test.
+3. Build the smallest working version.
+4. Add one test for a normal case and one edge case.
+5. Explain the result and limitation.
+6. Extend only after the baseline works.

@@ -7,7 +7,14 @@ summary: Learn how modern language and multimodal AI systems work and how to use
 
 # Generative AI and language systems
 
-**Status:** Curriculum outline; lesson content is being added.
+**Status:** Advanced outline. Use the sample AI exercises as preparation.
+
+## Prerequisites
+
+- Python functions and JSON
+- Basic probability and evaluation
+- [Sample AI exercises]({{ "/ai-exercises.html" | relative_url }})
+- A clear understanding that generated text is not automatically evidence
 
 ## Ordered subtopics
 
@@ -23,3 +30,7 @@ summary: Learn how modern language and multimodal AI systems work and how to use
 10. Multimodal systems and accessibility
 
 **Planned project:** build a citation-based study assistant over a small, approved document set.
+
+## Completion evidence
+
+Submit a small application with an approved document set, citations, at least ten evaluation questions, a hallucination/error log, a privacy boundary, and a human-review step.
