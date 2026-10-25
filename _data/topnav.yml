@@ -1,34 +1,34 @@
-## Topnav single links
-## if you want to list an external url, use external_url instead of url. the theme will apply a different link base.
+## TechClub navigation
 topnav:
-- title: Topnav
+- title: Learn
   items:
-    - title: Project repository
-      external_url: https://example.com/example-documentation-site
-    - title: News
-      url: /news
+    - title: Curriculum
+      url: /curriculum.html
+    - title: Foundations
+      url: /foundations.html
+    - title: Projects
+      url: /projects.html
+    - title: References
+      url: /references.html
 
-#Topnav dropdowns
 topnav_dropdowns:
-- title: Topnav dropdowns
+- title: Topics
   folders:
-    - title: Jekyll Help
+    - title: AI and ML
       folderitems:
-        - title: Jekyll Talk
-          external_url: https://talk.jekyllrb.com
-        - title: Jekyll documentation
-          external_url: http://jekyllrb.com/docs/home/
-        - title: Jekyll on Stack Overflow
-          external_url: http://stackoverflow.com/questions/tagged/jekyll
-        - title: Project documentation
-          url: /mydoc_introduction.html
-    - title: Products
+        - title: Data and mathematics
+          url: /data-mathematics.html
+        - title: Classical machine learning
+          url: /machine-learning.html
+        - title: Deep learning
+          url: /deep-learning.html
+        - title: Generative AI
+          url: /generative-ai.html
+    - title: Robotics
       folderitems:
-        - title: Jekyll Documentation Theme
-          url: /mydoc_introduction.html
-        - title: Product 1
-          url: /p1_landing_page.html
-        - title: Product 2
-          url: /p2_landing_page.html
-
-# Copyright 2026 TechClub
+        - title: Robotics foundations
+          url: /robotics.html
+        - title: ROS 2 and autonomy
+          url: /ros2-autonomy.html
+        - title: Engineering and safety
+          url: /engineering-safety.html

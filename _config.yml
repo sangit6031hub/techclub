@@ -1,18 +1,18 @@
-repository: example-org/example-documentation-site
+repository: sangit6031hub/techclub
 
 output: web
 # this property is useful for conditional filtering of content that is separate from the PDF.
 
-topnav_title: Jekyll Documentation Theme
+topnav_title: TechClub AI & Robotics
 # this appears on the top navigation bar next to the home button
 
-site_title: Jekyll theme for documentation
+site_title: TechClub AI, ML & Robotics
 # this appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
 company_name: TechClub
 # this appears in the footer
 
-github_editme_path: example-org/example-documentation-site/blob/gh-pages/
+github_editme_path: sangit6031hub/techclub/blob/main/
 # if you're using Github, provide the basepath to the branch you've created for reviews, following the sample here. if not, leave this value blank.
 
 # gitlab_editme_path: example-org/example-documentation-site/blob/gh-pages/
@@ -33,9 +33,9 @@ exclude:
   - vendor
 # these are the files and directories that jekyll will exclude from the build
 
-feedback_subject_line: Jekyll documentation theme
+feedback_subject_line: TechClub curriculum feedback
 
-feedback_email: contact@example.com
+feedback_email:
 # used as a contact email for the Feedback link in the top navigation bar
 
 # feedback_disable: true
@@ -106,12 +106,12 @@ sidebars:
 - product2_sidebar
 - other
 
-description: "Intended as a documentation theme based on Jekyll for technical writers documenting software and other technical products, this theme has all the elements you would need to handle multiple products with both multi-level sidebar navigation, tags, and other documentation features."
+description: "A project-first learning path for school students exploring programming, artificial intelligence, machine learning, and robotics."
 # the description is used in the feed.xml file
 
 # needed for sitemap.xml file only
-# url: https://example.com
-# baseurl: /example-documentation-site
+url: https://sangit6031hub.github.io
+baseurl: /techclub
 
 
 github: [metadata]

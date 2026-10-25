@@ -1,24 +1,74 @@
-# This is your sidebar TOC. The sidebar code loops through sections here and provides the appropriate formatting.
-
 entries:
-- title: Sidebar
-  levels: one
+- title: TechClub learning path
+  product: TechClub
+  version: 1.0
   folders:
-
-  - title: Products
-    output: web
+  - title: Start
+    output: web, pdf
     folderitems:
-    - title: News
-      url: /news.html
-      output: web
-    - title: Theme instructions
-      url: /mydoc_introduction.html
-      output: web
-    - title: Product 1
-      url: /p1_landing_page.html
-      output: web
-    - title: Product 2
-      url: /p2_landing_page.html
-      output: web
-
-# Copyright 2026 TechClub
+    - title: Home
+      url: /index.html
+      output: web, pdf
+    - title: Curriculum overview
+      url: /curriculum.html
+      output: web, pdf
+    - title: Projects
+      url: /projects.html
+      output: web, pdf
+    - title: Jupyter notebooks
+      url: /jupyter-notebooks.html
+      output: web, pdf
+  - title: Foundations
+    output: web, pdf
+    folderitems:
+    - title: Computing and Python
+      url: /foundations.html
+      output: web, pdf
+    - title: Programming practice
+      url: /python-programming.html
+      output: web, pdf
+    - title: First Python program
+      url: /python-first-program.html
+      output: web, pdf
+    - title: Variables and expressions
+      url: /python-variables.html
+      output: web, pdf
+    - title: Conditions and loops
+      url: /python-conditions-loops.html
+      output: web, pdf
+    - title: Functions
+      url: /python-functions.html
+      output: web, pdf
+  - title: Data and machine learning
+    output: web, pdf
+    folderitems:
+    - title: Data and mathematics
+      url: /data-mathematics.html
+      output: web, pdf
+    - title: Classical machine learning
+      url: /machine-learning.html
+      output: web, pdf
+    - title: Deep learning
+      url: /deep-learning.html
+      output: web, pdf
+    - title: Generative AI
+      url: /generative-ai.html
+      output: web, pdf
+  - title: Robotics and engineering
+    output: web, pdf
+    folderitems:
+    - title: Robotics foundations
+      url: /robotics.html
+      output: web, pdf
+    - title: ROS 2 and autonomy
+      url: /ros2-autonomy.html
+      output: web, pdf
+    - title: Engineering and safety
+      url: /engineering-safety.html
+      output: web, pdf
+  - title: References
+    output: web, pdf
+    folderitems:
+    - title: Learning references
+      url: /references.html
+      output: web, pdf

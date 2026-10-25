@@ -1,0 +1,71 @@
+---
+title: "Jupyter notebook workflow"
+keywords: jupyter, notebooks, experiments
+permalink: jupyter-notebooks.html
+summary: A repeatable notebook pattern for explaining, running, and sharing experiments.
+---
+
+# Jupyter notebook workflow
+
+**Status:** Starter guide.
+
+Every TechClub notebook will use this pattern:
+
+1. **Title and question** — What are we trying to learn?
+2. **Objectives and prerequisites**
+3. **Concept notes** — Explain the idea before the code.
+4. **Setup cell** — Imports and reproducible configuration.
+5. **Small example** — One concept, one visible result.
+6. **Experiment** — Change one variable and observe.
+7. **Interpretation** — Explain what the output means.
+8. **Practice** — Complete a partially written example.
+9. **Reflection** — Record limitations and next questions.
+10. **References** — Link to primary documentation.
+
+Notebook lessons will be runnable locally and, where possible, in a browser-based environment.
+
+## Setup
+
+Install Jupyter in a project-specific environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip jupyter
+jupyter lab
+```
+
+On Windows PowerShell, activate the environment with:
+
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip jupyter
+jupyter lab
+```
+
+## First experiment
+
+Create a code cell and run:
+
+```python
+name = "Ada"
+favorite_number = 7
+
+print(f"Hello, {name}!")
+print(f"Twice your number is {favorite_number * 2}.")
+```
+
+Then change one value, run the cell again, and describe exactly what changed. A notebook is an experiment log: keep the explanation next to the code that produced the result.
+
+## Notebook quality checklist
+
+- Restart the kernel and run all cells from top to bottom.
+- Keep setup and imports near the beginning.
+- Give variables descriptive names.
+- Show units for measurements.
+- Label charts and explain patterns.
+- Record assumptions and surprising results.
+- Avoid putting passwords, private data, or API keys in a notebook.
+
+See the [official Jupyter documentation](https://docs.jupyter.org/en/latest/) for notebook and JupyterLab concepts.
