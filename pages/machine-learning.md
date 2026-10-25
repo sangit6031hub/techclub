@@ -7,7 +7,7 @@ summary: Build, evaluate, and explain introductory machine-learning models.
 
 # Classical machine learning
 
-**Status:** Next build phase. Complete the data and mathematics track first.
+**Status:** Classical ML track in progress. Complete the data and mathematics track first.
 
 ## Prerequisites
 
@@ -29,11 +29,11 @@ By the end of this stage, students should be able to:
 
 ## Ordered subtopics
 
-1. Features, labels, training, and inference
-2. Baselines and splitting data
-3. Linear regression
-4. Classification and logistic regression
-5. Confusion matrices and evaluation metrics
+1. [Features, labels, training, and inference](/ml-features-labels.html)
+2. [Baselines and train/test splits](/ml-baselines-splits.html)
+3. [Linear regression](/ml-linear-regression.html)
+4. [Classification and logistic regression](/ml-classification.html)
+5. [Confusion matrices and evaluation metrics](/ml-evaluation.html)
 6. Overfitting, underfitting, and cross-validation
 7. Decision trees and ensembles
 8. Nearest neighbors and support-vector machines

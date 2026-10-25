@@ -84,6 +84,21 @@ entries:
     - title: Classical machine learning
       url: /machine-learning.html
       output: web, pdf
+    - title: Features and labels
+      url: /ml-features-labels.html
+      output: web, pdf
+    - title: Baselines and splits
+      url: /ml-baselines-splits.html
+      output: web, pdf
+    - title: Linear regression
+      url: /ml-linear-regression.html
+      output: web, pdf
+    - title: Classification
+      url: /ml-classification.html
+      output: web, pdf
+    - title: Evaluation metrics
+      url: /ml-evaluation.html
+      output: web, pdf
     - title: Deep learning
       url: /deep-learning.html
       output: web, pdf
