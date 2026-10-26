@@ -441,6 +441,7 @@ Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding 
 - state whether an API key or paid service is required;
 - warn students not to commit secrets or private data;
 - explain how outputs were handled during import.
+- link to the [VS Code Jupyter workflow]({{ "/jupyter-notebooks.html" | relative_url }}) when students are expected to run the notebook in VS Code.
 
 When importing a notebook:
 
@@ -452,5 +453,7 @@ When importing a notebook:
 6. Convert the notebook to Markdown with `jupyter nbconvert --to markdown`.
 7. Add TechClub front matter to the converted Markdown page.
 8. Compile or run safe code examples and document external setup requirements.
+
+The supported student workflow is either JupyterLab or VS Code with the Microsoft Python and Jupyter extensions. Notebook lessons must not assume that the editor's selected interpreter and the terminal's active environment are the same; setup instructions should show how students verify `sys.executable` and select the matching kernel.
 
 When this document and a sample page disagree, prefer the implementation in the include/layout/data file, update this specification, and then update the page to the current pattern.

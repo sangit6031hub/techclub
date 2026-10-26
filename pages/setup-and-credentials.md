@@ -114,6 +114,45 @@ python -m ipykernel install --user --name techclub-project --display-name "Pytho
 
 Read [the Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }}) before running an imported exercise.
 
+## 3a. Use Jupyter in VS Code
+
+VS Code can run notebooks through its official extensions, so you do not have to open JupyterLab in a browser.
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/).
+2. Open the **Extensions** view (`View` → `Extensions`).
+3. Install **Python** by Microsoft (`ms-python.python`).
+4. Install **Jupyter** by Microsoft (`ms-toolsai.jupyter`).
+5. Open the project folder that contains `.venv`.
+6. Open an existing `.ipynb` file or create a new Jupyter Notebook from the Command Palette.
+7. Select the `.venv` interpreter:
+   - Open the Command Palette with `Cmd+Shift+P` on macOS or `Ctrl+Shift+P` on Windows/Linux.
+   - Run **Python: Select Interpreter**.
+   - Choose the interpreter inside `.venv`.
+8. In the notebook's top-right **Select Kernel** menu, choose the same `.venv` Python environment.
+9. Run the setup cell first, then run cells from top to bottom with the play button or `Shift+Enter`.
+
+Verify the selected kernel with:
+
+```python
+import sys
+print(sys.executable)
+```
+
+The printed path should contain `.venv`. If the environment is not listed, run the `ipykernel` installation command above in the activated environment, then reload VS Code and select the kernel again.
+
+Useful VS Code actions:
+
+| Action | How |
+|---|---|
+| Run the current cell | `Shift+Enter` or the cell play button |
+| Run all cells | Notebook toolbar → **Run All** |
+| Restart notebook state | Notebook toolbar → **Restart Kernel** |
+| Choose another environment | **Select Kernel** → choose a different Python interpreter |
+| Inspect variables | Open the **Variables** view while a cell is paused or after it runs |
+| Convert a Python script into cells | Separate sections with `# %%`, then use **Run Cell** |
+
+Do not use the **Run All** button until you have read the notebook. Imported notebooks may call external services, create files, or use credentials.
+
 ## 4. Install optional packages
 
 Install packages into the active environment with `python -m pip`:

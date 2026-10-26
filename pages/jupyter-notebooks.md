@@ -35,6 +35,38 @@ python -m pip install --upgrade pip jupyter
 jupyter lab
 ```
 
+## Use notebooks from the VS Code plugin
+
+You can work in the VS Code editor with the Microsoft **Python** and **Jupyter** extensions:
+
+1. Install [VS Code](https://code.visualstudio.com/).
+2. Install the **Python** extension (`ms-python.python`) and **Jupyter** extension (`ms-toolsai.jupyter`) from the Extensions view.
+3. Open the project folder, not only the notebook file.
+4. Use **Python: Select Interpreter** from the Command Palette and choose `.venv`.
+5. Open or create an `.ipynb` file.
+6. Use the notebook's **Select Kernel** menu to choose that same `.venv` interpreter.
+7. Run the setup cell first, then run cells in order with `Shift+Enter`.
+
+Check the kernel before installing or importing packages:
+
+```python
+import sys
+print(sys.executable)
+```
+
+The path should point into the project's `.venv`. Installing a package in one Python environment does not make it available in a different notebook kernel.
+
+### VS Code notebook controls
+
+- **Run cell:** `Shift+Enter` or the play button beside a cell.
+- **Run all:** use only after reviewing the notebook.
+- **Restart kernel:** use when cells have been run out of order or variables are stale.
+- **Select kernel:** use the top-right kernel picker whenever the interpreter changes.
+- **Variables:** inspect values while learning or debugging.
+- **Python scripts:** use `# %%` markers to create runnable cells in a `.py` file.
+
+The VS Code extension is an editor interface; the notebook still runs in a Python environment. Keep the environment active when installing packages and keep the kernel selection consistent.
+
 On Windows PowerShell, activate the environment with:
 
 ```powershell
@@ -75,6 +107,9 @@ Then change one value, run the cell again, and describe exactly what changed. A 
 - **Unclear output:** print labels, units, and the input used for a result.
 - **Non-reproducible randomness:** set and record a seed for teaching experiments.
 - **Uninstallable dependencies:** record the Python version and package versions.
+- **VS Code cannot find a kernel:** select the `.venv` interpreter, install `ipykernel` in that environment, reload VS Code, and select the kernel again.
+- **Imports work in the terminal but not the notebook:** compare `sys.executable` in both places; they are probably different environments.
+- **Notebook opens as raw JSON:** install or enable the Microsoft Jupyter extension and reopen the `.ipynb` file.
 
 ## Responsible notebook practice
 

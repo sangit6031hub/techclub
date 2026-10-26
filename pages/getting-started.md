@@ -46,7 +46,7 @@ You need:
 - an account or local folder for saving projects;
 - permission to install software on the computer.
 
-Use the [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }}) for experiments. Use a project-specific virtual environment rather than installing every package globally.
+Use the [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }}) for experiments. You can run notebooks in the browser with JupyterLab or in VS Code with the Microsoft Python and Jupyter extensions. Use a project-specific virtual environment rather than installing every package globally.
 
 ```bash
 python3 -m venv .venv
