@@ -430,7 +430,7 @@ Do not add a special layout for a student lesson when headings, Markdown, code, 
 
 ## 16. Notebook imports and downloadable exercises
 
-Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding student-facing Markdown lesson under `pages/stage-4-deep-generative-ai/ai-exercises/`. The Markdown lesson must:
+Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding student-facing Markdown lesson under `pages/ai-exercises/`. The Markdown lesson must:
 
 - explain the exercise's learning goal and prerequisites;
 - link to the downloadable `.ipynb` file;

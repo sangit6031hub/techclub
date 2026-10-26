@@ -54,7 +54,7 @@ topnav:
           - title: Generative AI
             url: /pages/stage-4-deep-generative-ai/generative-ai.html
           - title: AI exercises
-            url: /pages/stage-4-deep-generative-ai/ai-exercises.html
+            url: /pages/ai-exercises/index.html
           - title: AI evaluation
             url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
       - title: Stage 5 — Robotics and engineering
@@ -72,27 +72,27 @@ topnav:
       - title: Exercise library
         items:
           - title: Exercise index
-            url: /pages/stage-4-deep-generative-ai/ai-exercises.html
+            url: /pages/ai-exercises/index.html
           - title: API fundamentals
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/001_requests.html
+            url: /pages/ai-exercises/api-fundamentals/001_requests.html
           - title: Prompt structure
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/01-prompt-structure.html
+            url: /pages/ai-exercises/01-prompt-structure.html
           - title: Chatbot with GitHub Models
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/02-chatbot-github-models.html
+            url: /pages/ai-exercises/02-chatbot-github-models.html
           - title: RAG document chunking
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/03-rag-chunking.html
+            url: /pages/ai-exercises/03-rag-chunking.html
       - title: API fundamentals lessons
         items:
           - title: Sending API requests
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/001_requests.html
+            url: /pages/ai-exercises/api-fundamentals/001_requests.html
           - title: System prompts
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/002_system_prompt.html
+            url: /pages/ai-exercises/api-fundamentals/002_system_prompt.html
           - title: Temperature and sampling
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/003_temperature.html
+            url: /pages/ai-exercises/api-fundamentals/003_temperature.html
           - title: Streaming responses
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/004_streaming.html
+            url: /pages/ai-exercises/api-fundamentals/004_streaming.html
           - title: Structured data responses
-            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/005_structured_data.html
+            url: /pages/ai-exercises/api-fundamentals/005_structured_data.html
   - title: Build & reference
     sections:
       - title: Build

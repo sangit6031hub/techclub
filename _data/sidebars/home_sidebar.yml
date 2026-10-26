@@ -137,25 +137,6 @@ entries:
     - title: Generative AI overview
       url: /pages/stage-4-deep-generative-ai/generative-ai.html
       output: web
-      subfolders:
-      - title: AI exercises
-        output: web
-        subfolderitems:
-        - title: Exercise collection
-          url: /pages/stage-4-deep-generative-ai/ai-exercises.html
-          output: web
-        - title: Prompt structure
-          url: /pages/stage-4-deep-generative-ai/ai-exercises/01-prompt-structure.html
-          output: web
-        - title: Chatbot with GitHub Models
-          url: /pages/stage-4-deep-generative-ai/ai-exercises/02-chatbot-github-models.html
-          output: web
-        - title: RAG document chunking
-          url: /pages/stage-4-deep-generative-ai/ai-exercises/03-rag-chunking.html
-          output: web
-        - title: Evaluating generative AI systems
-          url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
-          output: web
 
   - title: Stage 5 — Robotics and engineering
     output: web

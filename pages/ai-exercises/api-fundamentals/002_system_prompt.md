@@ -1,10 +1,10 @@
 ---
-title: "API fundamentals: 002 System Prompt Exercise"
+title: "API fundamentals: 002 System Prompt"
 keywords: ai exercises, api fundamentals, generative ai
 summary: A complete API fundamentals exercise converted from the local reference notebook.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/api-fundamentals/002_system_prompt_exercise.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/002_system_prompt.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 
@@ -36,7 +36,7 @@ def add_message(messages, content, role):
 def chat(messages, system=None):
     params = {
         "model": model,
-        "max_tokens": 200,
+        "max_tokens": 1000,
         "messages": messages,
     }
 
@@ -52,20 +52,13 @@ def chat(messages, system=None):
 ```python
 messages = []
 
-"""
-QUESTION:
--> Make claude to respond as concise as possible.
-"""
-
 system_prompt = """
-# You are a expert Python programmer.
-# Answer the user's questions with clear, short and concise code examples.
-You are a Python engineer who writes very concise code.
+You are a patient math tutor.
+Do not directly answer a student's question.
+Guide them to a solution step by step.
 """
 
-add_message(messages,
-            "Write a Python function that checks a string for duplicate characters.",
-            role="user")
+add_message(messages, "How do I solve 5x+3=2 for x?", "user")
 answer = chat(messages, system=system_prompt)
 
 print(answer)

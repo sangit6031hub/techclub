@@ -4,7 +4,7 @@ keywords: prompt structure, prompt engineering, generative ai
 summary: Practice message roles, system instructions, and prompt structure.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 

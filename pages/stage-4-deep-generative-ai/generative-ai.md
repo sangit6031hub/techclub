@@ -12,7 +12,7 @@ summary: Learn how modern language and multimodal AI systems work and how to use
 
 - Python functions and JSON
 - Basic probability and evaluation
-- [Sample AI exercises]({{ "/pages/stage-4-deep-generative-ai/ai-exercises.html" | relative_url }})
+- [Sample AI exercises]({{ "/pages/ai-exercises/index.html" | relative_url }})
 - A clear understanding that generated text is not automatically evidence
 
 ## Learning objectives

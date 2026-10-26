@@ -4,7 +4,7 @@ keywords: ai exercises, api fundamentals, generative ai
 summary: A complete API fundamentals exercise converted from the local reference notebook.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/api-fundamentals/004_streaming.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/004_streaming.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 

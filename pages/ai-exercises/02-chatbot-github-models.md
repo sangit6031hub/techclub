@@ -4,7 +4,7 @@ keywords: chatbot, generative ai, api, exercise
 summary: Build a small chatbot using a hosted model endpoint and an environment variable for authentication.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/02-chatbot-github-models.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/02-chatbot-github-models.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 

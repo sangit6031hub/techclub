@@ -4,7 +4,7 @@ keywords: rag, retrieval, generative ai, exercise
 summary: Explore character, sentence, and section-based chunking without requiring an API key.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 

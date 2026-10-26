@@ -25,6 +25,6 @@ We will prefer official documentation and primary educational material. Links ar
 - [Arduino documentation](https://docs.arduino.cc/)
 - [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/)
 - [Git documentation](https://git-scm.com/doc)
-- The AI exercise collection is maintained locally under [AI exercises]({{ "/pages/stage-4-deep-generative-ai/ai-exercises.html" | relative_url }}) with matching Markdown lessons and notebooks.
+- The AI exercise collection is maintained locally under [AI exercises]({{ "/pages/ai-exercises/index.html" | relative_url }}) with matching Markdown lessons and notebooks.
 
 When a lesson is expanded, it will identify the specific reference used, the access date where relevant, and any adaptations made for students.
