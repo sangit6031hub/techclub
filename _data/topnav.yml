@@ -53,8 +53,6 @@ topnav:
             url: /pages/stage-4-deep-generative-ai/types-of-ai.html
           - title: Generative AI
             url: /pages/stage-4-deep-generative-ai/generative-ai.html
-          - title: AI exercises
-            url: /pages/ai-exercises/index.html
           - title: AI evaluation
             url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
       - title: Stage 5 — Robotics and engineering
@@ -73,6 +71,18 @@ topnav:
         items:
           - title: Exercise index
             url: /pages/ai-exercises/index.html
+          - title: Advanced lab map
+            url: /pages/ai-exercises/advanced-labs.html
+          - title: Evaluation and comparison
+            url: /pages/ai-exercises/evaluation-comparison.html
+          - title: Reliability and security
+            url: /pages/ai-exercises/reliability-security.html
+          - title: Tools and agents
+            url: /pages/ai-exercises/tools-agents.html
+          - title: Systems and data
+            url: /pages/ai-exercises/systems-data.html
+          - title: Reproducibility challenge
+            url: /pages/ai-exercises/reproducibility.html
           - title: API fundamentals
             url: /pages/ai-exercises/api-fundamentals/001_requests.html
           - title: Prompt structure

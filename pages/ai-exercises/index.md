@@ -8,6 +8,8 @@ summary: Local Markdown lessons and runnable notebooks for prompt engineering, c
 
 Each exercise is included directly in this repository as a complete Markdown conversion and a matching runnable Jupyter notebook. The Markdown lessons preserve the reference notebook's explanations, exercises, code, and section order. Read the lesson first, then open the matching notebook in VS Code or Jupyter.
 
+For the complete project-based lab sequence, open the [Advanced AI laboratory]({{ "/pages/ai-exercises/advanced-labs.html" | relative_url }}).
+
 ## Recommended order
 
 1. [Prompt structure exercise]({{ "/pages/ai-exercises/01-prompt-structure.html" | relative_url }}) — Learn how roles, instructions, and message structure affect a model request.
