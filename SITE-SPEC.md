@@ -93,7 +93,7 @@ External links opened by the navigation automatically receive `target="_blank"` 
 
 ### Internal links
 
-Use the source-path-derived page URL. For links that must work when the site is deployed under `baseurl: /techclub`, prefer Jekyll's `relative_url` filter:
+Use the source-path-derived page URL. For links that must work when the site is deployed under the configured `baseurl`, prefer Jekyll's `relative_url` filter:
 
 ```liquid
 [Functions and readable code]({{ "/pages/stage-1-foundations/python/functions.html" | relative_url }})

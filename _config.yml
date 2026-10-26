@@ -73,8 +73,8 @@ description: "A project-first learning path for school students exploring progra
 # the description is used in the feed.xml file
 
 # needed for sitemap.xml file only
-url: https://sangit6031hub.github.io
-baseurl: /techclub
+url: https://techclub.a2sandy.com
+baseurl: ""
 
 
 github: [metadata]
