@@ -6,7 +6,7 @@ summary: Local Markdown lessons and runnable notebooks for prompt engineering, c
 
 # AI exercises
 
-Each exercise is included directly in this repository as both a Markdown lesson and a runnable Jupyter notebook. Read the Markdown lesson first, then open the matching notebook in VS Code or Jupyter.
+Each exercise is included directly in this repository as a complete Markdown conversion and a matching runnable Jupyter notebook. The Markdown lessons preserve the reference notebook's explanations, exercises, code, and section order. Read the lesson first, then open the matching notebook in VS Code or Jupyter.
 
 ## Recommended order
 

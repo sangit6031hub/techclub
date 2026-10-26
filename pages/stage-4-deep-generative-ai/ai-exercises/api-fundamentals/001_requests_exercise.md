@@ -1,12 +1,20 @@
 ---
-title: "API requests exercise"
+title: "API fundamentals: 001 Requests Exercise"
 keywords: ai exercises, api fundamentals, generative ai
-summary: Practice sending a safe request and reading the response.
+summary: A complete API fundamentals exercise converted from the local reference notebook.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/001_requests_exercise.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/api-fundamentals/001_requests_exercise.ipynb" | relative_url }})
 
-> This lesson and notebook are stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+> This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+```python
+# Load environment variables
+from dotenv import load_dotenv
+
+load_dotenv()
+```
+
 
 ```python
 # Create an API client
@@ -29,7 +37,7 @@ def chat(messages):
         max_tokens=1000,
         messages=messages,
     )
-    
+
     return message.content[0].text
 ```
 
@@ -49,7 +57,7 @@ while True:
 
     # Call the API
     answer = chat(messages)
-    
+
     # Add generated text to the list messages
     add_message(messages, answer, role="assistant")
 

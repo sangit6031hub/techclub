@@ -4,24 +4,14 @@ keywords: prompt structure, prompt engineering, generative ai
 summary: Practice message roles, system instructions, and prompt structure.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
 
-> This lesson is generated from the matching notebook stored in this repository. Outputs are cleared; do not add API keys or private data.
+> This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 
-> **TechClub exercise:** This notebook is stored in this repository with its Markdown lesson.
+> **TechClub exercise:** This notebook and its complete Markdown lesson are stored in this repository.
 > Outputs are intentionally cleared. Never add API keys or private data.
 > Read the lesson page before running code.
 
-
-# Chapter 1: Basic Prompt Structure
-
-- [Lesson](#lesson)
-- [Exercises](#exercises)
-- [Example Playground](#example-playground)
-
-## Setup
-
-Run the following setup cell to load your API key and establish the `get_completion` helper function.
 
 
 ```python
@@ -66,7 +56,7 @@ At minimum, a call to Claude using the Messages API requires the following param
 
 There are also optional parameters, such as:
 - `system`: the system prompt - more on this below.
-  
+
 - `temperature`: the degree of variability in Claude's response. For these lessons and exercises, we have set `temperature` to 0.
 
 For a complete list of all API parameters, visit our [API documentation](https://docs.anthropic.com/claude/reference/messages_post).
@@ -143,9 +133,9 @@ print(response.content[0].text)
 
 #### System Prompts
 
-You can also use **system prompts**. A system prompt is a way to **provide context, instructions, and guidelines to Claude** before presenting it with a question or task in the "User" turn. 
+You can also use **system prompts**. A system prompt is a way to **provide context, instructions, and guidelines to Claude** before presenting it with a question or task in the "User" turn.
 
-Structurally, system prompts exist separately from the list of `user` & `assistant` messages, and thus belong in a separate `system` parameter (take a look at the structure of the `get_completion` helper function in the [Setup](#setup) section of the notebook). 
+Structurally, system prompts exist separately from the list of `user` & `assistant` messages, and thus belong in a separate `system` parameter (take a look at the structure of the `get_completion` helper function in the [Setup](#setup) section of the notebook).
 
 Within this tutorial, wherever we might utilize a system prompt, we have provided you a `system` field in your completions function. Should you not want to use a system prompt, simply set the `SYSTEM_PROMPT` variable to an empty string.
 

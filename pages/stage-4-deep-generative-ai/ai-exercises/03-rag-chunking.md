@@ -4,29 +4,14 @@ keywords: rag, retrieval, generative ai, exercise
 summary: Explore character, sentence, and section-based chunking without requiring an API key.
 ---
 
-[Download the runnable notebook]({{ "/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
+[Download the runnable notebook]({{ "/notebooks/ai-exercises/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
 
-> This lesson is generated from the matching notebook stored in this repository. Outputs are cleared; do not add API keys or private data.
+> This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
 
-> **TechClub exercise:** This notebook is stored in this repository with its Markdown lesson.
+> **TechClub exercise:** This notebook and its complete Markdown lesson are stored in this repository.
 > Outputs are intentionally cleared. Never add API keys or private data.
 > Read the lesson page before running code.
 
-
-# Introducing Retrieval Augmented Generation
-
-Retrieval Augmented Generation (RAG) is a technique that helps you work with large documents that are too big to fit into a single prompt. Instead of cramming everything into one massive prompt, RAG breaks documents into chunks and only includes the most relevant pieces when answering questions.
-
-## Text chunking strategies
-
-Text chunking is one of the most critical steps in building a RAG (Retrieval Augmented Generation) pipeline. How you break up your documents directly impacts the quality of your entire system. A poor chunking strategy can lead to irrelevant context being inserted into your prompts, causing your AI to give completely wrong answers.
-
-### Strategies
-
-* Size-Based Chunking
-* Structure-Based Chunking
-* Semantic-Based Chunking
-    * You divide text into sentences, then use natural language processing to determine how related consecutive sentences are. You build chunks from groups of related sentences.
 
 
 ```python
@@ -87,20 +72,14 @@ def chunk_by_section(document_text):
 
 
 ```python
-# A small local document keeps this exercise self-contained.
-text = """
-Robots use sensors to observe the world. A distance sensor can help a robot avoid obstacles.
-Good data collection records the unit, time, and conditions of each measurement.
-A retrieval system breaks documents into chunks before searching for relevant evidence.
-"""
+with open("report.md", "r") as f:
+    text = f.read()
 
-# Try each strategy by uncommenting one assignment.
 # chunks = chunk_by_char(text)
-chunks = chunk_by_sentence(text, max_sentences_per_chunk=2, overlap_sentences=1)
+chunks = chunk_by_sentence(text, max_sentences_per_chunk=5, overlap_sentences=1)
 # chunks = chunk_by_section(text)
 
 [print(chunk + "\n----\n") for chunk in chunks]
-
 ```
 
 ##  Choosing Your Strategy
