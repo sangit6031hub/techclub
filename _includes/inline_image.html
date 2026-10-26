@@ -1,3 +1,3 @@
-<img class="inline" src="images/{{include.file}}" alt="{{include.alt}}" />
+<img class="inline" src="{{ "/images/" | append: include.file | relative_url }}" alt="{{include.alt}}" />
 
 {% comment %} Copyright 2026 TechClub {% endcomment %}
