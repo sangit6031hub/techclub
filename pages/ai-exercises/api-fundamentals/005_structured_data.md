@@ -1,12 +1,18 @@
 ---
 title: "API fundamentals: 005 Structured Data"
 keywords: ai exercises, api fundamentals, generative ai
-summary: A complete API fundamentals exercise converted from the local reference notebook.
+summary: Constrain model responses with prefilling and stop sequences, then validate the result.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/005_structured_data.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+## Goal, prerequisites, and setup
+
+Learn two prompt-level controls for predictable output and verify the result instead of trusting valid-looking text. Complete the system-prompt lesson first; know Python dictionaries, JSON, and exceptions. Install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, and keep all generated data synthetic.
+
+Run the plain-text example, then the prefilled and stop-sequence examples. Parse the result, test malformed output, and record validation failures rather than silently repairing them.
 
 ```python
 """
@@ -92,7 +98,6 @@ answer = chat(messages)
 answer
 ```
 
-
 ```python
 """
 Stop Sequences
@@ -111,9 +116,13 @@ answer
 Both prefilled messages and stop sequences give you fine-grained control over Claude's behavior, making them essential tools for
 building reliable AI applications.
 """
-
-
 ```
+
+## Evidence and references
+
+- Submit the notebook, one valid and one invalid output, the parser/validation result, and a note about limitations.
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
+- [Python `json` module](https://docs.python.org/3/library/json.html)
 
 This technique works by:
 

@@ -6,11 +6,13 @@ summary: Practice message roles, system instructions, and prompt structure.
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
 
-> This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+> This lesson was converted from the matching notebook in this repository. Outputs are cleared; read the lesson before running code, and never add API keys or private data.
 
-> **TechClub exercise:** This notebook and its complete Markdown lesson are stored in this repository.
-> Outputs are intentionally cleared. Never add API keys or private data.
-> Read the lesson page before running code.
+## Goal, prerequisites, and setup
+
+Learn how user messages, system instructions, and conversation history change a response. Know basic Python strings and function calls. Create a virtual environment, install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, then verify the selected Jupyter kernel with `import sys; print(sys.executable)`.
+
+Run the first example before changing the system prompt. Compare the response, record the prompt version, and save one successful and one unsuccessful result. The exercise is complete when you can explain which instruction controlled the answer.
 
 
 
@@ -73,7 +75,6 @@ PROMPT = "Hi Claude, how are you?"
 # Print Claude's response
 print(get_completion(PROMPT))
 ```
-
 
 ```python
 # Prompt
@@ -152,6 +153,12 @@ PROMPT = "Why is the sky blue?"
 # Print Claude's response
 print(get_completion(PROMPT, SYSTEM_PROMPT))
 ```
+
+## References and evidence
+
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
+- [Prompt engineering overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- Submit the notebook, the final system prompt, two response examples, and a short explanation of the observed change.
 
 Why use a system prompt? A **well-written system prompt can improve Claude's performance** in a variety of ways, such as increasing Claude's ability to follow rules and instructions. For more information, visit our documentation on [how to use system prompts](https://docs.anthropic.com/claude/docs/how-to-use-system-prompts) with Claude.
 

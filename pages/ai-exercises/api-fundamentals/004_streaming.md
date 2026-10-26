@@ -1,12 +1,18 @@
 ---
 title: "API fundamentals: 004 Streaming"
 keywords: ai exercises, api fundamentals, generative ai
-summary: A complete API fundamentals exercise converted from the local reference notebook.
+summary: Display generated text incrementally and distinguish stream events from final output.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/004_streaming.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+## Goal, prerequisites, and setup
+
+Understand why streaming improves perceived latency without changing the final answer. Complete the requests lesson first; know Python loops, context managers, and iterators. Install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, and test with a short prompt before using a long response.
+
+Run the raw-event example to inspect event types, then run the text-stream example. Save the final message separately from the displayed chunks and note what should happen when the network fails mid-stream.
 
 ```python
 """
@@ -97,3 +103,9 @@ with client.messages.stream(
 
 stream.get_final_message()
 ```
+
+## Evidence and references
+
+- Submit the notebook, a short event trace, the final assembled response, and a note about partial output handling.
+- [Anthropic streaming](https://docs.anthropic.com/en/api/messages-streaming)
+- [Python context managers](https://docs.python.org/3/reference/datamodel.html#context-managers)

@@ -1,65 +1,54 @@
 ---
-title: "Advanced AI laboratory"
-keywords: ai exercises, model evaluation, reliability, agents, safety
-summary: A local-first sequence of experiments for comparing, evaluating, securing, and engineering AI systems.
+title: "Advanced lab workflow"
+keywords: ai exercises, lab workflow, experiments, evidence
+summary: A repeatable workflow for completing any project-based AI engineering exercise.
 ---
 
-# Advanced AI laboratory
+# Advanced lab workflow
 
-These labs turn an AI demo into an engineering experiment. Work in order when possible. Every lab requires a small dataset, a written hypothesis, saved outputs, and a review of failures.
+This is a workflow guide, not a second index. Choose the project from the single [AI exercise index]({{ "/pages/ai-exercises/index.html" | relative_url }}), then use this page to plan, run, and document it. The detailed module pages contain the exercise-specific explanation and code.
 
-## Lab map
+## Before you begin
 
-| Module | Exercises | Main evidence |
-|---|---|---|
-| [Evaluation and comparison](evaluation-comparison.html) | 1–5, 9–11, 14, 18 | Reproducible benchmark and model card |
-| [Reliability and security](reliability-security.html) | 6, 13, 16–17 | Threat model, regression tests, mitigations |
-| [Tools and agents](tools-agents.html) | 7–8 | Tool traces and workflow comparison |
-| [Data, memory, and product systems](systems-data.html) | 12, 15, 19 | Design decision and working prototype |
-| [Reproducibility challenge](reproducibility.html) | 20 | Reproduction report and environment record |
+Prerequisites are Python functions, files, exceptions, basic data tables, and the ability to run a notebook or script. Read the index setup instructions before requesting a provider key. Use synthetic or public data unless a lesson explicitly says otherwise.
 
-## All 20 exercises
+## Experiment sequence
 
-1. Model comparison laboratory
-2. Prompt evaluation and grading
-3. Hallucination and evidence testing
-4. RAG pipeline comparison
-5. Structured-output reliability
-6. Prompt robustness and adversarial inputs
-7. Tool-use assistant
-8. Fixed workflow versus agent workflow
-9. Multimodal AI evaluation
-10. Embeddings visualization
-11. Tokenization and context-window experiment
-12. Fine-tuning versus prompting decision
-13. AI safety red-team
-14. Cost, latency, and quality dashboard
-15. Prompt version control
-16. Data poisoning and retrieval contamination
-17. AI application failure investigation
-18. Local small-model versus hosted-model comparison
-19. Conversation memory experiment
-20. AI reproducibility challenge
-
-## Shared working method
-
-1. Define the user, task, allowed data, and unacceptable failure.
-2. Write a baseline before adding an AI model.
+1. Define the user, task, allowed data, unacceptable failure, and a measurable success criterion.
+2. Write a non-AI baseline before adding a model, retrieval system, tool, or agent.
 3. Keep test inputs separate from examples used to design the prompt.
-4. Pin the model identifier, prompt version, package versions, and date.
-5. Save structured results as JSON or CSV; do not rely on screenshots.
+4. Pin the model identifier, prompt version, package versions, random seed, and date.
+5. Save structured JSON or CSV results; screenshots are supplementary evidence only.
 6. Score successes and failures using criteria written before the run.
-7. Inspect at least five failures manually.
-8. Record what the system must not do.
-9. Never commit tokens, private data, or model outputs containing personal information.
-10. Submit the notebook, results, rubric, failure analysis, and a short recommendation.
+7. Inspect at least five failures manually and classify their causes.
+8. Record what the system must not do, who approves side effects, and how to disable it.
 
-## Prerequisites
+```python
+experiment = {
+    "hypothesis": "A section-based splitter improves retrieval recall@3.",
+    "baseline": "fixed-character chunks",
+    "test_set": "data/questions.jsonl",
+    "model": "record-the-exact-model-id",
+    "prompt_version": "v1",
+    "metrics": ["recall_at_3", "citation_completeness", "latency_ms"],
+}
+```
 
-- Python fundamentals, functions, files, and exceptions.
-- pandas and basic plots.
-- The [setup and credentials guide]({{ "/pages/start-here/setup-and-credentials.html" | relative_url }}).
-- The [AI evaluation lesson]({{ "/pages/stage-4-deep-generative-ai/ai-evaluation.html" | relative_url }}).
-- The existing [API fundamentals exercises]({{ "/pages/ai-exercises/index.html" | relative_url }}).
+## Required evidence
 
-Start with [model comparison](evaluation-comparison.html), then choose the branch that matches your project.
+- A short hypothesis and test-set description.
+- The runnable notebook or script and dependency record.
+- Inputs, outputs, scores, and error categories in JSON or CSV.
+- A rubric or metric definition written before evaluation.
+- At least five manually reviewed failures where the module requests them.
+- A conclusion that states whether the evidence supports the hypothesis and what remains uncertain.
+
+## Safety and privacy
+
+Never commit tokens, private data, student records, faces, or model outputs containing personal information. Treat retrieved documents and tool arguments as untrusted input. Use least-privilege, read-only or simulated tools, timeouts, step limits, validation, and human approval before side effects.
+
+## References
+
+- [AI exercise index]({{ "/pages/ai-exercises/index.html" | relative_url }})
+- [AI evaluation lesson]({{ "/pages/stage-4-deep-generative-ai/ai-evaluation.html" | relative_url }})
+- [Python virtual environments](https://docs.python.org/3/library/venv.html)

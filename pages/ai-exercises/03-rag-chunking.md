@@ -6,11 +6,13 @@ summary: Explore character, sentence, and section-based chunking without requiri
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
 
-> This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+> This lesson was converted from the matching notebook in this repository. Outputs are cleared; read the lesson before running code, and never add API keys or private data.
 
-> **TechClub exercise:** This notebook and its complete Markdown lesson are stored in this repository.
-> Outputs are intentionally cleared. Never add API keys or private data.
-> Read the lesson page before running code.
+## Goal, prerequisites, and setup
+
+Compare character-, sentence-, and section-based chunking and explain the trade-offs between context, overlap, and retrieval precision. Know Python strings, lists, loops, regular expressions, and file reading. No API key is required. Create a virtual environment only if you need the notebook's optional data packages.
+
+Run every chunker on the same short document. Inspect boundaries manually, count chunks and characters, and save a small table containing the method, size, overlap, and an example chunk.
 
 
 
@@ -61,7 +63,6 @@ def chunk_by_sentence(text, max_sentences_per_chunk=5, overlap_sentences=1):
     return chunks
 ```
 
-
 ```python
 # Semantic-Based Chunking
 # Chunk by section
@@ -81,6 +82,12 @@ chunks = chunk_by_sentence(text, max_sentences_per_chunk=5, overlap_sentences=1)
 
 [print(chunk + "\n----\n") for chunk in chunks]
 ```
+
+## References and evidence
+
+- [Sentence segmentation considerations](https://www.nltk.org/api/nltk.tokenize.html)
+- [LlamaIndex chunking concepts](https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/)
+- Submit the notebook, the comparison table, three boundary examples, and a recommendation for one document type.
 
 ##  Choosing Your Strategy
 

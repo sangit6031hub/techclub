@@ -1,12 +1,18 @@
 ---
 title: "API fundamentals: 001 Requests Exercise"
 keywords: ai exercises, api fundamentals, generative ai
-summary: A complete API fundamentals exercise converted from the local reference notebook.
+summary: Extend a single API request into a safe, multi-turn chatbot exercise.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/001_requests_exercise.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+## Goal, prerequisites, and setup
+
+Practice turning the request example into a loop while preserving message history. Complete `001_requests` first; know Python loops, functions, lists, and exceptions. Install the same packages as the previous lesson, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, and never print the token.
+
+Before using `while True`, test one fixed input. Add an explicit exit command, handle an empty input, and catch only the provider errors you can explain. Save a redacted transcript and a note about how unbounded history affects cost.
 
 ```python
 # Load environment variables
@@ -14,7 +20,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 ```
-
 
 ```python
 # Create an API client
@@ -66,3 +71,9 @@ while True:
     print(answer)
     print("---")
 ```
+
+## Evidence and references
+
+- Submit the modified notebook, one redacted transcript, and the exit/error-handling behavior.
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
+- [Python exceptions](https://docs.python.org/3/tutorial/errors.html)

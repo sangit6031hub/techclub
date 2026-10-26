@@ -6,7 +6,11 @@ summary: Decide between prompting, retrieval, rules, and training while engineer
 
 # AI data and product system labs
 
-These labs cover exercises 12, 14, and 19.
+These labs cover exercises 12, 15, and 19.
+
+## Prerequisites and setup
+
+Know Python data structures, JSON files, hashing, and basic experiment tracking. Create a local project with `prompts/`, `tests/`, and `results/` directories. Use synthetic conversations and non-sensitive documents. Define retention, deletion, human review, and rollback rules before storing any memory or changing a prompt.
 
 ## 12. Fine-tuning versus prompting decision exercise
 
@@ -89,3 +93,9 @@ rollback plan:
 - [ ] Memory data can be inspected and deleted.
 - [ ] Product limits are visible to users.
 - [ ] The system has a rollback or safe-disable path.
+
+## References
+
+- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [Python `hashlib`](https://docs.python.org/3/library/hashlib.html)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)

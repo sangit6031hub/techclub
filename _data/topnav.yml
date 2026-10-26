@@ -71,38 +71,6 @@ topnav:
         items:
           - title: Exercise index
             url: /pages/ai-exercises/index.html
-          - title: Advanced lab map
-            url: /pages/ai-exercises/advanced-labs.html
-          - title: Evaluation and comparison
-            url: /pages/ai-exercises/evaluation-comparison.html
-          - title: Reliability and security
-            url: /pages/ai-exercises/reliability-security.html
-          - title: Tools and agents
-            url: /pages/ai-exercises/tools-agents.html
-          - title: Systems and data
-            url: /pages/ai-exercises/systems-data.html
-          - title: Reproducibility challenge
-            url: /pages/ai-exercises/reproducibility.html
-          - title: API fundamentals
-            url: /pages/ai-exercises/api-fundamentals/001_requests.html
-          - title: Prompt structure
-            url: /pages/ai-exercises/01-prompt-structure.html
-          - title: Chatbot with GitHub Models
-            url: /pages/ai-exercises/02-chatbot-github-models.html
-          - title: RAG document chunking
-            url: /pages/ai-exercises/03-rag-chunking.html
-      - title: API fundamentals lessons
-        items:
-          - title: Sending API requests
-            url: /pages/ai-exercises/api-fundamentals/001_requests.html
-          - title: System prompts
-            url: /pages/ai-exercises/api-fundamentals/002_system_prompt.html
-          - title: Temperature and sampling
-            url: /pages/ai-exercises/api-fundamentals/003_temperature.html
-          - title: Streaming responses
-            url: /pages/ai-exercises/api-fundamentals/004_streaming.html
-          - title: Structured data responses
-            url: /pages/ai-exercises/api-fundamentals/005_structured_data.html
   - title: Build & reference
     sections:
       - title: Build

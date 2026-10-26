@@ -8,6 +8,10 @@ summary: Build safe tools and compare deterministic workflows with agentic decis
 
 These labs cover exercises 7 and 8. Start with read-only tools and simulated actions.
 
+## Prerequisites and setup
+
+Know Python functions, dictionaries, exceptions, and file handling. Create a virtual environment and begin with tools that only calculate, search, or read local fixtures. Define each tool's input and output schema before connecting it to a model. Use a step limit, timeout, audit log, and explicit confirmation for any side effect.
+
 ## 7. Tool-use assistant
 
 Implement a local assistant with a calculator, unit converter, glossary search, and CSV statistics tool. Each tool must have a schema, input validation, a timeout, and an audit record.
@@ -72,3 +76,9 @@ Compare completion rate, steps, latency, cost, reproducibility, debugging diffic
 - [ ] The agent has a step limit and timeout.
 - [ ] Side effects require explicit confirmation.
 - [ ] Fixed and agent versions use the same test set.
+
+## References
+
+- [Anthropic tool use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use)
+- [OWASP agentic application risks](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [Python `ast` module](https://docs.python.org/3/library/ast.html)

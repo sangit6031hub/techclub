@@ -8,6 +8,10 @@ summary: Reproduce an AI experiment on another machine and document every depend
 
 This is exercise 20 and the capstone for the AI exercise collection.
 
+## Prerequisites and setup
+
+Complete at least one earlier notebook or engineering lab. Know how to create a virtual environment, inspect package versions, run a notebook, and hash a file. Use a small public or synthetic test set and a pinned model identifier where possible. Never include API keys, private conversations, or personal data in the handoff.
+
 ## Challenge
 
 Give a partner your notebook and test data without explaining the implementation verbally. They should reproduce the same evaluation procedure and understand any expected model variation.
@@ -67,3 +71,9 @@ The notebook must verify its working directory, selected interpreter, required f
 - [ ] Prompt and model identifiers are recorded.
 - [ ] Variation is measured rather than hidden.
 - [ ] The report distinguishes reproducibility from identical wording.
+
+## References
+
+- [Jupyter documentation](https://docs.jupyter.org/)
+- [Python `venv`](https://docs.python.org/3/library/venv.html)
+- [Python `hashlib`](https://docs.python.org/3/library/hashlib.html)

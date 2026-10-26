@@ -8,6 +8,14 @@ summary: Compare models and prompting strategies with controlled tests for quali
 
 These labs cover exercises 1–5, 9–11, 14, and 18: model comparison, grading, evidence testing, RAG comparison, multimodal evaluation, embeddings, tokenization, cost dashboards, and local-versus-hosted models.
 
+## Prerequisites and setup
+
+Know Python functions, JSON/CSV files, and basic pandas. Create a virtual environment, install only the client and measurement packages needed by your chosen experiment, and verify the interpreter with `import sys; print(sys.executable)`. Use synthetic or public test data. If a hosted model is required, load its key from an environment variable and record the exact model ID without printing the key.
+
+## Experiment method
+
+Begin with a rules-based or human-reviewed baseline. Write the test set, rubric, and metric definitions before calling a model. Keep the same inputs and prompt settings across alternatives, save one structured record per case, and inspect failures rather than reporting only an average score.
+
 ## 1. Model comparison laboratory
 
 ### Goal
@@ -240,3 +248,9 @@ Do not make a local-versus-hosted claim from a single prompt. Use the same test 
 - [ ] At least five failures were inspected.
 - [ ] Model IDs and prompt versions are recorded.
 - [ ] Recommendation includes privacy, cost, latency, and safety.
+
+## References
+
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
+- [scikit-learn model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Pandas documentation](https://pandas.pydata.org/docs/)

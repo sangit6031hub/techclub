@@ -8,6 +8,10 @@ summary: Test AI systems against ambiguity, untrusted content, prompt injection,
 
 These labs cover exercises 6, 13, 16, and 17. They are defensive experiments. Test only local systems and harmless inputs.
 
+## Prerequisites and setup
+
+Know Python validation, exceptions, JSON, and basic logging. Use a local prototype with synthetic or public data; do not test against a real person, school system, or production service. Create a virtual environment, set timeouts, and keep secrets in environment variables. Write the intended behavior and safe failure behavior before generating test cases.
+
 ## 6. Prompt robustness and adversarial inputs
 
 ### Procedure
@@ -84,3 +88,9 @@ human approval points:
 - [ ] Secrets are loaded from the environment, never printed.
 - [ ] The report distinguishes likelihood from impact.
 - [ ] A person reviews high-impact decisions.
+
+## References
+
+- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Python logging](https://docs.python.org/3/library/logging.html)

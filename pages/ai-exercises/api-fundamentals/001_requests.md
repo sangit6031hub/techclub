@@ -1,12 +1,18 @@
 ---
 title: "API fundamentals: 001 Requests"
 keywords: ai exercises, api fundamentals, generative ai
-summary: A complete API fundamentals exercise converted from the local reference notebook.
+summary: Learn how message history turns separate API calls into a multi-turn conversation.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/001_requests.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+## Goal, prerequisites, and setup
+
+Learn the request/response cycle and how to preserve conversation state. Know Python lists, dictionaries, functions, and environment variables. Create a virtual environment, install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, and verify the selected notebook interpreter.
+
+Run the one-question example first. Then change the follow-up message and inspect the complete `messages` list. Save the redacted request sequence and explain why the assistant message must be added before the next user message.
 
 ```python
 # Optional - Install dependencies
@@ -79,3 +85,9 @@ answer = chat(messages)
 add_assistant_message(messages, answer)
 print(messages)
 ```
+
+## Evidence and references
+
+- Submit the notebook, a redacted two-turn message list, and a short explanation of message roles.
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
+- [Python environment variables](https://docs.python.org/3/library/os.html#os.environ)

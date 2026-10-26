@@ -1,12 +1,18 @@
 ---
 title: "API fundamentals: 002 System Prompt Exercise"
 keywords: ai exercises, api fundamentals, generative ai
-summary: A complete API fundamentals exercise converted from the local reference notebook.
+summary: Write and test a concise system prompt for a code-focused assistant.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/api-fundamentals/002_system_prompt_exercise.ipynb" | relative_url }})
 
 > This complete lesson was converted from the matching notebook stored locally in the TechClub repository. Outputs are cleared; never add API keys or private data.
+
+## Goal, prerequisites, and setup
+
+Apply the system-prompt lesson by changing only the instruction that controls response style. Complete `002_system_prompt` first; know Python functions and environment variables. Install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`, and keep the key outside the notebook.
+
+Test the same coding request with the baseline and revised prompt. Score concision, correctness, readability, and whether the answer follows the requested format.
 
 ```python
 # Load environment variables
@@ -70,3 +76,9 @@ answer = chat(messages, system=system_prompt)
 
 print(answer)
 ```
+
+## Evidence and references
+
+- Submit the final system prompt, the baseline and revised outputs, and the scoring rubric.
+- [Anthropic prompt engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [Anthropic Messages API](https://docs.anthropic.com/en/api/messages)
