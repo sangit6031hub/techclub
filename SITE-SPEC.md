@@ -14,7 +14,7 @@ The site is a Jekyll site using:
 - Reusable Liquid components in `_includes/`.
 - Page rendering through `_layouts/page.html` and `_layouts/default.html`.
 
-The current student-facing content lives in `index.md` and the non-legacy pages under `pages/`. The `pages/mydoc/`, `pages/product1/`, and `pages/product2/` trees, along with `pages/news/`, `pages/tags/`, `_posts/`, and `_tooltips/`, are inherited theme examples retained for historical reference. `_config.yml` excludes them from the published TechClub site. Do not extend their sample product structure for new curriculum content.
+The current student-facing content lives in `index.md` and the curriculum pages under `pages/`. The repository does not retain inherited theme demonstrations, sample product pages, posts, tag archives, news pages, or tooltip demos. Do not introduce sample product or theme-documentation structures into the curriculum.
 
 ### Historical context
 
@@ -28,7 +28,7 @@ The GitHub Pages workflow builds with `bundle exec jekyll build --baseurl ...`. 
 
 ## 2. Page file and front matter contract
 
-Place student pages in `pages/` unless they are posts, tag archives, or reusable includes. Use a lowercase kebab-case filename that matches the page's topic.
+Place active student pages in the appropriate folder under `pages/` unless they are reusable includes. Use lowercase kebab-case folder and file names that match the curriculum structure. Keep inherited theme examples under their excluded legacy folders.
 
 Recommended front matter:
 
@@ -36,7 +36,6 @@ Recommended front matter:
 ---
 title: "Conditions and loops"
 keywords: python, if statements, loops, iteration
-permalink: python-conditions-loops.html
 summary: Make decisions and repeat actions with Python.
 ---
 ```
@@ -46,7 +45,7 @@ summary: Make decisions and repeat actions with Python.
 | Field | Required | Use |
 |---|---:|---|
 | `title` | Yes | Page title shown in the header, navigation, and search. |
-| `permalink` | Yes for student pages | Stable URL ending in `.html`, for example `machine-learning.html`. |
+| `permalink` | No for active student pages | Omit this field. Jekyll derives the URL from the source path, for example `pages/stage-1-foundations/python/conditions-loops.md` becomes `/pages/stage-1-foundations/python/conditions-loops.html`. |
 | `summary` | Recommended | One-sentence description shown below the title and used for discoverability. |
 | `keywords` | Recommended | Comma-separated search terms. |
 | `tags` | Optional | Existing allowed tags for categorization. |
@@ -57,7 +56,7 @@ summary: Make decisions and repeat actions with Python.
 | `hide_sidebar` | Optional | Set `hide_sidebar: true` for a deliberate full-width page. |
 | `last_updated` | Optional | Use for maintained legacy/reference pages. |
 
-The defaults in `_config.yml` provide `layout: page`, comments, search, `sidebar: home_sidebar`, and `topnav: topnav` for pages. Set a field explicitly only when the page needs different behavior.
+The defaults in `_config.yml` provide `layout: page`, comments, search, `sidebar: home_sidebar`, and `topnav: topnav` for pages. Set a field explicitly only when the page needs different behavior. Do not add a `permalink` to active curriculum pages unless a deliberate redirect or compatibility URL is required.
 
 Avoid obsolete sample fields such as `folder: product1` on new pages. The sidebar, not a page's folder name, defines the current TechClub information architecture.
 
@@ -94,13 +93,13 @@ External links opened by the navigation automatically receive `target="_blank"` 
 
 ### Internal links
 
-Use the stable permalink. For links that must work when the site is deployed under `baseurl: /techclub`, prefer Jekyll's `relative_url` filter:
+Use the source-path-derived page URL. For links that must work when the site is deployed under `baseurl: /techclub`, prefer Jekyll's `relative_url` filter:
 
 ```liquid
-[Functions and readable code]({{ "/python-functions.html" | relative_url }})
+[Functions and readable code]({{ "/pages/stage-1-foundations/python/functions.html" | relative_url }})
 ```
 
-For Markdown-only references, a root-relative link such as `/python-functions.html` is acceptable in local previews but may omit the production base path. Use the `relative_url` form for new pages when deployment under a subpath matters. Use the existing `{% include links.html %}` at the end of legacy pages that rely on generated reference links.
+For Markdown-only references, a root-relative link such as `/pages/stage-1-foundations/python/functions.html` is acceptable in local previews but may omit the production base path. Use the `relative_url` form for new pages when deployment under a subpath matters. Use the existing `{% include links.html %}` at the end of legacy pages that rely on generated reference links.
 
 ### Anchors
 
@@ -262,22 +261,22 @@ For a line break inside an alert, use `<br/><br/>`. Do not put block-level Markd
 
 Supported `type` values are `default`, `primary`, `success`, `info`, `warning`, and `danger`. The type controls the colored left border. The callout does not add a label such as “Note” or “Warning”.
 
-For multiple paragraphs, lists, or code, use ordinary Markdown headings and blocks instead of forcing them into an include. If a legacy page must use the old block-level pattern, it may use `site.data.alerts`, but new pages should use the includes.
+For multiple paragraphs, lists, or code, use ordinary Markdown headings and blocks instead of forcing them into an include.
 
 ## 8. Buttons, labels, and links styled as controls
 
 The theme uses Bootstrap button classes. Use an anchor for navigation:
 
 ```html
-<a href="/projects.html" class="btn btn-primary" role="button">View projects</a>
+<a href="/pages/build-reference/projects.html" class="btn btn-primary" role="button">View projects</a>
 ```
 
 Available button styles already used by the theme include:
 
 ```html
-<a href="/curriculum.html" class="btn btn-default" role="button">Curriculum</a>
-<a href="/projects.html" class="btn btn-primary" role="button">Projects</a>
-<a href="/references.html" class="btn btn-success" role="button">References</a>
+<a href="/pages/start-here/curriculum.html" class="btn btn-default" role="button">Curriculum</a>
+<a href="/pages/build-reference/projects.html" class="btn btn-primary" role="button">Projects</a>
+<a href="/pages/build-reference/references.html" class="btn btn-success" role="button">References</a>
 ```
 
 Use buttons sparingly for a clear next action. Do not use a button merely to decorate ordinary inline links. For external links, add `target="_blank" rel="noopener"` when writing raw HTML.
@@ -352,26 +351,24 @@ Add a page to `_data/sidebars/home_sidebar.yml` when students should discover it
 
 ```yaml
 - title: Functions
-  url: /python-functions.html
-  output: web, pdf
+  url: /pages/stage-1-foundations/python/functions.html
+  output: web
 ```
 
-Use `output: web, pdf` for normal curriculum pages. Use `output: web` for web-only content. The sidebar supports folders and one nested `subfolders` level; do not introduce deeper nesting.
+Use `output: web` for all TechClub curriculum pages. PDF generation is not part of the current site build. The sidebar supports folders and one nested `subfolders` level; do not introduce deeper nesting.
 
 Add a top-level link to `_data/topnav.yml` only for major destinations. Use dropdown folders for topic groups. External navigation entries use `external_url`, not `url`.
 
-When adding an internal navigation URL, verify that a page with the matching permalink exists.
+When adding an internal navigation URL, verify that the generated `/pages/...html` URL matches the Markdown source path. Do not use the source `.md` path as a browser link.
 
-## 12. Special layouts and page flags
+## 12. Special page flags
 
 The default layout loads only the JavaScript needed by ordinary pages. Existing special layouts include:
 
 - `datatable: true` for DataTables.
 - `toc: false` to suppress the automatic mini-TOC.
 - `hide_sidebar: true` for full-width pages.
-- `simple_map: true` or `complex_map: true` with `map_name` and `box_number` for legacy workflow maps.
-
-The FAQ, knowledge-base, and Shuffle examples in `pages/mydoc/` are legacy demonstrations. Reuse them only after checking their page-specific scripts and accessibility behavior. Do not add a special layout for a student lesson when headings, Markdown, code, and existing includes are sufficient.
+Do not add a special layout for a student lesson when headings, Markdown, code, and existing includes are sufficient.
 
 ## 13. Accessibility and safety requirements
 
@@ -389,7 +386,7 @@ The FAQ, knowledge-base, and Shuffle examples in `pages/mydoc/` are legacy demon
 
 ### Content
 
-- [ ] The page has a title, stable permalink, summary, and useful keywords.
+- [ ] The page has a title, source-path-derived URL, summary, and useful keywords.
 - [ ] The lesson follows the learning sequence and states prerequisites.
 - [ ] Code has been run or compiled and expected output is shown.
 - [ ] The page includes practice, a checkpoint, and a next step.
@@ -407,7 +404,7 @@ The FAQ, knowledge-base, and Shuffle examples in `pages/mydoc/` are legacy demon
 ### Integration
 
 - [ ] The page is in the appropriate sidebar.
-- [ ] New navigation URLs resolve to existing permalinks.
+- [ ] New navigation URLs resolve to the corresponding source-path-derived page.
 - [ ] `git diff --check` passes.
 - [ ] The Jekyll build or GitHub Pages workflow passes.
 
@@ -441,7 +438,7 @@ Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding 
 - state whether an API key or paid service is required;
 - warn students not to commit secrets or private data;
 - explain how outputs were handled during import.
-- link to the [VS Code Jupyter workflow]({{ "/jupyter-notebooks.html" | relative_url }}) when students are expected to run the notebook in VS Code.
+- link to the [VS Code Jupyter workflow]({{ "/pages/start-here/jupyter-notebooks.html" | relative_url }}) when students are expected to run the notebook in VS Code.
 
 When importing a notebook:
 

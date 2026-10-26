@@ -4,191 +4,191 @@ entries:
   version: 1.0
   folders:
   - title: Start here
-    output: web, pdf
+    output: web
     folderitems:
     - title: Home
       url: /index.html
-      output: web, pdf
+      output: web
     - title: Getting started
-      url: /getting-started.html
-      output: web, pdf
+      url: /pages/start-here/getting-started.html
+      output: web
     - title: Complete setup and credentials
-      url: /setup-and-credentials.html
-      output: web, pdf
+      url: /pages/start-here/setup-and-credentials.html
+      output: web
     - title: Curriculum map
-      url: /curriculum.html
-      output: web, pdf
+      url: /pages/start-here/curriculum.html
+      output: web
     - title: Learning and project practices
-      url: /learning-practices.html
-      output: web, pdf
+      url: /pages/start-here/learning-practices.html
+      output: web
     - title: How to use Jupyter
-      url: /jupyter-notebooks.html
-      output: web, pdf
+      url: /pages/start-here/jupyter-notebooks.html
+      output: web
     - title: Troubleshooting
-      url: /troubleshooting.html
-      output: web, pdf
+      url: /pages/start-here/troubleshooting.html
+      output: web
 
   - title: Stage 1 — Foundations
-    output: web, pdf
+    output: web
     folderitems:
     - title: Foundations overview
-      url: /foundations.html
-      output: web, pdf
+      url: /pages/stage-1-foundations/overview.html
+      output: web
       subfolders:
       - title: Python lessons
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: First Python program
-          url: /python-first-program.html
-          output: web, pdf
+          url: /pages/stage-1-foundations/python/first-program.html
+          output: web
         - title: Variables and expressions
-          url: /python-variables.html
-          output: web, pdf
+          url: /pages/stage-1-foundations/python/variables.html
+          output: web
         - title: Conditions and loops
-          url: /python-conditions-loops.html
-          output: web, pdf
+          url: /pages/stage-1-foundations/python/conditions-loops.html
+          output: web
         - title: Functions
-          url: /python-functions.html
-          output: web, pdf
+          url: /pages/stage-1-foundations/python/functions.html
+          output: web
     - title: Programming practice
-      url: /python-programming.html
-      output: web, pdf
+      url: /pages/stage-1-foundations/python/programming-practice.html
+      output: web
 
   - title: Stage 2 — Data and mathematics
-    output: web, pdf
+    output: web
     folderitems:
     - title: Data and mathematics overview
-      url: /data-mathematics.html
-      output: web, pdf
+      url: /pages/stage-2-data-mathematics/data-mathematics.html
+      output: web
       subfolders:
       - title: Data lessons
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: Data types and tables
-          url: /data-types-tables.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/data-types-tables.html
+          output: web
         - title: NumPy arrays
-          url: /numpy-arrays.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/numpy-arrays.html
+          output: web
         - title: pandas dataframes
-          url: /pandas-dataframes.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/pandas-dataframes.html
+          output: web
         - title: Data visualization
-          url: /data-visualization.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/data-visualization.html
+          output: web
         - title: Statistics basics
-          url: /statistics-basics.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/statistics-basics.html
+          output: web
         - title: Probability and sampling
-          url: /probability-sampling.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/probability-sampling.html
+          output: web
         - title: Linear algebra
-          url: /linear-algebra.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/linear-algebra.html
+          output: web
         - title: Correlation, causation, and bias
-          url: /correlation-causation.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/correlation-causation.html
+          output: web
         - title: Optimization and gradients
-          url: /optimization-gradients.html
-          output: web, pdf
+          url: /pages/stage-2-data-mathematics/optimization-gradients.html
+          output: web
 
   - title: Stage 3 — Classical machine learning
-    output: web, pdf
+    output: web
     folderitems:
     - title: Machine learning overview
-      url: /machine-learning.html
-      output: web, pdf
+      url: /pages/stage-3-classical-ml/machine-learning.html
+      output: web
       subfolders:
       - title: ML lessons
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: Features and labels
-          url: /ml-features-labels.html
-          output: web, pdf
+          url: /pages/stage-3-classical-ml/ml-features-labels.html
+          output: web
         - title: Baselines and splits
-          url: /ml-baselines-splits.html
-          output: web, pdf
+          url: /pages/stage-3-classical-ml/ml-baselines-splits.html
+          output: web
         - title: Linear regression
-          url: /ml-linear-regression.html
-          output: web, pdf
+          url: /pages/stage-3-classical-ml/ml-linear-regression.html
+          output: web
         - title: Classification
-          url: /ml-classification.html
-          output: web, pdf
+          url: /pages/stage-3-classical-ml/ml-classification.html
+          output: web
         - title: Evaluation metrics
-          url: /ml-evaluation.html
-          output: web, pdf
+          url: /pages/stage-3-classical-ml/ml-evaluation.html
+          output: web
 
   - title: Stage 4 — Deep and generative AI
-    output: web, pdf
+    output: web
     folderitems:
     - title: Deep learning overview
-      url: /deep-learning.html
-      output: web, pdf
+      url: /pages/stage-4-deep-generative-ai/deep-learning.html
+      output: web
       subfolders:
       - title: Deep-learning lessons
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: First neural-network training loop
-          url: /deep-learning-first-model.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/deep-learning-first-model.html
+          output: web
     - title: Types of AI and language models
-      url: /types-of-ai.html
-      output: web, pdf
+      url: /pages/stage-4-deep-generative-ai/types-of-ai.html
+      output: web
     - title: Generative AI overview
-      url: /generative-ai.html
-      output: web, pdf
+      url: /pages/stage-4-deep-generative-ai/generative-ai.html
+      output: web
       subfolders:
       - title: AI exercises
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: Exercise collection
-          url: /ai-exercises.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/ai-exercises.html
+          output: web
         - title: Prompt structure
-          url: /ai-prompt-structure.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/ai-exercises/01-prompt-structure.html
+          output: web
         - title: Chatbot with GitHub Models
-          url: /ai-chatbot-github-models.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/ai-exercises/02-chatbot-github-models.html
+          output: web
         - title: RAG document chunking
-          url: /ai-rag-chunking.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/ai-exercises/03-rag-chunking.html
+          output: web
         - title: Evaluating generative AI systems
-          url: /ai-evaluation.html
-          output: web, pdf
+          url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
+          output: web
 
   - title: Stage 5 — Robotics and engineering
-    output: web, pdf
+    output: web
     folderitems:
     - title: Robotics overview
-      url: /robotics.html
-      output: web, pdf
+      url: /pages/stage-5-robotics-engineering/robotics.html
+      output: web
       subfolders:
       - title: Robotics lessons
-        output: web, pdf
+        output: web
         subfolderitems:
         - title: Sense, plan, and act
-          url: /robotics-sense-plan-act.html
-          output: web, pdf
+          url: /pages/stage-5-robotics-engineering/robotics-sense-plan-act.html
+          output: web
     - title: ROS 2 and autonomy
-      url: /ros2-autonomy.html
-      output: web, pdf
+      url: /pages/stage-5-robotics-engineering/ros2-autonomy.html
+      output: web
     - title: Engineering, safety, and research
-      url: /engineering-safety.html
-      output: web, pdf
+      url: /pages/stage-5-robotics-engineering/engineering-safety.html
+      output: web
 
   - title: Build and reference
-    output: web, pdf
+    output: web
     folderitems:
     - title: Project studio
-      url: /projects.html
-      output: web, pdf
+      url: /pages/build-reference/projects.html
+      output: web
     - title: Project rubric
-      url: /project-rubric.html
-      output: web, pdf
+      url: /pages/build-reference/project-rubric.html
+      output: web
     - title: Glossary
-      url: /glossary.html
-      output: web, pdf
+      url: /pages/build-reference/glossary.html
+      output: web
     - title: Learning references
-      url: /references.html
-      output: web, pdf
+      url: /pages/build-reference/references.html
+      output: web

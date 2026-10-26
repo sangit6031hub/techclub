@@ -3,13 +3,13 @@ topnav:
 - title: Learn
   items:
     - title: Curriculum
-      url: /curriculum.html
+      url: /pages/start-here/curriculum.html
     - title: Getting started
-      url: /getting-started.html
+      url: /pages/start-here/getting-started.html
     - title: Projects
-      url: /projects.html
+      url: /pages/build-reference/projects.html
     - title: References
-      url: /references.html
+      url: /pages/build-reference/references.html
 
 topnav_dropdowns:
 - title: Stages
@@ -17,28 +17,28 @@ topnav_dropdowns:
     - title: Foundations
       folderitems:
         - title: Python foundations
-          url: /foundations.html
+          url: /pages/stage-1-foundations/overview.html
         - title: Programming practice
-          url: /python-programming.html
+          url: /pages/stage-1-foundations/python/programming-practice.html
     - title: Data and ML
       folderitems:
         - title: Data and mathematics
-          url: /data-mathematics.html
+          url: /pages/stage-2-data-mathematics/data-mathematics.html
         - title: Classical machine learning
-          url: /machine-learning.html
+          url: /pages/stage-3-classical-ml/machine-learning.html
         - title: Deep learning
-          url: /deep-learning.html
+          url: /pages/stage-4-deep-generative-ai/deep-learning.html
         - title: Types of AI and language models
-          url: /types-of-ai.html
+          url: /pages/stage-4-deep-generative-ai/types-of-ai.html
         - title: Generative AI
-          url: /generative-ai.html
+          url: /pages/stage-4-deep-generative-ai/generative-ai.html
         - title: AI evaluation
-          url: /ai-evaluation.html
+          url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
     - title: Robotics
       folderitems:
         - title: Robotics foundations
-          url: /robotics.html
+          url: /pages/stage-5-robotics-engineering/robotics.html
         - title: ROS 2 and autonomy
-          url: /ros2-autonomy.html
+          url: /pages/stage-5-robotics-engineering/ros2-autonomy.html
         - title: Engineering and safety
-          url: /engineering-safety.html
+          url: /pages/stage-5-robotics-engineering/engineering-safety.html

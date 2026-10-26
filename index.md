@@ -2,7 +2,6 @@
 title: "TechClub AI, ML & Robotics"
 keywords: artificial intelligence, machine learning, robotics, students
 tags: [getting_started, curriculum]
-permalink: index.html
 summary: A project-first learning path for school students exploring programming, AI, machine learning, and robotics.
 ---
 
@@ -14,10 +13,10 @@ TechClub helps students move from their first Python program to responsible AI a
 
 ## Start here
 
-1. Read the [learning path overview]({{ "/curriculum.html" | relative_url }}).
-2. Begin with [computing and Python foundations]({{ "/foundations.html" | relative_url }}).
-3. Use the [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }}) for experiments.
-4. Choose a project from [the project studio]({{ "/projects.html" | relative_url }}).
+1. Read the [learning path overview]({{ "/pages/start-here/curriculum.html" | relative_url }}).
+2. Begin with [computing and Python foundations]({{ "/pages/stage-1-foundations/overview.html" | relative_url }}).
+3. Use the [Jupyter notebook workflow]({{ "/pages/start-here/jupyter-notebooks.html" | relative_url }}) for experiments.
+4. Choose a project from [the project studio]({{ "/pages/build-reference/projects.html" | relative_url }}).
 
 ## The path
 
