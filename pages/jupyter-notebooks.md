@@ -68,4 +68,16 @@ Then change one value, run the cell again, and describe exactly what changed. A 
 - Record assumptions and surprising results.
 - Avoid putting passwords, private data, or API keys in a notebook.
 
+## Common failure modes
+
+- **Out-of-order cells:** restart the kernel and run all cells from the top.
+- **Hidden state:** clear stale variables and restart before sharing.
+- **Unclear output:** print labels, units, and the input used for a result.
+- **Non-reproducible randomness:** set and record a seed for teaching experiments.
+- **Uninstallable dependencies:** record the Python version and package versions.
+
+## Responsible notebook practice
+
+Treat a notebook as both code and a publication. Review rendered Markdown, remove private outputs, explain surprising results, and check that downloads and links work for a new student. Use the [learning and project practices]({{ "/learning-practices.html" | relative_url }}) checklist before sharing.
+
 See the [official Jupyter documentation](https://docs.jupyter.org/en/latest/) for notebook and JupyterLab concepts.

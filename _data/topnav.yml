@@ -1,24 +1,26 @@
-## TechClub navigation
+## Major destinations only. Detailed ordering lives in home_sidebar.yml.
 topnav:
 - title: Learn
   items:
     - title: Curriculum
       url: /curriculum.html
-    - title: Foundations
-      url: /foundations.html
     - title: Getting started
       url: /getting-started.html
-    - title: AI exercises
-      url: /ai-exercises.html
     - title: Projects
       url: /projects.html
     - title: References
       url: /references.html
 
 topnav_dropdowns:
-- title: Topics
+- title: Stages
   folders:
-    - title: AI and ML
+    - title: Foundations
+      folderitems:
+        - title: Python foundations
+          url: /foundations.html
+        - title: Programming practice
+          url: /python-programming.html
+    - title: Data and ML
       folderitems:
         - title: Data and mathematics
           url: /data-mathematics.html
@@ -26,8 +28,12 @@ topnav_dropdowns:
           url: /machine-learning.html
         - title: Deep learning
           url: /deep-learning.html
+        - title: Types of AI and language models
+          url: /types-of-ai.html
         - title: Generative AI
           url: /generative-ai.html
+        - title: AI evaluation
+          url: /ai-evaluation.html
     - title: Robotics
       folderitems:
         - title: Robotics foundations

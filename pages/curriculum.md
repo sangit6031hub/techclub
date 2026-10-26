@@ -9,19 +9,24 @@ summary: The ordered TechClub path from beginner programming to advanced AI and 
 
 Follow the stages in order, but allow students to explore projects that match their interests. Each stage contains a recommended entry point, a completion check, and a project opportunity. Students should keep a notebook or README explaining what they tried and learned.
 
-1. [Computing and Python foundations]({{ "/foundations.html" | relative_url }}) — run programs and debug small failures.
-2. [Python programming practice]({{ "/python-programming.html" | relative_url }}) — decompose problems and build reusable code.
-3. [Data and mathematics]({{ "/data-mathematics.html" | relative_url }}) — inspect, visualize, and summarize data.
-4. [Classical machine learning]({{ "/machine-learning.html" | relative_url }}) — train and evaluate baseline models.
-5. [Deep learning]({{ "/deep-learning.html" | relative_url }}) — train neural networks and analyze errors.
-6. [Generative AI]({{ "/generative-ai.html" | relative_url }}) — build grounded, carefully evaluated applications.
-7. [Robotics foundations]({{ "/robotics.html" | relative_url }}) — connect code to safe physical systems.
-8. [ROS 2 and autonomy]({{ "/ros2-autonomy.html" | relative_url }}) — simulate perception, planning, and control.
-9. [Engineering, safety, and research]({{ "/engineering-safety.html" | relative_url }}) — deploy, document, and investigate systems.
+1. **Stage 1 — Foundations:** [Computing and Python]({{ "/foundations.html" | relative_url }}) and [programming practice]({{ "/python-programming.html" | relative_url }}) — run programs, debug failures, and build reusable code.
+2. **Stage 2 — Data and mathematics:** [Data and mathematics]({{ "/data-mathematics.html" | relative_url }}) — inspect, visualize, summarize, and question data.
+3. **Stage 3 — Classical ML:** [Classical machine learning]({{ "/machine-learning.html" | relative_url }}) — train and evaluate baseline models.
+4. **Stage 4 — Deep and generative AI:** [Deep learning]({{ "/deep-learning.html" | relative_url }}), [types of AI]({{ "/types-of-ai.html" | relative_url }}), and [generative AI]({{ "/generative-ai.html" | relative_url }}) — train neural networks and build grounded applications.
+5. **Stage 5 — Robotics and engineering:** [Robotics foundations]({{ "/robotics.html" | relative_url }}), [ROS 2 and autonomy]({{ "/ros2-autonomy.html" | relative_url }}), and [engineering and safety]({{ "/engineering-safety.html" | relative_url }}) — connect software to safe physical systems.
 
 ## Before you begin
 
 Read the [student getting started guide]({{ "/getting-started.html" | relative_url }}). It explains prerequisites, setup, safe learning habits, and how to choose an entry point.
+
+## How to use the navigation
+
+- **Stage overview pages** explain goals, prerequisites, and completion evidence.
+- **Lesson pages** teach one concept with examples and practice.
+- **Project pages** combine several lessons into a demonstrable result.
+- **Build and reference** contains the rubric, glossary, troubleshooting, and primary sources.
+
+Always open the stage overview before its lessons. Use the sidebar's nested lesson list to continue in order.
 
 ## Suggested pacing
 

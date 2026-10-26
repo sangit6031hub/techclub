@@ -69,4 +69,4 @@ Explain why the number of feature rows must equal the number of labels. Give one
 
 ## Next step
 
-Continue to [baselines and train/test splits](/ml-baselines-splits.html).
+Continue to [baselines and train/test splits]({{ "/ml-baselines-splits.html" | relative_url }}).

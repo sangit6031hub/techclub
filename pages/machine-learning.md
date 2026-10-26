@@ -29,11 +29,11 @@ By the end of this stage, students should be able to:
 
 ## Ordered subtopics
 
-1. [Features, labels, training, and inference](/ml-features-labels.html)
-2. [Baselines and train/test splits](/ml-baselines-splits.html)
-3. [Linear regression](/ml-linear-regression.html)
-4. [Classification and logistic regression](/ml-classification.html)
-5. [Confusion matrices and evaluation metrics](/ml-evaluation.html)
+1. [Features, labels, training, and inference]({{ "/ml-features-labels.html" | relative_url }})
+2. [Baselines and train/test splits]({{ "/ml-baselines-splits.html" | relative_url }})
+3. [Linear regression]({{ "/ml-linear-regression.html" | relative_url }})
+4. [Classification and logistic regression]({{ "/ml-classification.html" | relative_url }})
+5. [Confusion matrices and evaluation metrics]({{ "/ml-evaluation.html" | relative_url }})
 6. Overfitting, underfitting, and cross-validation
 7. Decision trees and ensembles
 8. Nearest neighbors and support-vector machines
@@ -42,6 +42,19 @@ By the end of this stage, students should be able to:
 11. Error analysis and model cards
 
 **Planned project:** compare several models on the same dataset and justify the final choice.
+
+## Best practices
+
+- Define the prediction moment before selecting features.
+- Keep training, validation, and test roles separate.
+- Compare every model with a simple baseline.
+- Report the metric, units, threshold, sample size, and error costs.
+- Inspect examples of failure and document out-of-scope uses.
+
+## References
+
+- [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
 
 ## Completion evidence
 

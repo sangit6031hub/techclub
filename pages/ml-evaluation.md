@@ -73,4 +73,4 @@ Can a model have high accuracy and poor recall? Construct a heavily imbalanced e
 
 ## Capstone handoff
 
-Use these lessons to complete a model comparison project with a baseline, two models, a metric table, error analysis, and model card. The [project rubric](/project-rubric.html) defines the expected evidence.
+Use these lessons to complete a model comparison project with a baseline, two models, a metric table, error analysis, and model card. The [project rubric]({{ "/project-rubric.html" | relative_url }}) defines the expected evidence.

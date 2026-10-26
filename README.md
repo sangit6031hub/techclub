@@ -27,6 +27,6 @@ The curriculum is intentionally staged:
 6. Electronics and robotics
 7. Deployment, safety, and research
 
-The repository includes beginner Python and data lessons, downloadable AI notebooks, project guidance, and curriculum outlines for the advanced AI and robotics stages. Advanced outlines are intentionally expanded in order; each new lesson should follow [SITE-SPEC.md](SITE-SPEC.md).
+The repository includes beginner Python and data lessons, classical ML lessons, downloadable AI notebooks, project guidance, and expanded transition lessons for deep learning, generative-AI evaluation, and robotics control. Advanced outlines are intentionally expanded in order; each new lesson should follow [SITE-SPEC.md](SITE-SPEC.md). The [learning and project practices](pages/learning-practices.md) page explains the evidence, reproducibility, safety, and reflection expected throughout the journey.
 
 Optional data/notebook dependencies are listed in [requirements-student.txt](requirements-student.txt). API clients are intentionally not installed by default.

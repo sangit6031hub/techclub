@@ -61,4 +61,4 @@ Describe a false positive and a false negative for a spam filter. Which error is
 
 ## Next step
 
-Continue to [confusion matrices and evaluation metrics](/ml-evaluation.html).
+Continue to [confusion matrices and evaluation metrics]({{ "/ml-evaluation.html" | relative_url }}).

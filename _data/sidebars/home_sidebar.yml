@@ -3,19 +3,181 @@ entries:
   product: TechClub
   version: 1.0
   folders:
-  - title: Start
+  - title: Start here
     output: web, pdf
     folderitems:
     - title: Home
       url: /index.html
       output: web, pdf
-    - title: Curriculum overview
-      url: /curriculum.html
-      output: web, pdf
     - title: Getting started
       url: /getting-started.html
       output: web, pdf
-    - title: Projects
+    - title: Curriculum map
+      url: /curriculum.html
+      output: web, pdf
+    - title: Learning and project practices
+      url: /learning-practices.html
+      output: web, pdf
+    - title: How to use Jupyter
+      url: /jupyter-notebooks.html
+      output: web, pdf
+    - title: Troubleshooting
+      url: /troubleshooting.html
+      output: web, pdf
+
+  - title: Stage 1 — Foundations
+    output: web, pdf
+    folderitems:
+    - title: Foundations overview
+      url: /foundations.html
+      output: web, pdf
+      subfolders:
+      - title: Python lessons
+        output: web, pdf
+        subfolderitems:
+        - title: First Python program
+          url: /python-first-program.html
+          output: web, pdf
+        - title: Variables and expressions
+          url: /python-variables.html
+          output: web, pdf
+        - title: Conditions and loops
+          url: /python-conditions-loops.html
+          output: web, pdf
+        - title: Functions
+          url: /python-functions.html
+          output: web, pdf
+    - title: Programming practice
+      url: /python-programming.html
+      output: web, pdf
+
+  - title: Stage 2 — Data and mathematics
+    output: web, pdf
+    folderitems:
+    - title: Data and mathematics overview
+      url: /data-mathematics.html
+      output: web, pdf
+      subfolders:
+      - title: Data lessons
+        output: web, pdf
+        subfolderitems:
+        - title: Data types and tables
+          url: /data-types-tables.html
+          output: web, pdf
+        - title: NumPy arrays
+          url: /numpy-arrays.html
+          output: web, pdf
+        - title: pandas dataframes
+          url: /pandas-dataframes.html
+          output: web, pdf
+        - title: Data visualization
+          url: /data-visualization.html
+          output: web, pdf
+        - title: Statistics basics
+          url: /statistics-basics.html
+          output: web, pdf
+        - title: Probability and sampling
+          url: /probability-sampling.html
+          output: web, pdf
+        - title: Linear algebra
+          url: /linear-algebra.html
+          output: web, pdf
+        - title: Correlation, causation, and bias
+          url: /correlation-causation.html
+          output: web, pdf
+        - title: Optimization and gradients
+          url: /optimization-gradients.html
+          output: web, pdf
+
+  - title: Stage 3 — Classical machine learning
+    output: web, pdf
+    folderitems:
+    - title: Machine learning overview
+      url: /machine-learning.html
+      output: web, pdf
+      subfolders:
+      - title: ML lessons
+        output: web, pdf
+        subfolderitems:
+        - title: Features and labels
+          url: /ml-features-labels.html
+          output: web, pdf
+        - title: Baselines and splits
+          url: /ml-baselines-splits.html
+          output: web, pdf
+        - title: Linear regression
+          url: /ml-linear-regression.html
+          output: web, pdf
+        - title: Classification
+          url: /ml-classification.html
+          output: web, pdf
+        - title: Evaluation metrics
+          url: /ml-evaluation.html
+          output: web, pdf
+
+  - title: Stage 4 — Deep and generative AI
+    output: web, pdf
+    folderitems:
+    - title: Deep learning overview
+      url: /deep-learning.html
+      output: web, pdf
+      subfolders:
+      - title: Deep-learning lessons
+        output: web, pdf
+        subfolderitems:
+        - title: First neural-network training loop
+          url: /deep-learning-first-model.html
+          output: web, pdf
+    - title: Types of AI and language models
+      url: /types-of-ai.html
+      output: web, pdf
+    - title: Generative AI overview
+      url: /generative-ai.html
+      output: web, pdf
+      subfolders:
+      - title: AI exercises
+        output: web, pdf
+        subfolderitems:
+        - title: Exercise collection
+          url: /ai-exercises.html
+          output: web, pdf
+        - title: Prompt structure
+          url: /ai-prompt-structure.html
+          output: web, pdf
+        - title: Chatbot with GitHub Models
+          url: /ai-chatbot-github-models.html
+          output: web, pdf
+        - title: RAG document chunking
+          url: /ai-rag-chunking.html
+          output: web, pdf
+        - title: Evaluating generative AI systems
+          url: /ai-evaluation.html
+          output: web, pdf
+
+  - title: Stage 5 — Robotics and engineering
+    output: web, pdf
+    folderitems:
+    - title: Robotics overview
+      url: /robotics.html
+      output: web, pdf
+      subfolders:
+      - title: Robotics lessons
+        output: web, pdf
+        subfolderitems:
+        - title: Sense, plan, and act
+          url: /robotics-sense-plan-act.html
+          output: web, pdf
+    - title: ROS 2 and autonomy
+      url: /ros2-autonomy.html
+      output: web, pdf
+    - title: Engineering, safety, and research
+      url: /engineering-safety.html
+      output: web, pdf
+
+  - title: Build and reference
+    output: web, pdf
+    folderitems:
+    - title: Project studio
       url: /projects.html
       output: web, pdf
     - title: Project rubric
@@ -24,105 +186,6 @@ entries:
     - title: Glossary
       url: /glossary.html
       output: web, pdf
-    - title: Troubleshooting
-      url: /troubleshooting.html
-      output: web, pdf
-    - title: Jupyter notebooks
-      url: /jupyter-notebooks.html
-      output: web, pdf
-    - title: Sample AI exercises
-      url: /ai-exercises.html
-      output: web, pdf
-  - title: Foundations
-    output: web, pdf
-    folderitems:
-    - title: Computing and Python
-      url: /foundations.html
-      output: web, pdf
-    - title: Programming practice
-      url: /python-programming.html
-      output: web, pdf
-    - title: First Python program
-      url: /python-first-program.html
-      output: web, pdf
-    - title: Variables and expressions
-      url: /python-variables.html
-      output: web, pdf
-    - title: Conditions and loops
-      url: /python-conditions-loops.html
-      output: web, pdf
-    - title: Functions
-      url: /python-functions.html
-      output: web, pdf
-  - title: Data and machine learning
-    output: web, pdf
-    folderitems:
-    - title: Data and mathematics
-      url: /data-mathematics.html
-      output: web, pdf
-    - title: Data types and tables
-      url: /data-types-tables.html
-      output: web, pdf
-    - title: NumPy arrays
-      url: /numpy-arrays.html
-      output: web, pdf
-    - title: pandas dataframes
-      url: /pandas-dataframes.html
-      output: web, pdf
-    - title: Data visualization
-      url: /data-visualization.html
-      output: web, pdf
-    - title: Statistics basics
-      url: /statistics-basics.html
-      output: web, pdf
-    - title: Probability and sampling
-      url: /probability-sampling.html
-      output: web, pdf
-    - title: Linear algebra
-      url: /linear-algebra.html
-      output: web, pdf
-    - title: Classical machine learning
-      url: /machine-learning.html
-      output: web, pdf
-    - title: Features and labels
-      url: /ml-features-labels.html
-      output: web, pdf
-    - title: Baselines and splits
-      url: /ml-baselines-splits.html
-      output: web, pdf
-    - title: Linear regression
-      url: /ml-linear-regression.html
-      output: web, pdf
-    - title: Classification
-      url: /ml-classification.html
-      output: web, pdf
-    - title: Evaluation metrics
-      url: /ml-evaluation.html
-      output: web, pdf
-    - title: Deep learning
-      url: /deep-learning.html
-      output: web, pdf
-    - title: Generative AI
-      url: /generative-ai.html
-      output: web, pdf
-    - title: AI exercise notebooks
-      url: /ai-exercises.html
-      output: web, pdf
-  - title: Robotics and engineering
-    output: web, pdf
-    folderitems:
-    - title: Robotics foundations
-      url: /robotics.html
-      output: web, pdf
-    - title: ROS 2 and autonomy
-      url: /ros2-autonomy.html
-      output: web, pdf
-    - title: Engineering and safety
-      url: /engineering-safety.html
-      output: web, pdf
-  - title: References
-    output: web, pdf
-    folderitems:
     - title: Learning references
       url: /references.html
       output: web, pdf

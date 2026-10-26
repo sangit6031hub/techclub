@@ -82,4 +82,4 @@ What does an MAE of `3` mean when predicting minutes? Why is a baseline necessar
 
 ## Next step
 
-Continue to [classification and logistic regression](/ml-classification.html).
+Continue to [classification and logistic regression]({{ "/ml-classification.html" | relative_url }}).

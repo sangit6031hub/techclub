@@ -9,6 +9,18 @@ summary: Set up a safe learning environment and choose the right starting point.
 
 This page is the first stop for a new student. You do not need to know advanced mathematics or own a robot to begin.
 
+## What this journey expects
+
+You are not expected to memorize every library or model name. You are expected to:
+
+- ask a clear question before choosing a tool;
+- make small, testable changes;
+- explain evidence and uncertainty in your own words;
+- protect people, data, and hardware; and
+- document enough for another student to reproduce the result.
+
+Read the [learning and project practices]({{ "/learning-practices.html" | relative_url }}) page before starting a project.
+
 ## Choose your starting point
 
 | If you can already... | Start here |

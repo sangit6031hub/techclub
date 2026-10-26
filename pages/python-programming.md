@@ -9,6 +9,18 @@ summary: Practice problem solving and computer science with Python.
 
 **Status:** Outline with beginner lessons available in the foundations track.
 
+## Prerequisites
+
+- [Computing and Python foundations]({{ "/foundations.html" | relative_url }})
+- Variables, conditions, loops, functions, and basic debugging
+
+## Learning objectives
+
+- break a problem into inputs, transformations, and outputs;
+- choose readable data structures and functions;
+- test normal, edge, and invalid inputs; and
+- explain time, space, and maintainability trade-offs.
+
 ## Ordered subtopics
 
 1. [Decomposing problems and writing pseudocode]({{ "/python-first-program.html" | relative_url }})
@@ -23,6 +35,19 @@ summary: Practice problem solving and computer science with Python.
 10. Testing, code review, and project structure
 
 **Planned projects:** quiz game, maze solver, API dashboard, and shortest-path visualizer.
+
+## Best practices
+
+- Prefer small functions with one clear responsibility.
+- Validate input at the boundary of a program.
+- Keep network calls, file access, and core logic separable.
+- Use tests and examples before optimizing performance.
+- Never execute untrusted code or paste secrets into a debugging request.
+
+## References
+
+- [Python tutorial](https://docs.python.org/3/tutorial/)
+- [The Python standard library](https://docs.python.org/3/library/)
 
 ## Problem-solving pattern
 

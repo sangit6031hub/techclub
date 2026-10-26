@@ -10,3 +10,7 @@ nbformat
 # Install only when running the API-based AI exercises:
 # anthropic
 # python-dotenv
+
+# Install for the deep-learning lessons using the command recommended for
+# your operating system and hardware at https://pytorch.org/get-started/locally/
+# torch

@@ -70,4 +70,4 @@ Why is a test set called “unseen” data? What would happen if the model memor
 
 ## Next step
 
-Continue to [linear regression](/ml-linear-regression.html).
+Continue to [linear regression]({{ "/ml-linear-regression.html" | relative_url }}).
