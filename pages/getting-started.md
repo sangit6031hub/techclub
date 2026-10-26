@@ -9,6 +9,8 @@ summary: Set up a safe learning environment and choose the right starting point.
 
 This page is the first stop for a new student. You do not need to know advanced mathematics or own a robot to begin.
 
+For complete installation and optional provider instructions, use the [complete setup and credentials guide]({{ "/setup-and-credentials.html" | relative_url }}). It separates required local tools from optional API tokens.
+
 ## What this journey expects
 
 You are not expected to memorize every library or model name. You are expected to:

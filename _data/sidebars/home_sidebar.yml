@@ -12,6 +12,9 @@ entries:
     - title: Getting started
       url: /getting-started.html
       output: web, pdf
+    - title: Complete setup and credentials
+      url: /setup-and-credentials.html
+      output: web, pdf
     - title: Curriculum map
       url: /curriculum.html
       output: web, pdf

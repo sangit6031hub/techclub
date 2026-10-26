@@ -25,6 +25,7 @@ These exercises are adapted from the companion repository [sangit6031hub/claude-
 
 ## Safety and setup
 
+- Complete the [setup and credentials guide]({{ "/setup-and-credentials.html" | relative_url }}) before installing packages or requesting a provider token.
 - Never place an API key directly in a notebook.
 - Use environment variables or a local secret manager.
 - Do not upload student names, faces, private conversations, or school records.

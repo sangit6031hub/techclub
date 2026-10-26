@@ -19,6 +19,8 @@ summary: Build a small chatbot using a hosted model endpoint and an environment 
 # Chat Bot Exercise
 ### Setup (GitHub Models + Claude)
 
+Before running this API-based exercise, follow the [setup and credentials guide]({{ "/setup-and-credentials.html" | relative_url }}) and confirm that `GITHUB_TOKEN` is available without printing its value.
+
 
 ```python
 import json

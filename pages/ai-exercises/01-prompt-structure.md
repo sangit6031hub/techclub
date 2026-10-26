@@ -24,6 +24,8 @@ summary: Learn how clear roles, instructions, and message structure affect an AI
 
 ## Setup
 
+Before running this API-based exercise, follow the [setup and credentials guide]({{ "/setup-and-credentials.html" | relative_url }}), including school approval, package installation, and `.env` setup.
+
 Run the following setup cell to load your API key and establish the `get_completion` helper function.
 
 
