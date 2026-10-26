@@ -72,8 +72,8 @@ sidebars:
 description: "A project-first learning path for school students exploring programming, artificial intelligence, machine learning, and robotics."
 # the description is used in the feed.xml file
 
-# needed for sitemap.xml file only
-url: https://techclub.a2sandy.com
+# Supplied by the deployment workflow when absolute URLs are required.
+url: ""
 baseurl: ""
 
 
