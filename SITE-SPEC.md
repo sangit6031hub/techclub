@@ -58,7 +58,7 @@ summary: Make decisions and repeat actions with Python.
 
 The defaults in `_config.yml` provide `layout: page`, comments, search, `sidebar: home_sidebar`, and `topnav: topnav` for pages. Set a field explicitly only when the page needs different behavior. Do not add a `permalink` to active curriculum pages unless a deliberate redirect or compatibility URL is required.
 
-Avoid obsolete sample fields such as `folder: product1` on new pages. The sidebar, not a page's folder name, defines the current TechClub information architecture.
+Do not add obsolete sample-product fields to new pages. The sidebar and stage folders define the current TechClub information architecture.
 
 ## 3. Page structure
 
