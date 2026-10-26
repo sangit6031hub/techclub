@@ -38,7 +38,13 @@ jobs:
           enablement: true
 
       - name: Build site
-        run: bundle exec jekyll build --url "${{ steps.pages.outputs.origin }}" --baseurl "${{ steps.pages.outputs.base_path }}"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          SITE_BASEURL: ${{ steps.pages.outputs.base_path }}
+        run: |
+          trap 'rm -f _config.ci.yml' EXIT
+          ruby -e 'require "yaml"; File.write("_config.ci.yml", {"url" => ENV.fetch("SITE_URL", ""), "baseurl" => ENV.fetch("SITE_BASEURL", "")}.to_yaml)'
+          bundle exec jekyll build --config _config.yml,_config.ci.yml
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
