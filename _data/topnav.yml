@@ -1,12 +1,83 @@
-## Major destinations. Stage dropdowns are generated from home_sidebar.yml.
 topnav:
-- title: Learn
-  items:
-    - title: Curriculum
-      url: /pages/start-here/curriculum.html
-    - title: Getting started
-      url: /pages/start-here/getting-started.html
-    - title: Projects
-      url: /pages/build-reference/projects.html
-    - title: References
-      url: /pages/build-reference/references.html
+  - title: Home
+    url: /index.html
+  - title: Start here
+    sections:
+      - title: Orientation
+        items:
+          - title: Curriculum map
+            url: /pages/start-here/curriculum.html
+          - title: Getting started
+            url: /pages/start-here/getting-started.html
+          - title: Setup and credentials
+            url: /pages/start-here/setup-and-credentials.html
+          - title: Jupyter notebooks
+            url: /pages/start-here/jupyter-notebooks.html
+          - title: Learning practices
+            url: /pages/start-here/learning-practices.html
+          - title: Troubleshooting
+            url: /pages/start-here/troubleshooting.html
+  - title: Learning path
+    sections:
+      - title: Stage 1 — Foundations
+        items:
+          - title: Foundations overview
+            url: /pages/stage-1-foundations/overview.html
+          - title: Python lessons
+            url: /pages/stage-1-foundations/python/first-program.html
+          - title: Programming practice
+            url: /pages/stage-1-foundations/python/programming-practice.html
+      - title: Stage 2 — Data and mathematics
+        items:
+          - title: Data and mathematics
+            url: /pages/stage-2-data-mathematics/data-mathematics.html
+          - title: Data lessons
+            url: /pages/stage-2-data-mathematics/data-types-tables.html
+          - title: Statistics and probability
+            url: /pages/stage-2-data-mathematics/statistics-basics.html
+          - title: Linear algebra and optimization
+            url: /pages/stage-2-data-mathematics/linear-algebra.html
+      - title: Stage 3 — Classical machine learning
+        items:
+          - title: Machine learning
+            url: /pages/stage-3-classical-ml/machine-learning.html
+          - title: Features, models, and splits
+            url: /pages/stage-3-classical-ml/ml-features-labels.html
+          - title: Evaluation metrics
+            url: /pages/stage-3-classical-ml/ml-evaluation.html
+      - title: Stage 4 — Deep and generative AI
+        items:
+          - title: Deep learning
+            url: /pages/stage-4-deep-generative-ai/deep-learning.html
+          - title: Types of AI and language models
+            url: /pages/stage-4-deep-generative-ai/types-of-ai.html
+          - title: Generative AI
+            url: /pages/stage-4-deep-generative-ai/generative-ai.html
+          - title: AI exercises
+            url: /pages/stage-4-deep-generative-ai/ai-exercises.html
+          - title: AI evaluation
+            url: /pages/stage-4-deep-generative-ai/ai-evaluation.html
+      - title: Stage 5 — Robotics and engineering
+        items:
+          - title: Robotics
+            url: /pages/stage-5-robotics-engineering/robotics.html
+          - title: Sense, plan, and act
+            url: /pages/stage-5-robotics-engineering/robotics-sense-plan-act.html
+          - title: ROS 2 and autonomy
+            url: /pages/stage-5-robotics-engineering/ros2-autonomy.html
+          - title: Engineering and safety
+            url: /pages/stage-5-robotics-engineering/engineering-safety.html
+  - title: Build & reference
+    sections:
+      - title: Build
+        items:
+          - title: Projects
+            url: /pages/build-reference/projects.html
+          - title: Project rubric
+            url: /pages/build-reference/project-rubric.html
+      - title: Reference
+        items:
+          - title: Glossary
+            url: /pages/build-reference/glossary.html
+          - title: Learning references
+            url: /pages/build-reference/references.html
