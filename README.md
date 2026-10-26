@@ -29,4 +29,6 @@ The curriculum is intentionally staged:
 
 The repository includes beginner Python and data lessons, classical ML lessons, downloadable AI notebooks, project guidance, and expanded transition lessons for deep learning, generative-AI evaluation, and robotics control. Advanced outlines are intentionally expanded in order; each new lesson should follow [SITE-SPEC.md](SITE-SPEC.md). The [learning and project practices](pages/learning-practices.md) page explains the evidence, reproducibility, safety, and reflection expected throughout the journey.
 
+The inherited theme examples remain in `pages/mydoc/`, `pages/product1/`, and `pages/product2/` for historical reference, but `_config.yml` excludes them, along with old posts, tag archives, news pages, and tooltip demos, from the published TechClub site.
+
 Optional data/notebook dependencies are listed in [requirements-student.txt](requirements-student.txt). API clients are intentionally not installed by default.

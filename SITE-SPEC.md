@@ -14,7 +14,7 @@ The site is a Jekyll site using:
 - Reusable Liquid components in `_includes/`.
 - Page rendering through `_layouts/page.html` and `_layouts/default.html`.
 
-The current student-facing content lives in `index.md` and `pages/`. The `pages/mydoc/`, `pages/product1/`, and `pages/product2/` trees are inherited theme examples and should be treated as reference material or migrated deliberately; do not extend their sample product structure for new curriculum content.
+The current student-facing content lives in `index.md` and the non-legacy pages under `pages/`. The `pages/mydoc/`, `pages/product1/`, and `pages/product2/` trees, along with `pages/news/`, `pages/tags/`, `_posts/`, and `_tooltips/`, are inherited theme examples retained for historical reference. `_config.yml` excludes them from the published TechClub site. Do not extend their sample product structure for new curriculum content.
 
 ### Historical context
 

@@ -12,12 +12,6 @@ site_title: TechClub AI, ML & Robotics
 company_name: TechClub
 # this appears in the footer
 
-github_editme_path: sangit6031hub/techclub/blob/main/
-# if you're using Github, provide the basepath to the branch you've created for reviews, following the sample here. if not, leave this value blank.
-
-# gitlab_editme_path: example-org/example-documentation-site/blob/gh-pages/
-# if you're using GitLab, provide the basepath to the branch you've created for reviews, following the sample here. if not, leave this value blank.
-
 google_analytics:
 # if you have google-analytics ID, put it in. if not, edit this value to blank.
 
@@ -31,6 +25,17 @@ exclude:
   - .idea/
   - .gitignore
   - vendor
+  # Inherited Jekyll theme examples are retained for historical reference,
+  # but are not part of the TechClub student site.
+  - pages/mydoc/
+  - pages/product1/
+  - pages/product2/
+  - pages/news/
+  - pages/tags/
+  - _posts/
+  - _tooltips/
+  - tooltips.html
+  - tooltips.json
 # these are the files and directories that jekyll will exclude from the build
 
 feedback_subject_line: TechClub curriculum feedback

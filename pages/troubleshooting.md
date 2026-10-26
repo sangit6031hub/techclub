@@ -58,5 +58,4 @@ When results seem inconsistent:
 
 - [Python errors and exceptions](https://docs.python.org/3/tutorial/errors.html)
 - [Jupyter notebook workflow]({{ "/jupyter-notebooks.html" | relative_url }})
-- [Git collaboration lesson]({{ "/mydoc_git_collaboration.html" | relative_url }})
-
+- [Git documentation](https://git-scm.com/doc)

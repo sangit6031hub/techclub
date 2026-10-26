@@ -10,7 +10,7 @@ summary: A project-first learning path for school students exploring programming
 
 TechClub helps students move from their first Python program to responsible AI and robotics projects. Every lesson will combine a short explanation, a runnable notebook, practice, and a project.
 
-{% include note.html content="This site is being built in stages. Pages marked Coming soon are curriculum placeholders; their exercises, notebooks, and references will be added next." %}
+{% include note.html content="The foundations, data, classical ML, and core AI-system lessons are available now. Advanced deep-learning, generative-AI, robotics, and research pages are marked as outlines where hands-on lessons are still being expanded." %}
 
 ## Start here
 
