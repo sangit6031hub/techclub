@@ -430,11 +430,11 @@ Do not add a special layout for a student lesson when headings, Markdown, code, 
 
 ## 16. Notebook imports and downloadable exercises
 
-Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding student-facing Markdown lesson under `pages/ai-exercises/`. The Markdown lesson must:
+Imported exercises belong under `notebooks/ai-exercises/`, with a corresponding student-facing Markdown lesson under `pages/stage-4-deep-generative-ai/ai-exercises/`. The Markdown lesson must:
 
 - explain the exercise's learning goal and prerequisites;
 - link to the downloadable `.ipynb` file;
-- identify the source repository and original source path;
+- identify the local source batch and original filename in the maintainer's import record; student-facing pages should remain self-contained;
 - state whether an API key or paid service is required;
 - warn students not to commit secrets or private data;
 - explain how outputs were handled during import.
@@ -444,7 +444,7 @@ When importing a notebook:
 
 1. Preserve the original `.ipynb` structure unless an adaptation is necessary.
 2. Clear stale outputs before publishing if they contain user-specific, provider-specific, or sensitive content.
-3. Add provenance in a Markdown cell and in notebook metadata.
+3. Add local TechClub ownership metadata in a Markdown cell and notebook metadata; do not make students depend on an external repository to read the lesson.
 4. Do not copy credentials, `.env` files, generated datasets containing personal information, or provider infrastructure.
 5. Normalize notebook metadata and validate that the JSON opens with `nbformat`.
 6. Convert the notebook to Markdown with `jupyter nbconvert --to markdown`.

@@ -4,21 +4,17 @@ keywords: chatbot, generative ai, api, exercise
 summary: Build a small chatbot using a hosted model endpoint and an environment variable for authentication.
 ---
 
-{% include note.html content="Review the setup and never commit API keys or private data." %}
-
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/02-chatbot-github-models.ipynb" | relative_url }})
 
-> **TechClub adaptation:** This downloadable exercise was imported for educational use from the source repository listed below. Outputs were cleared; do not add API keys or private data.
->
-> Imported from `sangit6031hub/claude-ai-exercise`, `chat-bot-exercise.ipynb`.
->
-> Review the lesson page before running the notebook.
+> This lesson is generated from the matching notebook stored in this repository. Outputs are cleared; do not add API keys or private data.
+
+> **TechClub exercise:** This notebook is stored in this repository with its Markdown lesson.
+> Outputs are intentionally cleared. Never add API keys or private data.
+> Read the lesson page before running code.
 
 
 # Chat Bot Exercise
 ### Setup (GitHub Models + Claude)
-
-Before running this API-based exercise, follow the [setup and credentials guide]({{ "/pages/start-here/setup-and-credentials.html" | relative_url }}) and confirm that `GITHUB_TOKEN` is available without printing its value.
 
 
 ```python

@@ -1,18 +1,16 @@
 ---
 title: "Prompt structure exercise"
-keywords: prompt engineering, generative ai, beginner
-summary: Learn how clear roles, instructions, and message structure affect an AI request.
+keywords: prompt structure, prompt engineering, generative ai
+summary: Practice message roles, system instructions, and prompt structure.
 ---
-
-{% include note.html content="Review the setup and never commit API keys or private data." %}
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/01-prompt-structure.ipynb" | relative_url }})
 
-> **TechClub adaptation:** This downloadable exercise was imported for educational use from the source repository listed below. Outputs were cleared; do not add API keys or private data.
->
-> Adapted from `sangit6031hub/claude-ai-exercise`, `anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/01_Basic_Prompt_Structure.ipynb`.
->
-> Review the lesson page before running the notebook.
+> This lesson is generated from the matching notebook stored in this repository. Outputs are cleared; do not add API keys or private data.
+
+> **TechClub exercise:** This notebook is stored in this repository with its Markdown lesson.
+> Outputs are intentionally cleared. Never add API keys or private data.
+> Read the lesson page before running code.
 
 
 # Chapter 1: Basic Prompt Structure
@@ -22,8 +20,6 @@ summary: Learn how clear roles, instructions, and message structure affect an AI
 - [Example Playground](#example-playground)
 
 ## Setup
-
-Before running this API-based exercise, follow the [setup and credentials guide]({{ "/pages/start-here/setup-and-credentials.html" | relative_url }}), including school approval, package installation, and `.env` setup.
 
 Run the following setup cell to load your API key and establish the `get_completion` helper function.
 

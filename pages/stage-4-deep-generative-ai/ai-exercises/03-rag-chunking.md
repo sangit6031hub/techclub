@@ -4,15 +4,13 @@ keywords: rag, retrieval, generative ai, exercise
 summary: Explore character, sentence, and section-based chunking without requiring an API key.
 ---
 
-{% include note.html content="Review the setup and never commit API keys or private data." %}
-
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/03-rag-chunking.ipynb" | relative_url }})
 
-> **TechClub adaptation:** This downloadable exercise was imported for educational use from the source repository listed below. Outputs were cleared; do not add API keys or private data.
->
-> Adapted from `sangit6031hub/claude-ai-exercise`, `Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/001_introducing-RAG.ipynb`.
->
-> Review the lesson page before running the notebook.
+> This lesson is generated from the matching notebook stored in this repository. Outputs are cleared; do not add API keys or private data.
+
+> **TechClub exercise:** This notebook is stored in this repository with its Markdown lesson.
+> Outputs are intentionally cleared. Never add API keys or private data.
+> Read the lesson page before running code.
 
 
 # Introducing Retrieval Augmented Generation

@@ -67,6 +67,32 @@ topnav:
             url: /pages/stage-5-robotics-engineering/ros2-autonomy.html
           - title: Engineering and safety
             url: /pages/stage-5-robotics-engineering/engineering-safety.html
+  - title: AI exercises
+    sections:
+      - title: Exercise library
+        items:
+          - title: Exercise index
+            url: /pages/stage-4-deep-generative-ai/ai-exercises.html
+          - title: API fundamentals
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/001_requests.html
+          - title: Prompt structure
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/01-prompt-structure.html
+          - title: Chatbot with GitHub Models
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/02-chatbot-github-models.html
+          - title: RAG document chunking
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/03-rag-chunking.html
+      - title: API fundamentals lessons
+        items:
+          - title: Sending API requests
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/001_requests.html
+          - title: System prompts
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/002_system_prompt.html
+          - title: Temperature and sampling
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/003_temperature.html
+          - title: Streaming responses
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/004_streaming.html
+          - title: Structured data responses
+            url: /pages/stage-4-deep-generative-ai/ai-exercises/api-fundamentals/005_structured_data.html
   - title: Build & reference
     sections:
       - title: Build
