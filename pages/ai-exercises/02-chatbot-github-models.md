@@ -1,5 +1,6 @@
 ---
 title: "Chatbot with GitHub Models"
+ai_exercise_order: 2
 keywords: chatbot, generative ai, api, exercise
 summary: Build a small chatbot using a hosted model endpoint and an environment variable for authentication.
 ---

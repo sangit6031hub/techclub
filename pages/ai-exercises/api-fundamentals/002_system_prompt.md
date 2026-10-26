@@ -1,5 +1,6 @@
 ---
 title: "API fundamentals: 002 System Prompt"
+ai_exercise_order: 6
 keywords: ai exercises, api fundamentals, generative ai
 summary: Use a system prompt to define a model's role, boundaries, and response style.
 ---

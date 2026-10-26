@@ -1,5 +1,6 @@
 ---
 title: "AI data and product system labs"
+ai_exercise_order: 15
 keywords: fine tuning, memory, prompt versioning, data, ai product
 summary: Decide between prompting, retrieval, rules, and training while engineering memory, versioned prompts, and safe product behavior.
 ---

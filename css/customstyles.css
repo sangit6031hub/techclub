@@ -1048,3 +1048,46 @@ h4.panel-title {
         display:block !important;
     }
 }
+/* AI exercise book navigation */
+.ai-exercise-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.ai-exercise-navigation > div {
+  flex: 1;
+}
+
+.ai-exercise-navigation__next {
+  text-align: right;
+}
+
+.ai-exercise-navigation span {
+  display: block;
+  color: #777;
+  font-size: 0.9em;
+  text-transform: uppercase;
+}
+
+.ai-exercise-navigation__index {
+  align-self: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .ai-exercise-navigation {
+    display: block;
+  }
+
+  .ai-exercise-navigation__index,
+  .ai-exercise-navigation__next {
+    display: block;
+    margin-top: 1rem;
+    text-align: left;
+  }
+}

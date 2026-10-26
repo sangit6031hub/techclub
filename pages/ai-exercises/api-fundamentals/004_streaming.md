@@ -1,5 +1,6 @@
 ---
 title: "API fundamentals: 004 Streaming"
+ai_exercise_order: 9
 keywords: ai exercises, api fundamentals, generative ai
 summary: Display generated text incrementally and distinguish stream events from final output.
 ---

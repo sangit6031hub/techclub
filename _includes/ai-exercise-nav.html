@@ -1,0 +1,21 @@
+{% assign current_order = page.ai_exercise_order | plus: 0 %}
+{% assign previous_order = current_order | minus: 1 %}
+{% assign next_order = current_order | plus: 1 %}
+{% assign previous_exercise = site.data.ai_exercises | where: "order", previous_order | first %}
+{% assign next_exercise = site.data.ai_exercises | where: "order", next_order | first %}
+
+<nav class="ai-exercise-navigation" aria-label="AI exercise book navigation">
+  <div class="ai-exercise-navigation__previous">
+    {% if previous_exercise %}
+    <span>Previous</span>
+    <a href="{{ previous_exercise.url | relative_url }}">{{ previous_exercise.order }}. {{ previous_exercise.title }}</a>
+    {% endif %}
+  </div>
+  <a class="ai-exercise-navigation__index" href="{{ "/pages/ai-exercises/index.html" | relative_url }}">Exercise index</a>
+  <div class="ai-exercise-navigation__next">
+    {% if next_exercise %}
+    <span>Next</span>
+    <a href="{{ next_exercise.url | relative_url }}">{{ next_exercise.order }}. {{ next_exercise.title }}</a>
+    {% endif %}
+  </div>
+</nav>

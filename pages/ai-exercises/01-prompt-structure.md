@@ -1,5 +1,6 @@
 ---
 title: "Prompt structure exercise"
+ai_exercise_order: 1
 keywords: prompt structure, prompt engineering, generative ai
 summary: Practice message roles, system instructions, and prompt structure.
 ---

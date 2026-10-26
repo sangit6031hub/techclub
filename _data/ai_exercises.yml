@@ -1,0 +1,90 @@
+- order: 1
+  title: "Prompt structure"
+  chapter: "1. Foundations"
+  url: /pages/ai-exercises/01-prompt-structure.html
+  summary: "Use roles, instructions, and message structure to shape a model response."
+  notebook: /notebooks/ai-exercises/01-prompt-structure.ipynb
+- order: 2
+  title: "Chatbot with GitHub Models"
+  chapter: "1. Foundations"
+  url: /pages/ai-exercises/02-chatbot-github-models.html
+  summary: "Build a small multi-turn chatbot while keeping authentication outside the source."
+  notebook: /notebooks/ai-exercises/02-chatbot-github-models.ipynb
+- order: 3
+  title: "RAG document chunking"
+  chapter: "1. Foundations"
+  url: /pages/ai-exercises/03-rag-chunking.html
+  summary: "Compare character, sentence, and section-based document chunking."
+  notebook: /notebooks/ai-exercises/03-rag-chunking.ipynb
+- order: 4
+  title: "API requests"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/001_requests.html
+  summary: "Send a request and preserve message history across turns."
+  notebook: /notebooks/ai-exercises/api-fundamentals/001_requests.ipynb
+- order: 5
+  title: "API requests exercise"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/001_requests_exercise.html
+  summary: "Extend a request example into a controlled chatbot loop."
+  notebook: /notebooks/ai-exercises/api-fundamentals/001_requests_exercise.ipynb
+- order: 6
+  title: "System prompts"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/002_system_prompt.html
+  summary: "Define a model role, boundary, and response behavior with a system prompt."
+  notebook: /notebooks/ai-exercises/api-fundamentals/002_system_prompt.ipynb
+- order: 7
+  title: "System prompts exercise"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/002_system_prompt_exercise.html
+  summary: "Write and evaluate a concise system prompt for a code assistant."
+  notebook: /notebooks/ai-exercises/api-fundamentals/002_system_prompt_exercise.ipynb
+- order: 8
+  title: "Temperature and sampling"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/003_temperature.html
+  summary: "Measure how sampling settings change response variation."
+  notebook: /notebooks/ai-exercises/api-fundamentals/003_temperature.ipynb
+- order: 9
+  title: "Streaming responses"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/004_streaming.html
+  summary: "Display generated text incrementally and preserve the final response."
+  notebook: /notebooks/ai-exercises/api-fundamentals/004_streaming.ipynb
+- order: 10
+  title: "Structured data responses"
+  chapter: "2. API fundamentals"
+  url: /pages/ai-exercises/api-fundamentals/005_structured_data.html
+  summary: "Constrain and validate model output with prefilling and stop sequences."
+  notebook: /notebooks/ai-exercises/api-fundamentals/005_structured_data.ipynb
+- order: 11
+  title: "Advanced lab workflow"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/advanced-labs.html
+  summary: "Plan an experiment, collect evidence, inspect failures, and document safety."
+- order: 12
+  title: "Evaluation and comparison"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/evaluation-comparison.html
+  summary: "Compare models and prompting strategies using controlled measurements."
+- order: 13
+  title: "Reliability and security"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/reliability-security.html
+  summary: "Test robustness, untrusted inputs, safety boundaries, and failure modes."
+- order: 14
+  title: "Tools and agents"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/tools-agents.html
+  summary: "Build validated tools and compare fixed workflows with agents."
+- order: 15
+  title: "Data and product systems"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/systems-data.html
+  summary: "Choose an implementation strategy and engineer prompts, memory, and rollback."
+- order: 16
+  title: "Reproducibility challenge"
+  chapter: "3. Engineering labs"
+  url: /pages/ai-exercises/reproducibility.html
+  summary: "Reproduce an experiment on another machine and explain variation."

@@ -1,5 +1,6 @@
 ---
 title: "Advanced lab workflow"
+ai_exercise_order: 11
 keywords: ai exercises, lab workflow, experiments, evidence
 summary: A repeatable workflow for completing any project-based AI engineering exercise.
 ---

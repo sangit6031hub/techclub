@@ -1,5 +1,6 @@
 ---
 title: "AI reliability and security labs"
+ai_exercise_order: 13
 keywords: prompt robustness, prompt injection, red team, safety, data poisoning
 summary: Test AI systems against ambiguity, untrusted content, prompt injection, data leakage, and unsafe tool behavior.
 ---

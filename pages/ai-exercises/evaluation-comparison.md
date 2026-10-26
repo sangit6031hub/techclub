@@ -1,5 +1,6 @@
 ---
 title: "AI evaluation and comparison labs"
+ai_exercise_order: 12
 keywords: model comparison, prompt evaluation, structured output, hallucination, embeddings, multimodal
 summary: Compare models and prompting strategies with controlled tests for quality, cost, latency, reliability, and safety.
 ---
