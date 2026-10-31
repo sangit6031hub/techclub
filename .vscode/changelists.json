@@ -1,0 +1,12 @@
+{
+  "changelists": [
+    {
+      "name": "Default",
+      "files": [
+        "_config.yml",
+        ".vscode/changelists.json"
+      ]
+    }
+  ],
+  "active": "Default"
+}

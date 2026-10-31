@@ -2,10 +2,10 @@ repository: sangit6031hub/techclub
 
 output: web
 
-topnav_title: TechClub AI & Robotics
+topnav_title: TechClub
 # this appears on the top navigation bar next to the home button
 
-site_title: TechClub AI, ML & Robotics
+site_title: TechClub
 # this appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
 company_name: TechClub
