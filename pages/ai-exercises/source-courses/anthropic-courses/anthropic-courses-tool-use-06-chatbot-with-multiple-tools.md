@@ -1,6 +1,6 @@
 ---
 title: "Tool use with multiple tools"
-ai_exercise_order: 83
+ai_exercise_order: 84
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tool use with multiple tools guided notebook from the Anthropic courses / Tool use track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "002 System Prompt"
-ai_exercise_order: 86
+ai_exercise_order: 87
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the 002 System Prompt guided notebook from the Claude API course / Accessing Claude with the API track."
 ---

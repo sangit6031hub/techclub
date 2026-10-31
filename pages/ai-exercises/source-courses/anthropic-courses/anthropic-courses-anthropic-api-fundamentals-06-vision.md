@@ -1,6 +1,6 @@
 ---
 title: "Prompting with images"
-ai_exercise_order: 22
+ai_exercise_order: 23
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Prompting with images guided notebook from the Anthropic courses / API fundamentals track."
 ---

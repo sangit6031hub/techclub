@@ -77,6 +77,8 @@ topnav:
             url: /pages/ai-exercises/01-prompt-structure.html
           - title: Chatbot with GitHub Models
             url: /pages/ai-exercises/02-chatbot-github-models.html
+          - title: Chatbot with Anthropic
+            url: /pages/ai-exercises/03-chatbot-anthropic.html
           - title: RAG document chunking
             url: /pages/ai-exercises/03-rag-chunking.html
       - title: API fundamentals

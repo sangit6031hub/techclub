@@ -1,6 +1,6 @@
 ---
 title: "Models"
-ai_exercise_order: 19
+ai_exercise_order: 20
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Models guided notebook from the Anthropic courses / API fundamentals track."
 ---

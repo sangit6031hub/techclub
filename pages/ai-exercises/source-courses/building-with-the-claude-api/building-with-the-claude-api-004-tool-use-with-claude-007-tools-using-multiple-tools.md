@@ -1,6 +1,6 @@
 ---
 title: "Using multiple tools"
-ai_exercise_order: 108
+ai_exercise_order: 109
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Using multiple tools guided notebook from the Claude API course / Tool use with Claude track."
 ---

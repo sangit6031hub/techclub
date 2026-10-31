@@ -1,6 +1,6 @@
 ---
 title: "Understanding Stream Events"
-ai_exercise_order: 89
+ai_exercise_order: 90
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Understanding Stream Events guided notebook from the Claude API course / Accessing Claude with the API track."
 ---

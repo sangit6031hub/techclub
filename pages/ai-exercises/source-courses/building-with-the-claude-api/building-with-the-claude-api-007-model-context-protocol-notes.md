@@ -1,6 +1,6 @@
 ---
 title: "Model Context Protocol (MCP) Notes"
-ai_exercise_order: 127
+ai_exercise_order: 128
 keywords: ai exercises, anthropic, claude, model context protocol (mcp) notes
 summary: "Complete the Model Context Protocol (MCP) Notes guide and its accompanying project."
 ---

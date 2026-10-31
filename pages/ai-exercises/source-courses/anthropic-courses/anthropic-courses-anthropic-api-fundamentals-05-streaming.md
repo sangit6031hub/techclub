@@ -1,6 +1,6 @@
 ---
 title: "Streaming"
-ai_exercise_order: 21
+ai_exercise_order: 22
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Streaming guided notebook from the Anthropic courses / API fundamentals track."
 ---

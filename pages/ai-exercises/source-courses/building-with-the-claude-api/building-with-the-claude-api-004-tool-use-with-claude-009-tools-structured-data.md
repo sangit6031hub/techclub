@@ -1,6 +1,6 @@
 ---
 title: "Tools for structured data"
-ai_exercise_order: 110
+ai_exercise_order: 111
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tools for structured data guided notebook from the Claude API course / Tool use with Claude track."
 ---

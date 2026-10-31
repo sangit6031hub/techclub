@@ -1,6 +1,6 @@
 ---
 title: "001 Requests"
-ai_exercise_order: 84
+ai_exercise_order: 85
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the 001 Requests guided notebook from the Claude API course / Accessing Claude with the API track."
 ---

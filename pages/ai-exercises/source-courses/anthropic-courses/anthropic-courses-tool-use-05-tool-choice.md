@@ -1,6 +1,6 @@
 ---
 title: "Tool choice"
-ai_exercise_order: 82
+ai_exercise_order: 83
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tool choice guided notebook from the Anthropic courses / Tool use track."
 ---

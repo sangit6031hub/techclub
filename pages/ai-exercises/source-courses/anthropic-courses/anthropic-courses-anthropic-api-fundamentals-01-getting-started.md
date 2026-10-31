@@ -1,6 +1,6 @@
 ---
 title: "Getting started with the Claude SDK"
-ai_exercise_order: 17
+ai_exercise_order: 18
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Getting started with the Claude SDK guided notebook from the Anthropic courses / API fundamentals track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Forcing JSON with tool use"
-ai_exercise_order: 80
+ai_exercise_order: 81
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Forcing JSON with tool use guided notebook from the Anthropic courses / Tool use track."
 ---

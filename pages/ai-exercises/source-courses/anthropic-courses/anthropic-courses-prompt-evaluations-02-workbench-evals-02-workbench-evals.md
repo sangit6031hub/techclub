@@ -1,6 +1,6 @@
 ---
 title: "Anthropic workbench evaluations"
-ai_exercise_order: 65
+ai_exercise_order: 66
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Anthropic workbench evaluations guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

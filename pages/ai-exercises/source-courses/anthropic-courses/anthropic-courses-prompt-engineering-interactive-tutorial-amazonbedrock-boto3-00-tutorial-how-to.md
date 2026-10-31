@@ -1,6 +1,6 @@
 ---
 title: "Tutorial How-To"
-ai_exercise_order: 37
+ai_exercise_order: 38
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tutorial How-To guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

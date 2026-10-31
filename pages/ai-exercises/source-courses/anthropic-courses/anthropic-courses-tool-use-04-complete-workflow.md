@@ -1,6 +1,6 @@
 ---
 title: "The complete tool use workflow"
-ai_exercise_order: 81
+ai_exercise_order: 82
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the The complete tool use workflow guided notebook from the Anthropic courses / Tool use track."
 ---

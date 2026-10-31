@@ -1,6 +1,6 @@
 ---
 title: "Code based grading"
-ai_exercise_order: 94
+ai_exercise_order: 95
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Code based grading guided notebook from the Claude API course / Prompt evaluation track."
 ---

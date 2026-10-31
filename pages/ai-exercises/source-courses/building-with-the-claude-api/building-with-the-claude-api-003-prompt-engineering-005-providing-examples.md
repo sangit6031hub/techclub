@@ -1,6 +1,6 @@
 ---
 title: "Providing examples"
-ai_exercise_order: 100
+ai_exercise_order: 101
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Providing examples guided notebook from the Claude API course / Prompt engineering track."
 ---

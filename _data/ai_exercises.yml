@@ -11,86 +11,94 @@
   summary: "Build a small multi-turn chatbot while keeping authentication outside the source."
   notebook: /notebooks/ai-exercises/02-chatbot-github-models.ipynb
 - order: 3
+  title: "Chatbot with Anthropic"
+  chapter: "1. Foundations"
+  url: /pages/ai-exercises/03-chatbot-anthropic.html
+  summary: "Build a simple multi-turn chatbot directly with the Anthropic Messages API."
+  notebook: /notebooks/ai-exercises/03-chatbot-anthropic.ipynb
+  github: "https://github.com/sangit6031hub/techclub/blob/main/notebooks/ai-exercises/03-chatbot-anthropic.ipynb"
+  anthropic: "https://docs.anthropic.com/en/api/messages"
+- order: 4
   title: "RAG document chunking"
   chapter: "1. Foundations"
   url: /pages/ai-exercises/03-rag-chunking.html
   summary: "Compare character, sentence, and section-based document chunking."
   notebook: /notebooks/ai-exercises/03-rag-chunking.ipynb
-- order: 4
+- order: 5
   title: "API requests"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/001_requests.html
   summary: "Send a request and preserve message history across turns."
   notebook: /notebooks/ai-exercises/api-fundamentals/001_requests.ipynb
-- order: 5
+- order: 6
   title: "API requests exercise"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/001_requests_exercise.html
   summary: "Extend a request example into a controlled chatbot loop."
   notebook: /notebooks/ai-exercises/api-fundamentals/001_requests_exercise.ipynb
-- order: 6
+- order: 7
   title: "System prompts"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/002_system_prompt.html
   summary: "Define a model role, boundary, and response behavior with a system prompt."
   notebook: /notebooks/ai-exercises/api-fundamentals/002_system_prompt.ipynb
-- order: 7
+- order: 8
   title: "System prompts exercise"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/002_system_prompt_exercise.html
   summary: "Write and evaluate a concise system prompt for a code assistant."
   notebook: /notebooks/ai-exercises/api-fundamentals/002_system_prompt_exercise.ipynb
-- order: 8
+- order: 9
   title: "Temperature and sampling"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/003_temperature.html
   summary: "Measure how sampling settings change response variation."
   notebook: /notebooks/ai-exercises/api-fundamentals/003_temperature.ipynb
-- order: 9
+- order: 10
   title: "Streaming responses"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/004_streaming.html
   summary: "Display generated text incrementally and preserve the final response."
   notebook: /notebooks/ai-exercises/api-fundamentals/004_streaming.ipynb
-- order: 10
+- order: 11
   title: "Structured data responses"
   chapter: "2. API fundamentals"
   url: /pages/ai-exercises/api-fundamentals/005_structured_data.html
   summary: "Constrain and validate model output with prefilling and stop sequences."
   notebook: /notebooks/ai-exercises/api-fundamentals/005_structured_data.ipynb
-- order: 11
+- order: 12
   title: "Advanced lab workflow"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/advanced-labs.html
   summary: "Plan an experiment, collect evidence, inspect failures, and document safety."
-- order: 12
+- order: 13
   title: "Evaluation and comparison"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/evaluation-comparison.html
   summary: "Compare models and prompting strategies using controlled measurements."
-- order: 13
+- order: 14
   title: "Reliability and security"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/reliability-security.html
   summary: "Test robustness, untrusted inputs, safety boundaries, and failure modes."
-- order: 14
+- order: 15
   title: "Tools and agents"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/tools-agents.html
   summary: "Build validated tools and compare fixed workflows with agents."
-- order: 15
+- order: 16
   title: "Data and product systems"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/systems-data.html
   summary: "Choose an implementation strategy and engineer prompts, memory, and rollback."
-- order: 16
+- order: 17
   title: "Reproducibility challenge"
   chapter: "3. Engineering labs"
   url: /pages/ai-exercises/reproducibility.html
   summary: "Reproduce an experiment on another machine and explain variation."
 
 # Source course library (generated from the two requested source trees)
-- order: 17
+- order: 18
   title: "Getting started with the Claude SDK"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-01-getting-started.html
@@ -99,7 +107,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/01_getting_started.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "anthropic-courses/anthropic_api_fundamentals/01_getting_started.ipynb"
-- order: 18
+- order: 19
   title: "Working with messages"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-02-messages-format.html
@@ -108,7 +116,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/02_messages_format.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "anthropic-courses/anthropic_api_fundamentals/02_messages_format.ipynb"
-- order: 19
+- order: 20
   title: "Models"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-03-models.html
@@ -117,7 +125,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/03_models.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "anthropic-courses/anthropic_api_fundamentals/03_models.ipynb"
-- order: 20
+- order: 21
   title: "Model parameters"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-04-parameters.html
@@ -126,7 +134,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/04_parameters.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "anthropic-courses/anthropic_api_fundamentals/04_parameters.ipynb"
-- order: 21
+- order: 22
   title: "Streaming"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-05-streaming.html
@@ -135,7 +143,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/05_Streaming.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages-streaming"
   source_path: "anthropic-courses/anthropic_api_fundamentals/05_Streaming.ipynb"
-- order: 22
+- order: 23
   title: "Prompting with images"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-06-vision.html
@@ -144,7 +152,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/anthropic_api_fundamentals/06_vision.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/vision"
   source_path: "anthropic-courses/anthropic_api_fundamentals/06_vision.ipynb"
-- order: 23
+- order: 24
   title: "Tutorial How-To"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-00-tutorial-how-to.html
@@ -153,7 +161,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/00_Tutorial_How-To.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/00_Tutorial_How-To.ipynb"
-- order: 24
+- order: 25
   title: "Chapter 1: Basic Prompt Structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-01-basic-prompt-structure.html
@@ -162,7 +170,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/01_Basic_Prompt_Structure.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/01_Basic_Prompt_Structure.ipynb"
-- order: 25
+- order: 26
   title: "Chapter 2: Being Clear and Direct"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-02-being-clear-and-direct.html
@@ -171,7 +179,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/02_Being_Clear_and_Direct.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/02_Being_Clear_and_Direct.ipynb"
-- order: 26
+- order: 27
   title: "Chapter 3: Assigning Roles (Role Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-03-assigning-roles-role-prompting.html
@@ -180,7 +188,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/03_Assigning_Roles_Role_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/03_Assigning_Roles_Role_Prompting.ipynb"
-- order: 27
+- order: 28
   title: "Chapter 4: Separating Data and Instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-04-separating-data-and-instructions.html
@@ -189,7 +197,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/04_Separating_Data_and_Instructions.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/04_Separating_Data_and_Instructions.ipynb"
-- order: 28
+- order: 29
   title: "Chapter 5: Formatting Output and Speaking for Claude"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-05-formatting-output-and-speaking-for-claude.html
@@ -198,7 +206,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
-- order: 29
+- order: 30
   title: "Chapter 6: Precognition (Thinking Step by Step)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-06-precognition-thinking-step-by-step.html
@@ -207,7 +215,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/06_Precognition_Thinking_Step_by_Step.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/06_Precognition_Thinking_Step_by_Step.ipynb"
-- order: 30
+- order: 31
   title: "Chapter 7: Using Examples (Few-Shot Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-07-using-examples-few-shot-prompting.html
@@ -216,7 +224,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/07_Using_Examples _Few-Shot_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/07_Using_Examples _Few-Shot_Prompting.ipynb"
-- order: 31
+- order: 32
   title: "Chapter 8: Avoiding Hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-08-avoiding-hallucinations.html
@@ -225,7 +233,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/08_Avoiding_Hallucinations.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/08_Avoiding_Hallucinations.ipynb"
-- order: 32
+- order: 33
   title: "Chapter 9: Complex Prompts from Scratch"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-09-complex-prompts-from-scratch.html
@@ -234,7 +242,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/09_Complex_Prompts_from_Scratch.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/09_Complex_Prompts_from_Scratch.ipynb"
-- order: 33
+- order: 34
   title: "Appendix 10.1: Chaining Prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-1-appendix-chaining-prompts.html
@@ -243,7 +251,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_1_Appendix_Chaining_Prompts.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_1_Appendix_Chaining_Prompts.ipynb"
-- order: 34
+- order: 35
   title: "Appendix 10.2: Tool Use"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-2-appendix-tool-use.html
@@ -252,7 +260,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_2_Appendix_Tool_Use.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_2_Appendix_Tool_Use.ipynb"
-- order: 35
+- order: 36
   title: "Evaluating AI Models: Code, Human, and Model-Based Grading"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-3-appendix-empirical-performance-evaluations.html
@@ -261,7 +269,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_3_Appendix_Empirical_Performance_Evaluations.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_3_Appendix_Empirical_Performance_Evaluations.ipynb"
-- order: 36
+- order: 37
   title: "Appendix 10.3: Search & Retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-4-appendix-search-and-retrieval.html
@@ -270,7 +278,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_4_Appendix_Search_and_Retrieval.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_4_Appendix_Search_and_Retrieval.ipynb"
-- order: 37
+- order: 38
   title: "Tutorial How-To"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-00-tutorial-how-to.html
@@ -279,7 +287,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/00_Tutorial_How-To.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/00_Tutorial_How-To.ipynb"
-- order: 38
+- order: 39
   title: "Chapter 1: Basic Prompt Structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-01-basic-prompt-structure.html
@@ -288,7 +296,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/01_Basic_Prompt_Structure.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/01_Basic_Prompt_Structure.ipynb"
-- order: 39
+- order: 40
   title: "Chapter 2: Being Clear and Direct"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-02-being-clear-and-direct.html
@@ -297,7 +305,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/02_Being_Clear_and_Direct.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/02_Being_Clear_and_Direct.ipynb"
-- order: 40
+- order: 41
   title: "Chapter 3: Assigning Roles (Role Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-03-assigning-roles-role-prompting.html
@@ -306,7 +314,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/03_Assigning_Roles_Role_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/03_Assigning_Roles_Role_Prompting.ipynb"
-- order: 41
+- order: 42
   title: "Chapter 4: Separating Data and Instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-04-separating-data-and-instructions.html
@@ -315,7 +323,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/04_Separating_Data_and_Instructions.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/04_Separating_Data_and_Instructions.ipynb"
-- order: 42
+- order: 43
   title: "Chapter 5: Formatting Output and Speaking for Claude"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-05-formatting-output-and-speaking-for-claude.html
@@ -324,7 +332,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
-- order: 43
+- order: 44
   title: "Chapter 6: Precognition (Thinking Step by Step)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-06-precognition-thinking-step-by-step.html
@@ -333,7 +341,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/06_Precognition_Thinking_Step_by_Step.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/06_Precognition_Thinking_Step_by_Step.ipynb"
-- order: 44
+- order: 45
   title: "Chapter 7: Using Examples (Few-Shot Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-07-using-examples-few-shot-prompting.html
@@ -342,7 +350,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/07_Using_Examples_Few-Shot_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/07_Using_Examples_Few-Shot_Prompting.ipynb"
-- order: 45
+- order: 46
   title: "Chapter 8: Avoiding Hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-08-avoiding-hallucinations.html
@@ -351,7 +359,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/08_Avoiding_Hallucinations.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/08_Avoiding_Hallucinations.ipynb"
-- order: 46
+- order: 47
   title: "Chapter 9: Complex Prompts from Scratch"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-09-complex-prompts-from-scratch.html
@@ -360,7 +368,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/09_Complex_Prompts_from_Scratch.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/09_Complex_Prompts_from_Scratch.ipynb"
-- order: 47
+- order: 48
   title: "Appendix 10.1: Chaining Prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-1-appendix-chaining-prompts.html
@@ -369,7 +377,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_1_Appendix_Chaining_Prompts.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_1_Appendix_Chaining_Prompts.ipynb"
-- order: 48
+- order: 49
   title: "Appendix 10.2: Tool Use"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-2-appendix-tool-use.html
@@ -378,7 +386,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_2_Appendix_Tool_Use.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_2_Appendix_Tool_Use.ipynb"
-- order: 49
+- order: 50
   title: "Evaluating AI Models: Code, Human, and Model-Based Grading"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-3-appendix-empirical-performance-eval.html
@@ -387,7 +395,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_3_Appendix_Empirical_Performance_Eval.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_3_Appendix_Empirical_Performance_Eval.ipynb"
-- order: 50
+- order: 51
   title: "Appendix 10.4: Search & Retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-4-appendix-search-and-retrieval.html
@@ -396,7 +404,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_4_Appendix_Search_and_Retrieval.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_4_Appendix_Search_and_Retrieval.ipynb"
-- order: 51
+- order: 52
   title: "Tutorial How-To"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-00-tutorial-how-to.html
@@ -405,7 +413,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/00_Tutorial_How-To.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/00_Tutorial_How-To.ipynb"
-- order: 52
+- order: 53
   title: "Chapter 1: Basic Prompt Structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-01-basic-prompt-structure.html
@@ -414,7 +422,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/01_Basic_Prompt_Structure.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/01_Basic_Prompt_Structure.ipynb"
-- order: 53
+- order: 54
   title: "Chapter 2: Being Clear and Direct"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-02-being-clear-and-direct.html
@@ -423,7 +431,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/02_Being_Clear_and_Direct.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/02_Being_Clear_and_Direct.ipynb"
-- order: 54
+- order: 55
   title: "Chapter 3: Assigning Roles (Role Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-03-assigning-roles-role-prompting.html
@@ -432,7 +440,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/03_Assigning_Roles_Role_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/03_Assigning_Roles_Role_Prompting.ipynb"
-- order: 55
+- order: 56
   title: "Chapter 4: Separating Data and Instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-04-separating-data-and-instructions.html
@@ -441,7 +449,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/04_Separating_Data_and_Instructions.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/04_Separating_Data_and_Instructions.ipynb"
-- order: 56
+- order: 57
   title: "Chapter 5: Formatting Output and Speaking for Claude"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-05-formatting-output-and-speaking-for-claude.html
@@ -450,7 +458,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
-- order: 57
+- order: 58
   title: "Chapter 6: Precognition (Thinking Step by Step)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-06-precognition-thinking-step-by-step.html
@@ -459,7 +467,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/06_Precognition_Thinking_Step_by_Step.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/06_Precognition_Thinking_Step_by_Step.ipynb"
-- order: 58
+- order: 59
   title: "Chapter 7: Using Examples (Few-Shot Prompting)"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-07-using-examples-few-shot-prompting.html
@@ -468,7 +476,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/07_Using_Examples_Few-Shot_Prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/07_Using_Examples_Few-Shot_Prompting.ipynb"
-- order: 59
+- order: 60
   title: "Chapter 8: Avoiding Hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-08-avoiding-hallucinations.html
@@ -477,7 +485,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/08_Avoiding_Hallucinations.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/08_Avoiding_Hallucinations.ipynb"
-- order: 60
+- order: 61
   title: "Chapter 9: Complex Prompts from Scratch"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-09-complex-prompts-from-scratch.html
@@ -486,7 +494,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/09_Complex_Prompts_from_Scratch.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/09_Complex_Prompts_from_Scratch.ipynb"
-- order: 61
+- order: 62
   title: "Appendix 10.1: Chaining Prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-10-1-appendix-chaining-prompts.html
@@ -495,7 +503,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.1_Appendix_Chaining Prompts.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.1_Appendix_Chaining Prompts.ipynb"
-- order: 62
+- order: 63
   title: "Appendix 10.2: Tool Use"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-10-2-appendix-tool-use.html
@@ -504,7 +512,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.2_Appendix_Tool Use.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.2_Appendix_Tool Use.ipynb"
-- order: 63
+- order: 64
   title: "Appendix 10.3: Search & Retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-10-3-appendix-search-retrieval.html
@@ -513,7 +521,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.3_Appendix_Search & Retrieval.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.3_Appendix_Search & Retrieval.ipynb"
-- order: 64
+- order: 65
   title: "Evaluations 101"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-01-intro-to-evals-01-intro-to-evals.html
@@ -522,7 +530,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/01_intro_to_evals/01_intro_to_evals.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/01_intro_to_evals/01_intro_to_evals.ipynb"
-- order: 65
+- order: 66
   title: "Anthropic workbench evaluations"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-02-workbench-evals-02-workbench-evals.html
@@ -531,7 +539,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/02_workbench_evals/02_workbench_evals.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/02_workbench_evals/02_workbench_evals.ipynb"
-- order: 66
+- order: 67
   title: "A simple code-graded evaluation"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-03-code-graded-evals-03-code-graded.html
@@ -540,7 +548,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/03_code_graded_evals/03_code_graded.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/03_code_graded_evals/03_code_graded.ipynb"
-- order: 67
+- order: 68
   title: "Code-graded eval: classification task"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-04-code-graded-classification-evals-04-code-graded-classification-evals.html
@@ -549,7 +557,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/04_code_graded_classification_evals/04_code_graded_classification_evals.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/04_code_graded_classification_evals/04_code_graded_classification_evals.ipynb"
-- order: 68
+- order: 69
   title: "Introducing promptfoo"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-05-prompt-foo-code-graded-animals-lesson.html
@@ -558,7 +566,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/05_prompt_foo_code_graded_animals/lesson.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/05_prompt_foo_code_graded_animals/lesson.ipynb"
-- order: 69
+- order: 70
   title: "Promptfoo: classification evaluations"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-06-prompt-foo-code-graded-classification-lesson.html
@@ -567,7 +575,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/06_prompt_foo_code_graded_classification/lesson.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/06_prompt_foo_code_graded_classification/lesson.ipynb"
-- order: 70
+- order: 71
   title: "Promptfoo: custom code graders"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-07-prompt-foo-custom-graders-lesson.html
@@ -576,7 +584,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/07_prompt_foo_custom_graders/lesson.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/07_prompt_foo_custom_graders/lesson.ipynb"
-- order: 71
+- order: 72
   title: "Model-graded evaluations with promptfoo"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-08-prompt-foo-model-graded-lesson.html
@@ -585,7 +593,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/08_prompt_foo_model_graded/lesson.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/08_prompt_foo_model_graded/lesson.ipynb"
-- order: 72
+- order: 73
   title: "Custom model-graded evals"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-09-custom-model-graded-prompt-foo-lesson.html
@@ -594,7 +602,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/prompt_evaluations/09_custom_model_graded_prompt_foo/lesson.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/09_custom_model_graded_prompt_foo/lesson.ipynb"
-- order: 73
+- order: 74
   title: "Lesson 1: Essential prompting techniques: a recap"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-01-prompting-recap.html
@@ -603,7 +611,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/real_world_prompting/01_prompting_recap.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/01_prompting_recap.ipynb"
-- order: 74
+- order: 75
   title: "Lesson 2: A real-world prompt"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-02-medical-prompt.html
@@ -612,7 +620,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/real_world_prompting/02_medical_prompt.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/02_medical_prompt.ipynb"
-- order: 75
+- order: 76
   title: "Lesson 3: Prompt engineering"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-03-prompt-engineering.html
@@ -621,7 +629,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/real_world_prompting/03_prompt_engineering.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/03_prompt_engineering.ipynb"
-- order: 76
+- order: 77
   title: "Lesson 4: Call transcript summarizer"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-04-call-summarizer.html
@@ -630,7 +638,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/real_world_prompting/04_call_summarizer.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/04_call_summarizer.ipynb"
-- order: 77
+- order: 78
   title: "Lesson 5: Customer support prompt"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-05-customer-support-ai.html
@@ -639,7 +647,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/real_world_prompting/05_customer_support_ai.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/05_customer_support_ai.ipynb"
-- order: 78
+- order: 79
   title: "Tool use basics"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-01-tool-use-overview.html
@@ -648,7 +656,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/01_tool_use_overview.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/01_tool_use_overview.ipynb"
-- order: 79
+- order: 80
   title: "Your first simple tool"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-02-your-first-simple-tool.html
@@ -657,7 +665,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/02_your_first_simple_tool.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/02_your_first_simple_tool.ipynb"
-- order: 80
+- order: 81
   title: "Forcing JSON with tool use"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-03-structured-outputs.html
@@ -666,7 +674,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/03_structured_outputs.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/03_structured_outputs.ipynb"
-- order: 81
+- order: 82
   title: "The complete tool use workflow"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-04-complete-workflow.html
@@ -675,7 +683,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/04_complete_workflow.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/04_complete_workflow.ipynb"
-- order: 82
+- order: 83
   title: "Tool choice"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-05-tool-choice.html
@@ -684,7 +692,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/05_tool_choice.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/05_tool_choice.ipynb"
-- order: 83
+- order: 84
   title: "Tool use with multiple tools"
   chapter: "Anthropic courses / Tool use"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-tool-use-06-chatbot-with-multiple-tools.html
@@ -693,7 +701,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/anthropic-courses/tool_use/06_chatbot_with_multiple_tools.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/tool_use/06_chatbot_with_multiple_tools.ipynb"
-- order: 84
+- order: 85
   title: "001 Requests"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-001-requests.html
@@ -702,7 +710,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/001_requests.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/001_requests.ipynb"
-- order: 85
+- order: 86
   title: "001 Requests Exercise"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-001-requests-exercise.html
@@ -711,7 +719,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/001_requests_exercise.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/001_requests_exercise.ipynb"
-- order: 86
+- order: 87
   title: "002 System Prompt"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-002-system-prompt.html
@@ -720,7 +728,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/002_system_prompt.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/002_system_prompt.ipynb"
-- order: 87
+- order: 88
   title: "002 System Prompt Exercise"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-002-system-prompt-exercise.html
@@ -729,7 +737,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/002_system_prompt_exercise.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/002_system_prompt_exercise.ipynb"
-- order: 88
+- order: 89
   title: "003 Temperature"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-003-temperature.html
@@ -738,7 +746,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/003_temperature.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/003_temperature.ipynb"
-- order: 89
+- order: 90
   title: "Understanding Stream Events"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-004-streaming.html
@@ -747,7 +755,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/004_streaming.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages-streaming"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/004_streaming.ipynb"
-- order: 90
+- order: 91
   title: "Structured Data Exercise"
   chapter: "Claude API course / Accessing Claude with the API"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-001-accessing-claude-with-the-api-005-structured-data.html
@@ -756,7 +764,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/001-Accessing-Claude_with-the-API/005_structured_data.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/001-Accessing-Claude_with-the-API/005_structured_data.ipynb"
-- order: 91
+- order: 92
   title: "Generating test datasets"
   chapter: "Claude API course / Prompt evaluation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-002-prompt-evaluation-001-generating-dataset.html
@@ -765,7 +773,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/002-Prompt-evaluation/001_generating_dataset.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/002-Prompt-evaluation/001_generating_dataset.ipynb"
-- order: 92
+- order: 93
   title: "Running the eval"
   chapter: "Claude API course / Prompt evaluation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-002-prompt-evaluation-002-running-eval.html
@@ -774,7 +782,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/002-Prompt-evaluation/002_running_eval.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/002-Prompt-evaluation/002_running_eval.ipynb"
-- order: 93
+- order: 94
   title: "Model based grading"
   chapter: "Claude API course / Prompt evaluation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-002-prompt-evaluation-003-model-based-grading.html
@@ -783,7 +791,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/002-Prompt-evaluation/003_model_based_grading.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/002-Prompt-evaluation/003_model_based_grading.ipynb"
-- order: 94
+- order: 95
   title: "Code based grading"
   chapter: "Claude API course / Prompt evaluation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-002-prompt-evaluation-004-code-based-grading.html
@@ -792,7 +800,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/002-Prompt-evaluation/004_code_based_grading.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/002-Prompt-evaluation/004_code_based_grading.ipynb"
-- order: 95
+- order: 96
   title: "Exercise on prompt evals"
   chapter: "Claude API course / Prompt evaluation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-002-prompt-evaluation-005-exercise.html
@@ -801,7 +809,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/002-Prompt-evaluation/005_exercise.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/002-Prompt-evaluation/005_exercise.ipynb"
-- order: 96
+- order: 97
   title: "Prompt Engineering"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-001-prompting.html
@@ -810,7 +818,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/001_prompting.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/001_prompting.ipynb"
-- order: 97
+- order: 98
   title: "Being clear & direct"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-002-being-clear-direct.html
@@ -819,7 +827,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/002_being_clear_direct.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/002_being_clear_direct.ipynb"
-- order: 98
+- order: 99
   title: "Being specific"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-003-being-specific.html
@@ -828,7 +836,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/003_being_specific.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/003_being_specific.ipynb"
-- order: 99
+- order: 100
   title: "Structure with XML tags"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-004-xml.html
@@ -837,7 +845,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/004_xml.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/004_xml.ipynb"
-- order: 100
+- order: 101
   title: "Providing examples"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-005-providing-examples.html
@@ -846,7 +854,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/005_providing_examples.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/005_providing_examples.ipynb"
-- order: 101
+- order: 102
   title: "Exercise"
   chapter: "Claude API course / Prompt engineering"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-003-prompt-engineering-006-prompting-exercise.html
@@ -855,7 +863,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/003-Prompt-engineering/006_prompting_exercise.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "building-with-the-claude-api/003-Prompt-engineering/006_prompting_exercise.ipynb"
-- order: 102
+- order: 103
   title: "Tool functions"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-001-tools-function.html
@@ -864,7 +872,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/001_tools_function.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/001_tools_function.ipynb"
-- order: 103
+- order: 104
   title: "Tool Schemas"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-002-tools-schemas.html
@@ -873,7 +881,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/002_tools_schemas.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/002_tools_schemas.ipynb"
-- order: 104
+- order: 105
   title: "Handling message blocks"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-003-tools-handling-message-blocks.html
@@ -882,7 +890,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/003_tools_handling_message_blocks.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/003_tools_handling_message_blocks.ipynb"
-- order: 105
+- order: 106
   title: "Sending tool results"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-004-tools-sending-tool-results.html
@@ -891,7 +899,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/004_tools_sending_tool_results.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/004_tools_sending_tool_results.ipynb"
-- order: 106
+- order: 107
   title: "Multi-turn conversations with tools"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-005-tools-multi-turn-conversations.html
@@ -900,7 +908,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/005_tools_multi-turn-conversations.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/005_tools_multi-turn-conversations.ipynb"
-- order: 107
+- order: 108
   title: "Implementing multiple turns"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-006-tools-implementing-multiple-turns.html
@@ -909,7 +917,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/006_tools_implementing_multiple_turns.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/006_tools_implementing_multiple_turns.ipynb"
-- order: 108
+- order: 109
   title: "Using multiple tools"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-007-tools-using-multiple-tools.html
@@ -918,7 +926,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/007_tools_using_multiple_tools.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/007_tools_using_multiple_tools.ipynb"
-- order: 109
+- order: 110
   title: "The batch tool"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-008-tools-batch-tools.html
@@ -927,7 +935,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/008_tools_batch_tools.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/008_tools_batch_tools.ipynb"
-- order: 110
+- order: 111
   title: "Tools for structured data"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-009-tools-structured-data.html
@@ -936,7 +944,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/009_tools_structured_data.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/009_tools_structured_data.ipynb"
-- order: 111
+- order: 112
   title: "Fine grained tool calling"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-010-tools-fine-grained-tool-calling.html
@@ -945,7 +953,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/010_tools_fine_grained_tool_calling.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/010_tools_fine_grained_tool_calling.ipynb"
-- order: 112
+- order: 113
   title: "The text edit tool"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-011-tools-text-edit.html
@@ -954,7 +962,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/011_tools_text_edit.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/011_tools_text_edit.ipynb"
-- order: 113
+- order: 114
   title: "The web search tool"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-012-tools-web-search.html
@@ -963,7 +971,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/004-Tool-use-with-Claude/012_tools_web_search.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/012_tools_web_search.ipynb"
-- order: 114
+- order: 115
   title: "Introducing Retrieval Augmented Generation"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-001-introducing-rag.html
@@ -972,7 +980,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/001_introducing-RAG.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/001_introducing-RAG.ipynb"
-- order: 115
+- order: 116
   title: "Text embeddings"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-002-embeddings.html
@@ -981,7 +989,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/002_embeddings.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/002_embeddings.ipynb"
-- order: 116
+- order: 117
   title: "Implementing the RAG flow"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-003-vectordb.html
@@ -990,7 +998,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/003_vectordb.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/003_vectordb.ipynb"
-- order: 117
+- order: 118
   title: "BM25 lexical search"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-004-bm25.html
@@ -999,7 +1007,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/004_bm25.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/004_bm25.ipynb"
-- order: 118
+- order: 119
   title: "A Multi-Index RAG pipeline"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-005-hybrid.html
@@ -1008,7 +1016,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/005_hybrid.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/005_hybrid.ipynb"
-- order: 119
+- order: 120
   title: "Reranking results"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-006-reranking.html
@@ -1017,7 +1025,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/006_reranking.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/006_reranking.ipynb"
-- order: 120
+- order: 121
   title: "Contextual retrieval"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-007-contextual.html
@@ -1026,7 +1034,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/005-Retrieval-Augmented-Generation/007_contextual.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/embeddings"
   source_path: "building-with-the-claude-api/005-Retrieval-Augmented-Generation/007_contextual.ipynb"
-- order: 121
+- order: 122
   title: "Extended thinking"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-001-thinking.html
@@ -1035,7 +1043,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/001_thinking.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/001_thinking.ipynb"
-- order: 122
+- order: 123
   title: "Image support"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-002-images.html
@@ -1044,7 +1052,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/002_images.ipynb"
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/vision"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/002_images.ipynb"
-- order: 123
+- order: 124
   title: "PDF support"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-003-pdf.html
@@ -1053,7 +1061,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/003_pdf.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/003_pdf.ipynb"
-- order: 124
+- order: 125
   title: "Citations"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-004-citations.html
@@ -1062,7 +1070,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/004_citations.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/004_citations.ipynb"
-- order: 125
+- order: 126
   title: "Prompt caching"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-005-caching.html
@@ -1071,7 +1079,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/005_caching.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/005_caching.ipynb"
-- order: 126
+- order: 127
   title: "Code execution and the Files API"
   chapter: "Claude API course / Claude features"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-006-feature-of-claude-006-code-execution.html
@@ -1080,7 +1088,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/006-Feature-of-Claude/006_code_execution.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/006_code_execution.ipynb"
-- order: 127
+- order: 128
   title: "Model Context Protocol (MCP) Notes"
   chapter: "Claude API course / Model Context Protocol"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-007-model-context-protocol-notes.html
@@ -1088,7 +1096,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/007-Model-Context-Protocol/NOTES.md"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/mcp"
   source_path: "building-with-the-claude-api/007-Model-Context-Protocol/NOTES.md"
-- order: 128
+- order: 129
   title: "Anthropic Apps"
   chapter: "Claude API course / Anthropic Apps"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-008-anthropic-apps-notes.html
@@ -1096,7 +1104,7 @@
   github: "https://github.com/sangit6031hub/claude-ai-exercise/blob/main/Building-with-the-Claude-API-main/008-Anthropic-Apps/NOTES.md"
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview"
   source_path: "building-with-the-claude-api/008-Anthropic-Apps/NOTES.md"
-- order: 129
+- order: 130
   title: "Agents and Workflows"
   chapter: "Claude API course / Agents and workflows"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-009-agents-and-workflows-notes.html

@@ -1,6 +1,6 @@
 ---
 title: "Chapter 9: Complex Prompts from Scratch"
-ai_exercise_order: 32
+ai_exercise_order: 33
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 9: Complex Prompts from Scratch guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

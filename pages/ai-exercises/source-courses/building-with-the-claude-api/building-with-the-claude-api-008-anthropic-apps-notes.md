@@ -1,6 +1,6 @@
 ---
 title: "Anthropic Apps"
-ai_exercise_order: 128
+ai_exercise_order: 129
 keywords: ai exercises, anthropic, claude, anthropic apps
 summary: "Complete the Anthropic Apps guide and its accompanying project."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Contextual retrieval"
-ai_exercise_order: 120
+ai_exercise_order: 121
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Contextual retrieval guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---

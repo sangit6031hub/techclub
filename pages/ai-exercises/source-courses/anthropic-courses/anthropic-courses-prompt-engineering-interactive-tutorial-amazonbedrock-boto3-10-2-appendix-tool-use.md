@@ -1,6 +1,6 @@
 ---
 title: "Appendix 10.2: Tool Use"
-ai_exercise_order: 48
+ai_exercise_order: 49
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Appendix 10.2: Tool Use guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

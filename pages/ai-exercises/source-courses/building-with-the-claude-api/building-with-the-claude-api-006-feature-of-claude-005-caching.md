@@ -1,6 +1,6 @@
 ---
 title: "Prompt caching"
-ai_exercise_order: 125
+ai_exercise_order: 126
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Prompt caching guided notebook from the Claude API course / Claude features track."
 ---

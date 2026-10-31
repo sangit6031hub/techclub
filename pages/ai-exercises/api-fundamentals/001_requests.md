@@ -1,6 +1,6 @@
 ---
 title: "API fundamentals: 001 Requests"
-ai_exercise_order: 4
+ai_exercise_order: 5
 keywords: ai exercises, api fundamentals, generative ai
 summary: Learn how message history turns separate API calls into a multi-turn conversation.
 ---

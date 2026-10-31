@@ -1,6 +1,6 @@
 ---
 title: "Lesson 2: A real-world prompt"
-ai_exercise_order: 74
+ai_exercise_order: 75
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Lesson 2: A real-world prompt guided notebook from the Anthropic courses / Real-world prompting track."
 ---

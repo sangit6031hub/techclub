@@ -1,6 +1,6 @@
 ---
 title: "Code execution and the Files API"
-ai_exercise_order: 126
+ai_exercise_order: 127
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Code execution and the Files API guided notebook from the Claude API course / Claude features track."
 ---

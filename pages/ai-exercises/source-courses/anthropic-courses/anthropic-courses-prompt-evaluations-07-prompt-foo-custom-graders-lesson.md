@@ -1,6 +1,6 @@
 ---
 title: "Promptfoo: custom code graders"
-ai_exercise_order: 70
+ai_exercise_order: 71
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Promptfoo: custom code graders guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

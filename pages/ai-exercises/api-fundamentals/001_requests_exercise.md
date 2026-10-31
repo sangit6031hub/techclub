@@ -1,6 +1,6 @@
 ---
 title: "API fundamentals: 001 Requests Exercise"
-ai_exercise_order: 5
+ai_exercise_order: 6
 keywords: ai exercises, api fundamentals, generative ai
 summary: Extend a single API request into a safe, multi-turn chatbot exercise.
 ---

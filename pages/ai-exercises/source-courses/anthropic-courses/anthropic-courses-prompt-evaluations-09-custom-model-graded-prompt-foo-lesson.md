@@ -1,6 +1,6 @@
 ---
 title: "Custom model-graded evals"
-ai_exercise_order: 72
+ai_exercise_order: 73
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Custom model-graded evals guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

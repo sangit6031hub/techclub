@@ -1,6 +1,6 @@
 ---
 title: "Structured Data Exercise"
-ai_exercise_order: 90
+ai_exercise_order: 91
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Structured Data Exercise guided notebook from the Claude API course / Accessing Claude with the API track."
 ---

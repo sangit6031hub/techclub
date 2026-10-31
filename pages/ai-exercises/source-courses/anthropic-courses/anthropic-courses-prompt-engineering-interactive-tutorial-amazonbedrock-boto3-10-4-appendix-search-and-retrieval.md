@@ -1,6 +1,6 @@
 ---
 title: "Appendix 10.4: Search & Retrieval"
-ai_exercise_order: 50
+ai_exercise_order: 51
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Appendix 10.4: Search & Retrieval guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

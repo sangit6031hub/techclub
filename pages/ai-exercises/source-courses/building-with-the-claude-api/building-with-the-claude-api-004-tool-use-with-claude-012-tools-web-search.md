@@ -1,6 +1,6 @@
 ---
 title: "The web search tool"
-ai_exercise_order: 113
+ai_exercise_order: 114
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the The web search tool guided notebook from the Claude API course / Tool use with Claude track."
 ---

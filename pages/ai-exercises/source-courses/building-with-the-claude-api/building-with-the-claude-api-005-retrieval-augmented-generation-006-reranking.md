@@ -1,6 +1,6 @@
 ---
 title: "Reranking results"
-ai_exercise_order: 119
+ai_exercise_order: 120
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Reranking results guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---

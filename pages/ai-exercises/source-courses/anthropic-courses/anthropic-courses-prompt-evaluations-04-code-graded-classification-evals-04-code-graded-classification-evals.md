@@ -1,6 +1,6 @@
 ---
 title: "Code-graded eval: classification task"
-ai_exercise_order: 67
+ai_exercise_order: 68
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Code-graded eval: classification task guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

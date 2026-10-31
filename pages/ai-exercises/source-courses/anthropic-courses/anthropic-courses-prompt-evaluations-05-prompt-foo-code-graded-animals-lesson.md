@@ -1,6 +1,6 @@
 ---
 title: "Introducing promptfoo"
-ai_exercise_order: 68
+ai_exercise_order: 69
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Introducing promptfoo guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "API fundamentals: 003 Temperature"
-ai_exercise_order: 8
+ai_exercise_order: 9
 keywords: ai exercises, api fundamentals, generative ai
 summary: Measure how sampling temperature changes variation in model responses.
 ---

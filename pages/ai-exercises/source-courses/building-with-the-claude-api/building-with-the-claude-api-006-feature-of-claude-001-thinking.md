@@ -1,6 +1,6 @@
 ---
 title: "Extended thinking"
-ai_exercise_order: 121
+ai_exercise_order: 122
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Extended thinking guided notebook from the Claude API course / Claude features track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Appendix 10.1: Chaining Prompts"
-ai_exercise_order: 61
+ai_exercise_order: 62
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Appendix 10.1: Chaining Prompts guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

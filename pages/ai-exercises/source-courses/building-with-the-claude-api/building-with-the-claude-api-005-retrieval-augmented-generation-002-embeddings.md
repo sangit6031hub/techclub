@@ -1,6 +1,6 @@
 ---
 title: "Text embeddings"
-ai_exercise_order: 115
+ai_exercise_order: 116
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Text embeddings guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---

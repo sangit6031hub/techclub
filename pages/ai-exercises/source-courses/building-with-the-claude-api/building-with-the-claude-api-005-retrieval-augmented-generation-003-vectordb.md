@@ -1,6 +1,6 @@
 ---
 title: "Implementing the RAG flow"
-ai_exercise_order: 116
+ai_exercise_order: 117
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Implementing the RAG flow guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---

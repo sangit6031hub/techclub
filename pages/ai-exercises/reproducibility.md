@@ -1,6 +1,6 @@
 ---
 title: "AI reproducibility challenge"
-ai_exercise_order: 16
+ai_exercise_order: 17
 keywords: reproducibility, notebooks, environments, experiment tracking
 summary: Reproduce an AI experiment on another machine and document every dependency and source of variation.
 ---

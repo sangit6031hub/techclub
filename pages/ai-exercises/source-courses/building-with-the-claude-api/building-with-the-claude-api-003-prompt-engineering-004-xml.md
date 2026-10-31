@@ -1,6 +1,6 @@
 ---
 title: "Structure with XML tags"
-ai_exercise_order: 99
+ai_exercise_order: 100
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Structure with XML tags guided notebook from the Claude API course / Prompt engineering track."
 ---

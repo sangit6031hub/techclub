@@ -1,6 +1,6 @@
 ---
 title: "Chapter 4: Separating Data and Instructions"
-ai_exercise_order: 41
+ai_exercise_order: 42
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 4: Separating Data and Instructions guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

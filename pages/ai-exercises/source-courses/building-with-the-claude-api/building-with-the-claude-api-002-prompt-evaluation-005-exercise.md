@@ -1,6 +1,6 @@
 ---
 title: "Exercise on prompt evals"
-ai_exercise_order: 95
+ai_exercise_order: 96
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Exercise on prompt evals guided notebook from the Claude API course / Prompt evaluation track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Tool functions"
-ai_exercise_order: 102
+ai_exercise_order: 103
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tool functions guided notebook from the Claude API course / Tool use with Claude track."
 ---

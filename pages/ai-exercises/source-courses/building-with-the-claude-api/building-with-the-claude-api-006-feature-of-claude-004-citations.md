@@ -1,6 +1,6 @@
 ---
 title: "Citations"
-ai_exercise_order: 124
+ai_exercise_order: 125
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Citations guided notebook from the Claude API course / Claude features track."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Prompt Engineering"
-ai_exercise_order: 96
+ai_exercise_order: 97
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Prompt Engineering guided notebook from the Claude API course / Prompt engineering track."
 ---

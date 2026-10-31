@@ -1,6 +1,6 @@
 ---
 title: "Generating test datasets"
-ai_exercise_order: 91
+ai_exercise_order: 92
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Generating test datasets guided notebook from the Claude API course / Prompt evaluation track."
 ---

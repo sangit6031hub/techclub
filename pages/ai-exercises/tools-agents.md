@@ -1,6 +1,6 @@
 ---
 title: "Tools and agent workflow labs"
-ai_exercise_order: 14
+ai_exercise_order: 15
 keywords: tool use, agents, workflows, function calling, permissions
 summary: Build safe tools and compare deterministic workflows with agentic decision-making.
 ---

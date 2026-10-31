@@ -1,6 +1,6 @@
 ---
 title: "Being specific"
-ai_exercise_order: 98
+ai_exercise_order: 99
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Being specific guided notebook from the Claude API course / Prompt engineering track."
 ---

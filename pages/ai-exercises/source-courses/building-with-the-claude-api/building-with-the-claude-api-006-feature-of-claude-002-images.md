@@ -1,6 +1,6 @@
 ---
 title: "Image support"
-ai_exercise_order: 122
+ai_exercise_order: 123
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Image support guided notebook from the Claude API course / Claude features track."
 ---

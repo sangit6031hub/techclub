@@ -1,6 +1,6 @@
 ---
 title: "Fine grained tool calling"
-ai_exercise_order: 111
+ai_exercise_order: 112
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Fine grained tool calling guided notebook from the Claude API course / Tool use with Claude track."
 ---

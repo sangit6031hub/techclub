@@ -1,6 +1,6 @@
 ---
 title: "Model parameters"
-ai_exercise_order: 20
+ai_exercise_order: 21
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Model parameters guided notebook from the Anthropic courses / API fundamentals track."
 ---

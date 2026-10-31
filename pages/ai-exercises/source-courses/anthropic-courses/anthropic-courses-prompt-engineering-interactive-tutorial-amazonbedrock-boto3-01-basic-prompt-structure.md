@@ -1,6 +1,6 @@
 ---
 title: "Chapter 1: Basic Prompt Structure"
-ai_exercise_order: 38
+ai_exercise_order: 39
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 1: Basic Prompt Structure guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

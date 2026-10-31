@@ -1,6 +1,6 @@
 ---
 title: "003 Temperature"
-ai_exercise_order: 88
+ai_exercise_order: 89
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the 003 Temperature guided notebook from the Claude API course / Accessing Claude with the API track."
 ---

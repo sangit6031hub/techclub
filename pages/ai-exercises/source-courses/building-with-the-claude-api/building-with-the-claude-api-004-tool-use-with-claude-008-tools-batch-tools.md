@@ -1,6 +1,6 @@
 ---
 title: "The batch tool"
-ai_exercise_order: 109
+ai_exercise_order: 110
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the The batch tool guided notebook from the Claude API course / Tool use with Claude track."
 ---

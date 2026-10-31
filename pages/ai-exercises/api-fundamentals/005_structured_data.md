@@ -1,6 +1,6 @@
 ---
 title: "API fundamentals: 005 Structured Data"
-ai_exercise_order: 10
+ai_exercise_order: 11
 keywords: ai exercises, api fundamentals, generative ai
 summary: Constrain model responses with prefilling and stop sequences, then validate the result.
 ---

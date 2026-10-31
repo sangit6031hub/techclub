@@ -1,6 +1,6 @@
 ---
 title: "Being clear & direct"
-ai_exercise_order: 97
+ai_exercise_order: 98
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Being clear & direct guided notebook from the Claude API course / Prompt engineering track."
 ---

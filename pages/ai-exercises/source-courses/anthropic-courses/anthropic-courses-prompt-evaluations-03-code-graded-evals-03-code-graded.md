@@ -1,6 +1,6 @@
 ---
 title: "A simple code-graded evaluation"
-ai_exercise_order: 66
+ai_exercise_order: 67
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the A simple code-graded evaluation guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

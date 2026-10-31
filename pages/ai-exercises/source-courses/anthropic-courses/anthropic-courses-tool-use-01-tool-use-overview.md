@@ -1,6 +1,6 @@
 ---
 title: "Tool use basics"
-ai_exercise_order: 78
+ai_exercise_order: 79
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Tool use basics guided notebook from the Anthropic courses / Tool use track."
 ---

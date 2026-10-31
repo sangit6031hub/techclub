@@ -1,6 +1,6 @@
 ---
 title: "Your first simple tool"
-ai_exercise_order: 79
+ai_exercise_order: 80
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Your first simple tool guided notebook from the Anthropic courses / Tool use track."
 ---

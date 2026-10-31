@@ -1,6 +1,6 @@
 ---
 title: "BM25 lexical search"
-ai_exercise_order: 117
+ai_exercise_order: 118
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the BM25 lexical search guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---

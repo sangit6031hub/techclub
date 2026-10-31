@@ -1,6 +1,6 @@
 ---
 title: "RAG document chunking exercise"
-ai_exercise_order: 3
+ai_exercise_order: 4
 keywords: rag, retrieval, generative ai, exercise
 summary: Explore character, sentence, and section-based chunking without requiring an API key.
 ---

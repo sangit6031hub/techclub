@@ -1,6 +1,6 @@
 ---
 title: "The text edit tool"
-ai_exercise_order: 112
+ai_exercise_order: 113
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the The text edit tool guided notebook from the Claude API course / Tool use with Claude track."
 ---

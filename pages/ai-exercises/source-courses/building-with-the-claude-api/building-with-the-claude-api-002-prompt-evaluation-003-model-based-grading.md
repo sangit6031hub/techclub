@@ -1,6 +1,6 @@
 ---
 title: "Model based grading"
-ai_exercise_order: 93
+ai_exercise_order: 94
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Model based grading guided notebook from the Claude API course / Prompt evaluation track."
 ---

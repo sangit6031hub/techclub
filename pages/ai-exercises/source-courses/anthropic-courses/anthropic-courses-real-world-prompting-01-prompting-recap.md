@@ -1,6 +1,6 @@
 ---
 title: "Lesson 1: Essential prompting techniques: a recap"
-ai_exercise_order: 73
+ai_exercise_order: 74
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Lesson 1: Essential prompting techniques: a recap guided notebook from the Anthropic courses / Real-world prompting track."
 ---

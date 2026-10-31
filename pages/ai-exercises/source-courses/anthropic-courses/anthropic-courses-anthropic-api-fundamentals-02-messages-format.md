@@ -1,6 +1,6 @@
 ---
 title: "Working with messages"
-ai_exercise_order: 18
+ai_exercise_order: 19
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Working with messages guided notebook from the Anthropic courses / API fundamentals track."
 ---

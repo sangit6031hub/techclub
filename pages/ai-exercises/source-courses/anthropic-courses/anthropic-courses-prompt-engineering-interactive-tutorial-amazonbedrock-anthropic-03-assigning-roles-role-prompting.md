@@ -1,6 +1,6 @@
 ---
 title: "Chapter 3: Assigning Roles (Role Prompting)"
-ai_exercise_order: 26
+ai_exercise_order: 27
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 3: Assigning Roles (Role Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

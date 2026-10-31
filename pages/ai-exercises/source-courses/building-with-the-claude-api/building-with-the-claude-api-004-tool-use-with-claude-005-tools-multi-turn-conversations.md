@@ -1,6 +1,6 @@
 ---
 title: "Multi-turn conversations with tools"
-ai_exercise_order: 106
+ai_exercise_order: 107
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Multi-turn conversations with tools guided notebook from the Claude API course / Tool use with Claude track."
 ---

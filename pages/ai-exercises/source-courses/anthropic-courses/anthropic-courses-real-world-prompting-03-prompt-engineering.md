@@ -1,6 +1,6 @@
 ---
 title: "Lesson 3: Prompt engineering"
-ai_exercise_order: 75
+ai_exercise_order: 76
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Lesson 3: Prompt engineering guided notebook from the Anthropic courses / Real-world prompting track."
 ---

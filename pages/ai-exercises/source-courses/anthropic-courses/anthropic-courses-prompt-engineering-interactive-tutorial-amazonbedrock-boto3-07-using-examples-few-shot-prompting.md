@@ -1,6 +1,6 @@
 ---
 title: "Chapter 7: Using Examples (Few-Shot Prompting)"
-ai_exercise_order: 44
+ai_exercise_order: 45
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 7: Using Examples (Few-Shot Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---

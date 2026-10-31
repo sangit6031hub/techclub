@@ -1,6 +1,6 @@
 ---
 title: "Evaluations 101"
-ai_exercise_order: 64
+ai_exercise_order: 65
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Evaluations 101 guided notebook from the Anthropic courses / Prompt evaluations track."
 ---

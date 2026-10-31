@@ -1,6 +1,6 @@
 ---
 title: "API fundamentals: 002 System Prompt Exercise"
-ai_exercise_order: 7
+ai_exercise_order: 8
 keywords: ai exercises, api fundamentals, generative ai
 summary: Write and test a concise system prompt for a code-focused assistant.
 ---

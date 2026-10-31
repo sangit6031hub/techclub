@@ -1,6 +1,6 @@
 ---
 title: "Exercise"
-ai_exercise_order: 101
+ai_exercise_order: 102
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Exercise guided notebook from the Claude API course / Prompt engineering track."
 ---

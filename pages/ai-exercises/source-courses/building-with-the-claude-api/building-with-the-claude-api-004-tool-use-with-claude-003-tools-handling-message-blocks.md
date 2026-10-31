@@ -1,6 +1,6 @@
 ---
 title: "Handling message blocks"
-ai_exercise_order: 104
+ai_exercise_order: 105
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Handling message blocks guided notebook from the Claude API course / Tool use with Claude track."
 ---

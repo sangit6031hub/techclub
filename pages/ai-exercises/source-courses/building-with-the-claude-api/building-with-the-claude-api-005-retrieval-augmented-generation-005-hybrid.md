@@ -1,6 +1,6 @@
 ---
 title: "A Multi-Index RAG pipeline"
-ai_exercise_order: 118
+ai_exercise_order: 119
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the A Multi-Index RAG pipeline guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---
