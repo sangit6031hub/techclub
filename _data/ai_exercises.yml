@@ -14,7 +14,7 @@
   title: "Chatbot with Anthropic"
   chapter: "1. Foundations"
   url: /pages/ai-exercises/03-chatbot-anthropic.html
-  summary: "Build a simple multi-turn chatbot directly with the Anthropic Messages API."
+  summary: "Build a looping multi-turn chatbot directly with the Anthropic Messages API."
   notebook: /notebooks/ai-exercises/03-chatbot-anthropic.ipynb
   github: "https://github.com/sangit6031hub/techclub/blob/main/notebooks/ai-exercises/03-chatbot-anthropic.ipynb"
   anthropic: "https://docs.anthropic.com/en/api/messages"

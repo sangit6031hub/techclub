@@ -2,7 +2,7 @@
 title: "Chatbot with Anthropic"
 ai_exercise_order: 3
 keywords: chatbot, anthropic, claude, api, exercise
-summary: Build a simple multi-turn chatbot directly with the Anthropic Messages API.
+summary: Build a looping multi-turn chatbot directly with the Anthropic Messages API.
 ---
 
 [Download the runnable notebook]({{ "/notebooks/ai-exercises/03-chatbot-anthropic.ipynb" | relative_url }})
@@ -11,9 +11,9 @@ summary: Build a simple multi-turn chatbot directly with the Anthropic Messages 
 
 ## Goal, prerequisites, and setup
 
-Build a minimal multi-turn chatbot with Claude and keep authentication outside the source file. Know Python functions, lists, dictionaries, and environment variables. Create a virtual environment, install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY`, and set `ANTHROPIC_MODEL` to a model available to your account.
+Build a looping multi-turn chatbot with Claude and keep authentication outside the source file. Know Python functions, lists, dictionaries, loops, and environment variables. Create a virtual environment, install `anthropic` and `python-dotenv`, set `ANTHROPIC_API_KEY`, and set `ANTHROPIC_MODEL` to a model available to your account.
 
-Run one short conversation first. Then test a follow-up question, a missing-key error, and an empty input. Save the transcript with the key removed and note the model ID, date, and any usage limits.
+The chatbot repeatedly asks for a question, sends the complete conversation history to Claude, prints the answer, and waits for the next question. Enter `exit` to stop the loop. Test a follow-up question, a missing-key error, and an empty input. Save the transcript with the key removed and note the model ID, date, and any usage limits.
 
 ```python
 %pip install anthropic python-dotenv
@@ -36,25 +36,35 @@ if not model:
 client = Anthropic(api_key=api_key)
 ```
 
-## Converse with Claude
+## Converse with Claude in a loop
 
 ```python
-messages = [
-    {"role": "user", "content": "Write a poem about the beauty of nature."}
-]
+messages = []
 
-response = client.messages.create(
-    model=model,
-    max_tokens=300,
-    messages=messages,
-)
+while True:
+    question = input("You: ").strip()
 
-answer = response.content[0].text
-messages.append({"role": "assistant", "content": answer})
-print(answer)
+    if question.lower() == "exit":
+        print("Chat ended.")
+        break
+
+    if not question:
+        print("Please enter a question or type 'exit'.")
+        continue
+
+    messages.append({"role": "user", "content": question})
+    response = client.messages.create(
+        model=model,
+        max_tokens=300,
+        messages=messages,
+    )
+
+    answer = response.content[0].text
+    messages.append({"role": "assistant", "content": answer})
+    print(f"Claude: {answer}")
 ```
 
-Add a second user message to `messages`, call the API again, and inspect how the conversation history gives Claude context.
+The `messages` list is reused on every iteration, so Claude receives the earlier user and assistant turns as context. Try asking a follow-up question that depends on an earlier answer, then enter `exit`.
 
 ## References and evidence
 
