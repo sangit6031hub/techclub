@@ -1,11 +1,11 @@
 ---
-title: "Lesson 5: Customer support prompt"
+title: "Customer support prompt"
 ai_exercise_order: 78
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Lesson 5: Customer support prompt guided notebook from the Anthropic courses / Real-world prompting track."
 ---
 
-# Lesson 5: Customer support prompt
+# Customer support prompt
 
 **Track:** Anthropic courses / Real-world prompting
 

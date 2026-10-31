@@ -2,6 +2,61 @@ body {
     font-size:15px;
 }
 
+.ai-exercise-quiz {
+    margin: 30px 0;
+    padding: 20px;
+    border: 1px solid #d9e2ec;
+    border-radius: 4px;
+    background: #f7fafc;
+}
+.ai-exercise-quiz h2 {
+    margin-top: 0;
+}
+.ai-exercise-quiz__question {
+    margin: 20px 0;
+}
+.ai-exercise-quiz__options {
+    display: grid;
+    gap: 8px;
+}
+.ai-exercise-quiz__options button {
+    padding: 9px 12px;
+    text-align: left;
+    color: #333;
+    border: 1px solid #b8c5d1;
+    border-radius: 3px;
+    background: #fff;
+}
+.ai-exercise-quiz__options button:hover,
+.ai-exercise-quiz__options button:focus {
+    border-color: #337ab7;
+    outline: 2px solid #b9d7ef;
+}
+.ai-exercise-quiz__options button.is-correct {
+    color: #245b2a;
+    border-color: #5cb85c;
+    background: #eaf6ea;
+}
+.ai-exercise-quiz__options button.is-wrong {
+    color: #8a1f1f;
+    border-color: #d9534f;
+    background: #fcebea;
+}
+.ai-exercise-quiz__feedback {
+    min-height: 20px;
+    margin: 6px 0 0;
+    font-weight: bold;
+}
+.ai-exercise-quiz__feedback.is-correct {
+    color: #245b2a;
+}
+.ai-exercise-quiz__feedback.is-wrong {
+    color: #8a1f1f;
+}
+.ai-exercise-quiz__score {
+    font-weight: bold;
+}
+
 .bs-callout {
     padding: 20px;
     margin: 20px 0;

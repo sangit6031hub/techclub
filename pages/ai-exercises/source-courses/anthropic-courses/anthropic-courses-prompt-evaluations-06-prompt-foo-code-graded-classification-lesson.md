@@ -1,11 +1,11 @@
 ---
-title: "Promptfoo: classification evaluations"
+title: "Promptfoo classification"
 ai_exercise_order: 70
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Promptfoo: classification evaluations guided notebook from the Anthropic courses / Prompt evaluations track."
 ---
 
-# Promptfoo: classification evaluations
+# Promptfoo classification
 
 **Track:** Anthropic courses / Prompt evaluations
 

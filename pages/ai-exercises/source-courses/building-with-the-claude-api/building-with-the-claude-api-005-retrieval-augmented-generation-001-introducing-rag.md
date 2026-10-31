@@ -1,11 +1,11 @@
 ---
-title: "Introducing Retrieval Augmented Generation"
+title: "RAG introduction"
 ai_exercise_order: 115
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Introducing Retrieval Augmented Generation guided notebook from the Claude API course / Retrieval-augmented generation track."
 ---
 
-# Introducing Retrieval Augmented Generation
+# RAG introduction
 
 **Track:** Claude API course / Retrieval-augmented generation
 

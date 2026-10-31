@@ -1,11 +1,11 @@
 ---
-title: "Chapter 8: Avoiding Hallucinations"
+title: "Avoid hallucinations"
 ai_exercise_order: 46
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 8: Avoiding Hallucinations guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---
 
-# Chapter 8: Avoiding Hallucinations
+# Avoid hallucinations
 
 **Track:** Anthropic courses / Prompt engineering tutorial
 

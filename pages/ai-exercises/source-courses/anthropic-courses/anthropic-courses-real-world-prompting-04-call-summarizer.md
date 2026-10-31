@@ -1,11 +1,11 @@
 ---
-title: "Lesson 4: Call transcript summarizer"
+title: "Call summarizer"
 ai_exercise_order: 77
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Lesson 4: Call transcript summarizer guided notebook from the Anthropic courses / Real-world prompting track."
 ---
 
-# Lesson 4: Call transcript summarizer
+# Call summarizer
 
 **Track:** Anthropic courses / Real-world prompting
 

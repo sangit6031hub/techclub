@@ -1,11 +1,11 @@
 ---
-title: "Model-graded evaluations with promptfoo"
+title: "Promptfoo model grading"
 ai_exercise_order: 72
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Model-graded evaluations with promptfoo guided notebook from the Anthropic courses / Prompt evaluations track."
 ---
 
-# Model-graded evaluations with promptfoo
+# Promptfoo model grading
 
 **Track:** Anthropic courses / Prompt evaluations
 

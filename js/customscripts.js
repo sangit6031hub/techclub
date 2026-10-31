@@ -15,3 +15,38 @@ $(function() {
         $("#" + containerId + " a[href='" + href + "']").tab('show');
     });
 });
+$(function () {
+  $('[data-ai-quiz]').each(function () {
+    var quiz = $(this);
+    var answered = 0;
+    var correct = 0;
+
+    quiz.find('.ai-exercise-quiz__options button').on('click', function () {
+      var option = $(this);
+      var question = option.closest('.ai-exercise-quiz__question');
+      var feedback = question.find('.ai-exercise-quiz__feedback');
+
+      if (question.hasClass('is-answered')) {
+        return;
+      }
+
+      question.addClass('is-answered');
+      question.find('button').prop('disabled', true);
+      answered += 1;
+
+      if (option.data('correct') === true) {
+        correct += 1;
+        option.addClass('is-correct');
+        feedback.text('Correct.').addClass('is-correct');
+      } else {
+        option.addClass('is-wrong');
+        question.find('[data-correct="true"]').addClass('is-correct');
+        feedback.text('Wrong. The correct answer is highlighted.').addClass('is-wrong');
+      }
+
+      if (answered === quiz.find('.ai-exercise-quiz__question').length) {
+        quiz.find('.ai-exercise-quiz__score').text('Quiz complete: ' + correct + ' of ' + answered + ' correct.');
+      }
+    });
+  });
+});

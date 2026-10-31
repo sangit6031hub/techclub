@@ -1,0 +1,53 @@
+<section class="ai-exercise-quiz" data-ai-quiz aria-labelledby="ai-quiz-title">
+  <h2 id="ai-quiz-title">Quick quiz: {{ page.title }}</h2>
+  <p>Choose an answer for each question. Feedback appears immediately.</p>
+
+  <ol class="ai-exercise-quiz__questions">
+    <li class="ai-exercise-quiz__question">
+      <p>What should you do before running a provider-based exercise?</p>
+      <div class="ai-exercise-quiz__options">
+        <button type="button" data-correct="true">Set credentials in environment variables</button>
+        <button type="button">Paste an API key into the notebook</button>
+        <button type="button">Commit a secret to the repository</button>
+      </div>
+      <p class="ai-exercise-quiz__feedback" role="status" aria-live="polite"></p>
+    </li>
+    <li class="ai-exercise-quiz__question">
+      <p>What gives a multi-turn chatbot access to earlier conversation context?</p>
+      <div class="ai-exercise-quiz__options">
+        <button type="button">A new client for every question</button>
+        <button type="button" data-correct="true">The conversation message history</button>
+        <button type="button">Deleting previous assistant responses</button>
+      </div>
+      <p class="ai-exercise-quiz__feedback" role="status" aria-live="polite"></p>
+    </li>
+    <li class="ai-exercise-quiz__question">
+      <p>What is a useful way to evaluate an exercise result?</p>
+      <div class="ai-exercise-quiz__options">
+        <button type="button">Judge it only by whether it produced text</button>
+        <button type="button">Skip error and edge-case testing</button>
+        <button type="button" data-correct="true">Compare the result with a defined expectation or rubric</button>
+      </div>
+      <p class="ai-exercise-quiz__feedback" role="status" aria-live="polite"></p>
+    </li>
+    <li class="ai-exercise-quiz__question">
+      <p>Why should notebook outputs and transcripts be reviewed before submission?</p>
+      <div class="ai-exercise-quiz__options">
+        <button type="button" data-correct="true">To remove secrets and private data and preserve useful evidence</button>
+        <button type="button">To make the output look longer</button>
+        <button type="button">To hide all failures</button>
+      </div>
+      <p class="ai-exercise-quiz__feedback" role="status" aria-live="polite"></p>
+    </li>
+    <li class="ai-exercise-quiz__question">
+      <p>What is the safest response when an exercise produces an unexpected failure?</p>
+      <div class="ai-exercise-quiz__options">
+        <button type="button">Ignore it and report success</button>
+        <button type="button" data-correct="true">Record the failure, inspect the cause, and test a fix</button>
+        <button type="button">Publish credentials to request help</button>
+      </div>
+      <p class="ai-exercise-quiz__feedback" role="status" aria-live="polite"></p>
+    </li>
+  </ol>
+  <p class="ai-exercise-quiz__score" role="status" aria-live="polite"></p>
+</section>

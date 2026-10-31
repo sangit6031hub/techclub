@@ -1,11 +1,11 @@
 ---
-title: "Chapter 2: Being Clear and Direct"
+title: "Clear prompting"
 ai_exercise_order: 40
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 2: Being Clear and Direct guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---
 
-# Chapter 2: Being Clear and Direct
+# Clear prompting
 
 **Track:** Anthropic courses / Prompt engineering tutorial
 

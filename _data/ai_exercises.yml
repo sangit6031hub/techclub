@@ -99,7 +99,7 @@
 
 # Source course library (generated from the two requested source trees)
 - order: 18
-  title: "Getting started with the Claude SDK"
+  title: "Claude SDK basics"
   chapter: "Anthropic courses / API fundamentals"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-anthropic-api-fundamentals-01-getting-started.html
   summary: "Complete the Getting started with the Claude SDK guided notebook from the Anthropic courses / API fundamentals track."
@@ -162,7 +162,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/00_Tutorial_How-To.ipynb"
 - order: 25
-  title: "Chapter 1: Basic Prompt Structure"
+  title: "Basic prompt structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-01-basic-prompt-structure.html
   summary: "Complete the Chapter 1: Basic Prompt Structure guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -171,7 +171,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/01_Basic_Prompt_Structure.ipynb"
 - order: 26
-  title: "Chapter 2: Being Clear and Direct"
+  title: "Clear prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-02-being-clear-and-direct.html
   summary: "Complete the Chapter 2: Being Clear and Direct guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -180,7 +180,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/02_Being_Clear_and_Direct.ipynb"
 - order: 27
-  title: "Chapter 3: Assigning Roles (Role Prompting)"
+  title: "Role prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-03-assigning-roles-role-prompting.html
   summary: "Complete the Chapter 3: Assigning Roles (Role Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -189,7 +189,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/03_Assigning_Roles_Role_Prompting.ipynb"
 - order: 28
-  title: "Chapter 4: Separating Data and Instructions"
+  title: "Separate data and instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-04-separating-data-and-instructions.html
   summary: "Complete the Chapter 4: Separating Data and Instructions guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -198,7 +198,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/04_Separating_Data_and_Instructions.ipynb"
 - order: 29
-  title: "Chapter 5: Formatting Output and Speaking for Claude"
+  title: "Output formatting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-05-formatting-output-and-speaking-for-claude.html
   summary: "Complete the Chapter 5: Formatting Output and Speaking for Claude guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -207,7 +207,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
 - order: 30
-  title: "Chapter 6: Precognition (Thinking Step by Step)"
+  title: "Step-by-step prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-06-precognition-thinking-step-by-step.html
   summary: "Complete the Chapter 6: Precognition (Thinking Step by Step) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -216,7 +216,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/06_Precognition_Thinking_Step_by_Step.ipynb"
 - order: 31
-  title: "Chapter 7: Using Examples (Few-Shot Prompting)"
+  title: "Few-shot prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-07-using-examples-few-shot-prompting.html
   summary: "Complete the Chapter 7: Using Examples (Few-Shot Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -225,7 +225,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/07_Using_Examples _Few-Shot_Prompting.ipynb"
 - order: 32
-  title: "Chapter 8: Avoiding Hallucinations"
+  title: "Avoid hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-08-avoiding-hallucinations.html
   summary: "Complete the Chapter 8: Avoiding Hallucinations guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -234,7 +234,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/08_Avoiding_Hallucinations.ipynb"
 - order: 33
-  title: "Chapter 9: Complex Prompts from Scratch"
+  title: "Complex prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-09-complex-prompts-from-scratch.html
   summary: "Complete the Chapter 9: Complex Prompts from Scratch guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -261,7 +261,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_2_Appendix_Tool_Use.ipynb"
 - order: 36
-  title: "Evaluating AI Models: Code, Human, and Model-Based Grading"
+  title: "Model evaluation"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-3-appendix-empirical-performance-evaluations.html
   summary: "Complete the Evaluating AI Models: Code, Human, and Model-Based Grading guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -270,7 +270,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/anthropic/10_3_Appendix_Empirical_Performance_Evaluations.ipynb"
 - order: 37
-  title: "Appendix 10.3: Search & Retrieval"
+  title: "Search and retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-anthropic-10-4-appendix-search-and-retrieval.html
   summary: "Complete the Appendix 10.3: Search & Retrieval guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -288,7 +288,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/00_Tutorial_How-To.ipynb"
 - order: 39
-  title: "Chapter 1: Basic Prompt Structure"
+  title: "Basic prompt structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-01-basic-prompt-structure.html
   summary: "Complete the Chapter 1: Basic Prompt Structure guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -297,7 +297,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/01_Basic_Prompt_Structure.ipynb"
 - order: 40
-  title: "Chapter 2: Being Clear and Direct"
+  title: "Clear prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-02-being-clear-and-direct.html
   summary: "Complete the Chapter 2: Being Clear and Direct guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -306,7 +306,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/02_Being_Clear_and_Direct.ipynb"
 - order: 41
-  title: "Chapter 3: Assigning Roles (Role Prompting)"
+  title: "Role prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-03-assigning-roles-role-prompting.html
   summary: "Complete the Chapter 3: Assigning Roles (Role Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -315,7 +315,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/03_Assigning_Roles_Role_Prompting.ipynb"
 - order: 42
-  title: "Chapter 4: Separating Data and Instructions"
+  title: "Separate data and instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-04-separating-data-and-instructions.html
   summary: "Complete the Chapter 4: Separating Data and Instructions guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -324,7 +324,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/04_Separating_Data_and_Instructions.ipynb"
 - order: 43
-  title: "Chapter 5: Formatting Output and Speaking for Claude"
+  title: "Output formatting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-05-formatting-output-and-speaking-for-claude.html
   summary: "Complete the Chapter 5: Formatting Output and Speaking for Claude guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -333,7 +333,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
 - order: 44
-  title: "Chapter 6: Precognition (Thinking Step by Step)"
+  title: "Step-by-step prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-06-precognition-thinking-step-by-step.html
   summary: "Complete the Chapter 6: Precognition (Thinking Step by Step) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -342,7 +342,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/06_Precognition_Thinking_Step_by_Step.ipynb"
 - order: 45
-  title: "Chapter 7: Using Examples (Few-Shot Prompting)"
+  title: "Few-shot prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-07-using-examples-few-shot-prompting.html
   summary: "Complete the Chapter 7: Using Examples (Few-Shot Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -351,7 +351,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/07_Using_Examples_Few-Shot_Prompting.ipynb"
 - order: 46
-  title: "Chapter 8: Avoiding Hallucinations"
+  title: "Avoid hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-08-avoiding-hallucinations.html
   summary: "Complete the Chapter 8: Avoiding Hallucinations guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -360,7 +360,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/08_Avoiding_Hallucinations.ipynb"
 - order: 47
-  title: "Chapter 9: Complex Prompts from Scratch"
+  title: "Complex prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-09-complex-prompts-from-scratch.html
   summary: "Complete the Chapter 9: Complex Prompts from Scratch guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -387,7 +387,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_2_Appendix_Tool_Use.ipynb"
 - order: 50
-  title: "Evaluating AI Models: Code, Human, and Model-Based Grading"
+  title: "Model evaluation"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-3-appendix-empirical-performance-eval.html
   summary: "Complete the Evaluating AI Models: Code, Human, and Model-Based Grading guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -396,7 +396,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/AmazonBedrock/boto3/10_3_Appendix_Empirical_Performance_Eval.ipynb"
 - order: 51
-  title: "Appendix 10.4: Search & Retrieval"
+  title: "Search and retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-amazonbedrock-boto3-10-4-appendix-search-and-retrieval.html
   summary: "Complete the Appendix 10.4: Search & Retrieval guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -414,7 +414,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/00_Tutorial_How-To.ipynb"
 - order: 53
-  title: "Chapter 1: Basic Prompt Structure"
+  title: "Basic prompt structure"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-01-basic-prompt-structure.html
   summary: "Complete the Chapter 1: Basic Prompt Structure guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -423,7 +423,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/01_Basic_Prompt_Structure.ipynb"
 - order: 54
-  title: "Chapter 2: Being Clear and Direct"
+  title: "Clear prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-02-being-clear-and-direct.html
   summary: "Complete the Chapter 2: Being Clear and Direct guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -432,7 +432,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/02_Being_Clear_and_Direct.ipynb"
 - order: 55
-  title: "Chapter 3: Assigning Roles (Role Prompting)"
+  title: "Role prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-03-assigning-roles-role-prompting.html
   summary: "Complete the Chapter 3: Assigning Roles (Role Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -441,7 +441,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/03_Assigning_Roles_Role_Prompting.ipynb"
 - order: 56
-  title: "Chapter 4: Separating Data and Instructions"
+  title: "Separate data and instructions"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-04-separating-data-and-instructions.html
   summary: "Complete the Chapter 4: Separating Data and Instructions guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -450,7 +450,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/04_Separating_Data_and_Instructions.ipynb"
 - order: 57
-  title: "Chapter 5: Formatting Output and Speaking for Claude"
+  title: "Output formatting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-05-formatting-output-and-speaking-for-claude.html
   summary: "Complete the Chapter 5: Formatting Output and Speaking for Claude guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -459,7 +459,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/05_Formatting_Output_and_Speaking_for_Claude.ipynb"
 - order: 58
-  title: "Chapter 6: Precognition (Thinking Step by Step)"
+  title: "Step-by-step prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-06-precognition-thinking-step-by-step.html
   summary: "Complete the Chapter 6: Precognition (Thinking Step by Step) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -468,7 +468,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/06_Precognition_Thinking_Step_by_Step.ipynb"
 - order: 59
-  title: "Chapter 7: Using Examples (Few-Shot Prompting)"
+  title: "Few-shot prompting"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-07-using-examples-few-shot-prompting.html
   summary: "Complete the Chapter 7: Using Examples (Few-Shot Prompting) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -477,7 +477,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/07_Using_Examples_Few-Shot_Prompting.ipynb"
 - order: 60
-  title: "Chapter 8: Avoiding Hallucinations"
+  title: "Avoid hallucinations"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-08-avoiding-hallucinations.html
   summary: "Complete the Chapter 8: Avoiding Hallucinations guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -486,7 +486,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/08_Avoiding_Hallucinations.ipynb"
 - order: 61
-  title: "Chapter 9: Complex Prompts from Scratch"
+  title: "Complex prompts"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-09-complex-prompts-from-scratch.html
   summary: "Complete the Chapter 9: Complex Prompts from Scratch guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -513,7 +513,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "anthropic-courses/prompt_engineering_interactive_tutorial/Anthropic 1P/10.2_Appendix_Tool Use.ipynb"
 - order: 64
-  title: "Appendix 10.3: Search & Retrieval"
+  title: "Search and retrieval"
   chapter: "Anthropic courses / Prompt engineering tutorial"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-engineering-interactive-tutorial-anthropic-1p-10-3-appendix-search-retrieval.html
   summary: "Complete the Appendix 10.3: Search & Retrieval guided notebook from the Anthropic courses / Prompt engineering tutorial track."
@@ -549,7 +549,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/03_code_graded_evals/03_code_graded.ipynb"
 - order: 68
-  title: "Code-graded eval: classification task"
+  title: "Code grading: classification"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-04-code-graded-classification-evals-04-code-graded-classification-evals.html
   summary: "Complete the Code-graded eval: classification task guided notebook from the Anthropic courses / Prompt evaluations track."
@@ -567,7 +567,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/05_prompt_foo_code_graded_animals/lesson.ipynb"
 - order: 70
-  title: "Promptfoo: classification evaluations"
+  title: "Promptfoo classification"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-06-prompt-foo-code-graded-classification-lesson.html
   summary: "Complete the Promptfoo: classification evaluations guided notebook from the Anthropic courses / Prompt evaluations track."
@@ -585,7 +585,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/07_prompt_foo_custom_graders/lesson.ipynb"
 - order: 72
-  title: "Model-graded evaluations with promptfoo"
+  title: "Promptfoo model grading"
   chapter: "Anthropic courses / Prompt evaluations"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-prompt-evaluations-08-prompt-foo-model-graded-lesson.html
   summary: "Complete the Model-graded evaluations with promptfoo guided notebook from the Anthropic courses / Prompt evaluations track."
@@ -603,7 +603,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/prompt_evaluations/09_custom_model_graded_prompt_foo/lesson.ipynb"
 - order: 74
-  title: "Lesson 1: Essential prompting techniques: a recap"
+  title: "Prompting recap"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-01-prompting-recap.html
   summary: "Complete the Lesson 1: Essential prompting techniques: a recap guided notebook from the Anthropic courses / Real-world prompting track."
@@ -630,7 +630,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/03_prompt_engineering.ipynb"
 - order: 77
-  title: "Lesson 4: Call transcript summarizer"
+  title: "Call summarizer"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-04-call-summarizer.html
   summary: "Complete the Lesson 4: Call transcript summarizer guided notebook from the Anthropic courses / Real-world prompting track."
@@ -639,7 +639,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
   source_path: "anthropic-courses/real_world_prompting/04_call_summarizer.ipynb"
 - order: 78
-  title: "Lesson 5: Customer support prompt"
+  title: "Customer support prompt"
   chapter: "Anthropic courses / Real-world prompting"
   url: /pages/ai-exercises/source-courses/anthropic-courses/anthropic-courses-real-world-prompting-05-customer-support-ai.html
   summary: "Complete the Lesson 5: Customer support prompt guided notebook from the Anthropic courses / Real-world prompting track."
@@ -900,7 +900,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/004_tools_sending_tool_results.ipynb"
 - order: 107
-  title: "Multi-turn conversations with tools"
+  title: "Multi-turn tool chat"
   chapter: "Claude API course / Tool use with Claude"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-004-tool-use-with-claude-005-tools-multi-turn-conversations.html
   summary: "Complete the Multi-turn conversations with tools guided notebook from the Claude API course / Tool use with Claude track."
@@ -972,7 +972,7 @@
   anthropic: "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   source_path: "building-with-the-claude-api/004-Tool-use-with-Claude/012_tools_web_search.ipynb"
 - order: 115
-  title: "Introducing Retrieval Augmented Generation"
+  title: "RAG introduction"
   chapter: "Claude API course / Retrieval-augmented generation"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-005-retrieval-augmented-generation-001-introducing-rag.html
   summary: "Complete the Introducing Retrieval Augmented Generation guided notebook from the Claude API course / Retrieval-augmented generation track."
@@ -1089,7 +1089,7 @@
   anthropic: "https://docs.anthropic.com/en/api/messages"
   source_path: "building-with-the-claude-api/006-Feature-of-Claude/006_code_execution.ipynb"
 - order: 128
-  title: "Model Context Protocol (MCP) Notes"
+  title: "MCP notes"
   chapter: "Claude API course / Model Context Protocol"
   url: /pages/ai-exercises/source-courses/building-with-the-claude-api/building-with-the-claude-api-007-model-context-protocol-notes.html
   summary: "Complete the Model Context Protocol (MCP) Notes guide and its accompanying project."

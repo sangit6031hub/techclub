@@ -1,11 +1,11 @@
 ---
-title: "Chapter 6: Precognition (Thinking Step by Step)"
+title: "Step-by-step prompting"
 ai_exercise_order: 30
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 6: Precognition (Thinking Step by Step) guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---
 
-# Chapter 6: Precognition (Thinking Step by Step)
+# Step-by-step prompting
 
 **Track:** Anthropic courses / Prompt engineering tutorial
 

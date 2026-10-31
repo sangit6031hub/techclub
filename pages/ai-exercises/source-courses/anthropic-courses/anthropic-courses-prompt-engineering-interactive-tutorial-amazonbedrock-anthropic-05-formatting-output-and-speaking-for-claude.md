@@ -1,11 +1,11 @@
 ---
-title: "Chapter 5: Formatting Output and Speaking for Claude"
+title: "Output formatting"
 ai_exercise_order: 29
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Chapter 5: Formatting Output and Speaking for Claude guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---
 
-# Chapter 5: Formatting Output and Speaking for Claude
+# Output formatting
 
 **Track:** Anthropic courses / Prompt engineering tutorial
 

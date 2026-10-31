@@ -1,11 +1,11 @@
 ---
-title: "Evaluating AI Models: Code, Human, and Model-Based Grading"
+title: "Model evaluation"
 ai_exercise_order: 50
 keywords: ai exercises, anthropic, claude, notebook
 summary: "Complete the Evaluating AI Models: Code, Human, and Model-Based Grading guided notebook from the Anthropic courses / Prompt engineering tutorial track."
 ---
 
-# Evaluating AI Models: Code, Human, and Model-Based Grading
+# Model evaluation
 
 **Track:** Anthropic courses / Prompt engineering tutorial
 
