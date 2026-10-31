@@ -26,6 +26,10 @@ This collection is organized as one book. Read the chapters in order; each lesso
 
 Provider lessons require a key in an environment variable. Never paste, print, commit, or upload a key. Verify the notebook interpreter with `import sys; print(sys.executable)`. Use synthetic or public data and save results as JSON or CSV.
 
+## Source course library
+
+The catalog below includes every notebook found recursively in both requested source trees. Source-course lessons retain their original directory organization under `notebooks/ai-exercises/source-courses/`, and each lesson provides both the GitHub source and related Anthropic documentation when available.
+
 ## Table of contents
 
 {% assign current_chapter = "" %}
@@ -37,7 +41,7 @@ Provider lessons require a key in an environment variable. Never paste, print, c
 
 {% endif %}
 {{ exercise.order }}. [{{ exercise.title }}]({{ exercise.url | relative_url }})
-   {{ exercise.summary }}{% if exercise.notebook %} ([notebook]({{ exercise.notebook | relative_url }})){% endif %}
+   {{ exercise.summary }}{% if exercise.notebook %} ([notebook]({{ exercise.notebook | relative_url }})){% endif %}{% if exercise.github %} ([GitHub source]({{ exercise.github }})){% endif %}{% if exercise.anthropic %} ([Anthropic docs]({{ exercise.anthropic }})){% endif %}
 {% endfor %}
 
 ## Completion record

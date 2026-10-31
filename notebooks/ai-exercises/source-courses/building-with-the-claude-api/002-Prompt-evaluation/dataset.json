@@ -1,0 +1,14 @@
+[
+    {
+        "task": "Write a regex pattern that validates an AWS S3 bucket name according to AWS naming rules: 3-63 characters long, only lowercase letters, numbers, dots, and hyphens, must start and end with a letter or number, and cannot have consecutive dots.",
+        "format": "regex"
+    },
+    {
+        "task": "Create a JSON object representing an AWS IAM policy that allows read-only access to a specific S3 bucket named 'my-company-data' and all objects within it.",
+        "format": "json"
+    },
+    {
+        "task": "Write a Python function that takes an AWS ARN (Amazon Resource Name) string as input and returns a dictionary with its parsed components: partition, service, region, account-id, and resource.",
+        "format": "python"
+    }
+]

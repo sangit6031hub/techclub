@@ -1,0 +1,48 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "68",
+      "goal": "Marathon training endurance day - need high carbohydrate intake for 20km long run",
+      "restrictions": "No shellfish, lactose intolerant"
+    },
+    "solution_criteria": [
+      "Meal plan emphasizes high carbohydrate foods appropriate for endurance training",
+      "Plan accounts for lactose intolerance and excludes shellfish",
+      "Includes breakfast, lunch, dinner and snacks for 1 day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a marathon runner needing high carbohydrate intake for endurance training day"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "92",
+      "goal": "Powerlifting cut - maintain strength while losing 0.5kg per week",
+      "restrictions": "No dairy, training at 6 AM"
+    },
+    "solution_criteria": [
+      "Provides exactly 1 day meal plan with specific meals",
+      "High protein content appropriate for powerlifter during cut",
+      "Calorie restricted for weight loss while supporting training",
+      "Excludes dairy products"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a powerlifter in cutting phase requiring high protein and calorie restriction"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "68",
+      "goal": "Maintain energy and performance for swim competition day with morning prelims at 9 AM and evening finals at 6 PM",
+      "restrictions": "No dairy products"
+    },
+    "solution_criteria": [
+      "Includes breakfast, lunch, dinner, and at least 2 snacks timed appropriately around training sessions",
+      "Provides balanced macronutrients suitable for athletic performance",
+      "Adheres to dairy-free restriction"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a teenage swimmer on a competition day needing balanced macros and meal timing around training sessions"
+  }
+]
