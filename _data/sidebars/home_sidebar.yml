@@ -158,6 +158,34 @@ entries:
       url: /pages/stage-5-robotics-engineering/engineering-safety.html
       output: web
 
+  - title: "Stage 7 — Web publishing and projects"
+    output: web
+    folderitems:
+    - title: Stage 7 overview
+      url: /pages/stage-7-deployment-web/overview.html
+      output: web
+    - title: Domains and how to register one
+      url: /pages/stage-7-deployment-web/domains-and-registration.html
+      output: web
+    - title: Subdomains and DNS records
+      url: /pages/stage-7-deployment-web/subdomains-and-dns.html
+      output: web
+    - title: Context roots and base URLs
+      url: /pages/stage-7-deployment-web/context-roots-and-base-urls.html
+      output: web
+    - title: Static website hosting
+      url: /pages/stage-7-deployment-web/static-website-hosting.html
+      output: web
+    - title: Dynamic app hosting (DIY)
+      url: /pages/stage-7-deployment-web/dynamic-app-hosting-diy.html
+      output: web
+    - title: "Project 1: teacher verification"
+      url: /pages/stage-7-deployment-web/project-teacher-verification.html
+      output: web
+    - title: "Project 2: community school website"
+      url: /pages/stage-7-deployment-web/project-community-school-site.html
+      output: web
+
   - title: Build and reference
     output: web
     folderitems:

@@ -65,6 +65,24 @@ topnav:
             url: /pages/stage-5-robotics-engineering/ros2-autonomy.html
           - title: Engineering and safety
             url: /pages/stage-5-robotics-engineering/engineering-safety.html
+      - title: "Stage 7 — Web publishing and projects"
+        items:
+          - title: Stage 7 overview
+            url: /pages/stage-7-deployment-web/overview.html
+          - title: Domains and how to register one
+            url: /pages/stage-7-deployment-web/domains-and-registration.html
+          - title: Subdomains and DNS records
+            url: /pages/stage-7-deployment-web/subdomains-and-dns.html
+          - title: Context roots and base URLs
+            url: /pages/stage-7-deployment-web/context-roots-and-base-urls.html
+          - title: Static website hosting
+            url: /pages/stage-7-deployment-web/static-website-hosting.html
+          - title: Dynamic app hosting (DIY)
+            url: /pages/stage-7-deployment-web/dynamic-app-hosting-diy.html
+          - title: "Project 1: teacher verification"
+            url: /pages/stage-7-deployment-web/project-teacher-verification.html
+          - title: "Project 2: community school website"
+            url: /pages/stage-7-deployment-web/project-community-school-site.html
   - title: AI exercises
     sections:
       - title: Exercise library
